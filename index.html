@@ -6838,6 +6838,7 @@ let wsScreenStreams = [];
 let wsDetectedScreens = 1;
 let wsScreenDetectionDone = false;
 let wsScreenLostAt = 0;
+let wsScreenLostSessions = null;
 async function wsRequestCamera(){
   if(wsParentSession) return false;
   if(wsCameraStream){
@@ -6943,6 +6944,7 @@ function wsScreenLost(){
   wsStopScreenShare();
   if(!lost.length) return;
   wsScreenLostAt = Date.now();
+  wsScreenLostSessions = lost;
   wsShowScreenLockOverlay(lost);
 }
 function wsShowScreenLockOverlay(lost){
@@ -6968,6 +6970,7 @@ function wsHideScreenLockOverlay(){
   const d = document.getElementById('screenLockOverlay');
   if(d) d.remove();
   wsScreenLostAt = 0;
+  wsScreenLostSessions = null;
 }
 async function wsScreenLockRestore(lost){
   const btn = document.getElementById('screenLockRestoreBtn');
@@ -7758,6 +7761,65 @@ async function wsLiveOfferTo(parentId){
     wsLiveSend({ type: 'offer', to: parentId, from: wsLiveDeviceId, studentId: wsLiveSession.studentId, sdp: pc.localDescription });
   }catch(e){}
 }
+/* A parent can request screen sharing from the Live view. The browser
+   still requires the student's own tap, so the request opens this prompt
+   on the student device; sharing starts only when the student taps. */
+function wsShowScreenRequestPrompt(){
+  if(wsParentSession || !sessionStudentId) return;
+  if(wsScreenActive() && wsCameraStream){
+    const cur = wsLiveSession;
+    if(cur) wsLiveStartSession(cur.studentId, cur.kind, cur.subject);
+    showToast('Your screen is already shared.');
+    return;
+  }
+  if(document.getElementById('screenRequestOverlay')) return;
+  const div = document.createElement('div');
+  div.id = 'screenRequestOverlay';
+  div.style.cssText = 'position:fixed;inset:0;z-index:10001;background:rgba(20,28,46,.92);display:flex;align-items:center;justify-content:center;padding:20px;';
+  div.innerHTML = '<div style="max-width:420px;background:#fff;border-radius:12px;padding:24px;text-align:center;">'
+    + '<div style="font-size:40px;">\uD83D\uDDA5\uFE0F</div>'
+    + '<h3 style="margin:8px 0;">Share your screen</h3>'
+    + '<p style="font-size:14.5px;line-height:1.6;">Your parent asked you to share your entire screen. Tap Share screen and choose Entire Screen. If more than one screen is detected, share each screen.</p>'
+    + '<button type="button" class="btn-warmup" id="screenRequestShareBtn" style="margin-top:8px;">Share screen</button>'
+    + '<p id="screenRequestMsg" style="font-size:13px;color:var(--ink-soft);min-height:18px;margin:12px 0 0;"></p>'
+    + '</div>';
+  document.body.appendChild(div);
+  document.getElementById('screenRequestShareBtn').addEventListener('click', async ()=>{
+    const btn = document.getElementById('screenRequestShareBtn');
+    const msg = document.getElementById('screenRequestMsg');
+    if(btn) btn.disabled = true;
+    if(!wsCameraStream){
+      const camOk = await wsRequestCamera();
+      if(!camOk){
+        if(btn) btn.disabled = false;
+        if(msg) msg.textContent = 'Camera is blocked. Allow the camera, then tap Share screen again.';
+        return;
+      }
+    }
+    await wsDetectScreens();
+    const ok = await wsRequestScreenShare();
+    if(!ok){
+      if(btn) btn.disabled = false;
+      if(msg) msg.textContent = 'Screen sharing is still off. Choose Entire Screen and try again.';
+      return;
+    }
+    if(!wsScreenActive()){
+      if(btn) btn.disabled = false;
+      if(msg) msg.textContent = 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share screen again for the other screen.';
+      return;
+    }
+    div.remove();
+    const lost = wsScreenLostSessions;
+    if(lost && lost.length){
+      wsHideScreenLockOverlay();
+      lost.forEach(x=>{ wsLiveStartSession(x.studentId, x.kind, x.subject); });
+    } else if(wsLiveSession){
+      wsLiveStartSession(wsLiveSession.studentId, wsLiveSession.kind, wsLiveSession.subject);
+    } else {
+      wsLiveStartSession(sessionStudentId, 'board', 'board');
+    }
+  });
+}
 function wsLiveOnMessage(p){
   if(!p || p.from === wsLiveDeviceId) return;
   if(p.type === 'parent-alive' && p.parentId){
@@ -7768,6 +7830,8 @@ function wsLiveOnMessage(p){
     const pc = wsLivePCs[p.parentId];
     if(pc){ try{ pc.close(); }catch(e){} }
     delete wsLivePCs[p.parentId];
+  } else if(p.type === 'request-screen' && p.to === wsLiveDeviceId){
+    wsShowScreenRequestPrompt();
   } else if(p.type === 'answer' && p.to === wsLiveDeviceId){
     const pc = wsLivePCs[p.from];
     if(pc && p.sdp){ try{ pc.setRemoteDescription(new RTCSessionDescription(p.sdp)); }catch(e){} }
@@ -7824,6 +7888,7 @@ let liveViewTyping = {}; // studentId -> {text, ts}
 let liveViewHeartbeat = null;
 let liveViewPollTimer = null;
 let liveViewSessions = {}; // studentId -> {kind, subject, dateStr, deviceId}
+let liveViewLastDevice = {}; // studentId -> deviceId, kept after a session ends
 let liveViewPCs = {}; // deviceId -> {pc, studentId}
 let liveViewFilter = 'all';
 function liveViewRenderSwitch(){
@@ -7903,16 +7968,31 @@ function liveViewSkeletonHTML(s){
 }
 function liveViewFullCardHTML(s){
   return '<div class="live-card" data-live-student="' + s.id + '">'
-    + '<div class="live-card-head"><strong>' + esc(liveStudentName(s.id)) + '</strong> <span class="live-status">Live</span></div>'
+    + '<div class="live-card-head"><strong>' + esc(liveStudentName(s.id)) + '</strong> <span class="live-status">Live</span> <button type="button" class="btn btn-ghost live-request-screen" style="font-size:12px;padding:4px 10px;">Request screen</button></div>'
     + '<div class="live-stage" style="position:relative;background:#000;border-radius:8px;overflow:hidden;"><div class="live-screens" style="display:grid;gap:6px;"><video class="live-screen-video" data-screen-idx="1" autoplay muted playsinline style="width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#000;"></video></div><video class="live-video" autoplay muted playsinline style="position:absolute;right:8px;bottom:8px;width:28%;max-width:180px;border:2px solid #fff;border-radius:8px;object-fit:cover;background:#000;"></video></div>'
     + '<img class="live-img" style="display:none;">'
     + '<div class="live-shot-time"></div>'
     + '<div class="live-progress"></div>'
     + '</div>';
 }
+function liveViewRequestScreen(studentId){
+  const sess = liveViewSessions[studentId];
+  const deviceId = (sess && sess.deviceId) || liveViewLastDevice[studentId];
+  if(!deviceId){ liveViewSetStatus(studentId, 'No student device yet'); return; }
+  liveViewSend({ type: 'request-screen', to: deviceId, from: liveViewParentId, studentId });
+  liveViewSetStatus(studentId, 'Screen share requested\u2026');
+}
+function liveViewBindRequestButton(card, studentId){
+  if(!card) return;
+  const btn = card.querySelector('.live-request-screen');
+  if(btn && !btn.dataset.bound){
+    btn.dataset.bound = '1';
+    btn.addEventListener('click', ()=> liveViewRequestScreen(studentId));
+  }
+}
 function liveViewEnsureCard(studentId){
   let card = document.querySelector('[data-live-student="' + studentId + '"]');
-  if(card && card.querySelector('.live-video')) return card;
+  if(card && card.querySelector('.live-video')){ liveViewBindRequestButton(card, studentId); return card; }
   const s = (state.students || []).find(x=> x.id === studentId);
   const html = liveViewFullCardHTML(s || { id: studentId, name: 'Student' });
   if(card){ card.outerHTML = html; }
@@ -7920,7 +8000,9 @@ function liveViewEnsureCard(studentId){
     const grid = document.querySelector('#liveViewContent .live-grid');
     if(grid) grid.insertAdjacentHTML('beforeend', html);
   }
-  return document.querySelector('[data-live-student="' + studentId + '"]');
+  const ensured = document.querySelector('[data-live-student="' + studentId + '"]');
+  liveViewBindRequestButton(ensured, studentId);
+  return ensured;
 }
 function liveViewSetStatus(studentId, text){
   const st = document.querySelector('[data-live-student="' + studentId + '"] .live-status');
@@ -7957,6 +8039,7 @@ async function liveViewOnMessage(p){
   if(!p || p.from === liveViewParentId) return;
   if(p.type === 'session'){
     liveViewSessions[p.studentId] = { kind: p.kind, subject: p.subject, dateStr: p.dateStr, deviceId: p.from };
+    liveViewLastDevice[p.studentId] = p.from;
     liveViewEnsureCard(p.studentId);
     const subjLabel = (typeof materialSubjectLabel === 'function') ? materialSubjectLabel(p.subject) : p.subject;
     liveViewSetStatus(p.studentId, 'Live: ' + (p.kind === 'test' ? 'Friday test' : p.kind === 'board' ? 'board' : p.kind === 'video' ? subjLabel + ' video' : subjLabel + ' worksheet'));
