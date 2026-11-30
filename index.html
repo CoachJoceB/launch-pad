@@ -4081,20 +4081,113 @@ function renderTestFormHTML(student, entry){
 // The Friday test form's auto-graded sections (states & capitals, and
 // financial lit when the item carries an answer key): once every item in
 // a section is answered, its score is recorded in the gradebook.
-function maybeRecordTestObjectiveScores(studentId){
-  const entry = testCache[studentId];
+function maybeRecordTestObjectiveScores(studentId, entry, dateStr){
+  entry = entry || testCache[studentId];
+  dateStr = dateStr || state.dateStr;
   if(!entry || !entry.test || !entry.answers) return;
   const t = entry.test, a = entry.answers;
   if(t.statesCapitals && t.statesCapitals.length && t.statesCapitals.every((_,i)=> (a.statesCapitals[i]||'').trim())){
     const c = t.statesCapitals.reduce((n,s2,i)=> n + (autoGrade(a.statesCapitals[i], s2.answer) ? 1 : 0), 0);
-    recordGrade(studentId, { date: state.dateStr, subject: 'states', label: 'Friday test', pct: Math.round(c/t.statesCapitals.length*100), source: 'friday-form' });
+    recordGrade(studentId, { date: dateStr, subject: 'states', label: 'Friday test', pct: Math.round(c/t.statesCapitals.length*100), source: 'friday-form' });
   }
   const keyedIdx = [];
   (t.financialLit||[]).forEach((f,i)=>{ if((f.answer||'').trim()) keyedIdx.push(i); });
   if(keyedIdx.length && keyedIdx.every(i=> (a.financialLit[i]||'').trim())){
     const c = keyedIdx.reduce((n,i)=> n + (autoGrade(a.financialLit[i], t.financialLit[i].answer) ? 1 : 0), 0);
-    recordGrade(studentId, { date: state.dateStr, subject: 'financiallit', label: 'Friday test', pct: Math.round(c/keyedIdx.length*100), source: 'friday-form' });
+    recordGrade(studentId, { date: dateStr, subject: 'financiallit', label: 'Friday test', pct: Math.round(c/keyedIdx.length*100), source: 'friday-form' });
   }
+}
+
+/* Past Friday test editor: the ENTIRE weekly test form for a past Friday,
+   loaded with that day's saved answers, so answers can be corrected after
+   the day. Saves key off the past date and objective sections re-grade
+   for that date (parent overrides still stand). */
+async function loadPastTestEntry(student, dateObj){
+  const dateStr = toDateStr(dateObj);
+  const test = await buildWeeklyTest(student.grade, mondayOfWeek(dateObj), student.id);
+  const tKey = testAnswersKey(dateStr, student.id);
+  const tRes = await storageGetStrict(tKey);
+  if(tRes.ok) guardGoodLoad(tKey); else guardFailedLoad(tKey);
+  const saved = (tRes.ok && tRes.value) ? tRes.value : defaultTestAnswers();
+  ['vocab','financialLit','statesCapitals'].forEach(k=>{ if(!Array.isArray(saved[k])) saved[k] = []; while(saved[k].length < test[k].length) saved[k].push(''); });
+  let finalAnswers = saved;
+  const tPend = outboxPending(tKey);
+  if(tPend){
+    finalAnswers = outboxMerge(tKey, tPend, saved);
+    ['vocab','financialLit','statesCapitals'].forEach(k=>{ if(!Array.isArray(finalAnswers[k])) finalAnswers[k] = []; while(finalAnswers[k].length < test[k].length) finalAnswers[k].push(''); });
+  }
+  return { test, answers: finalAnswers, dateStr };
+}
+async function openPastTest(dateStr, studentId){
+  const student = state.students.find(s=>s.id===studentId);
+  if(!student) return;
+  const parts = dateStr.split('-').map(Number);
+  const dateObj = new Date(parts[0], parts[1]-1, parts[2], 12);
+  document.getElementById('dayLightboxOverlay').classList.remove('open');
+  const entry = await loadPastTestEntry(student, dateObj);
+  const overlay = document.createElement('div');
+  overlay.className = 'modal-overlay open';
+  overlay.id = 'pastTestOverlay';
+  const label = dateObj.toLocaleDateString('en-US', { weekday:'short', month:'short', day:'numeric' });
+  overlay.innerHTML = '<div class="modal" style="max-width:820px;max-height:92vh;overflow:auto;">'
+    + '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;"><div><div style="font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);">Friday Test · Entire test</div>'
+    + '<h3 style="margin:4px 0 0;">Editing ' + esc(label) + ' · ' + esc(firstName(student.name)) + '</h3>'
+    + '<div style="font-size:13px;color:var(--ink-soft);">Correct any answer. Changes save to this Friday and auto-graded sections re-grade.</div></div>'
+    + '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><button type="button" class="btn btn-primary" data-pt-save="1" style="padding:7px 14px;">💾 Save now</button><span id="pt-save-status" style="font-size:12.5px;font-weight:600;color:var(--ink-soft);"></span><button type="button" class="btn btn-ghost" data-pt-close="1" style="padding:7px 14px;">Close</button></div></div>'
+    + '<div id="pastTestForm" style="margin-top:10px;">' + renderTestFormHTML(student, entry) + '</div></div>';
+  document.body.appendChild(overlay);
+  const savePast = async ()=>{
+    entry.answers.savedAt = new Date().toISOString();
+    const ok = await wsGuardedSet(testAnswersKey(entry.dateStr, studentId), entry.answers);
+    maybeRecordTestObjectiveScores(studentId, entry, entry.dateStr);
+    return ok;
+  };
+  let saveTimer = null;
+  overlay.querySelectorAll('[data-testfield]').forEach(el=>{
+    const apply = ()=>{
+      const parts2 = el.dataset.testfield.split('-');
+      const idxMaybe = parts2[parts2.length-1];
+      const isIndexed = /^\d+$/.test(idxMaybe);
+      const field = isIndexed ? parts2[parts2.length-2] : parts2[parts2.length-1];
+      const idx = isIndexed ? +idxMaybe : null;
+      if(field==='vocab') entry.answers.vocab[idx] = el.value;
+      else if(field==='fl') entry.answers.financialLit[idx] = el.value;
+      else if(field==='sc') entry.answers.statesCapitals[idx] = el.value;
+      else if(field==='funFact') entry.answers.funFact = el.value;
+      else if(field==='currentEvent') entry.answers.currentEvent = el.value;
+      else if(field==='history') entry.answers.history = el.value;
+      else if(field==='science') entry.answers.science = el.value;
+      else if(field==='scenario') entry.answers.scenario = el.value;
+    };
+    el.addEventListener('input', ()=>{ apply(); clearTimeout(saveTimer); saveTimer = setTimeout(savePast, 600); });
+    el.addEventListener('change', async ()=>{ apply(); await savePast(); });
+  });
+  overlay.querySelector('[data-pt-save]').addEventListener('click', async ()=>{
+    const st = overlay.querySelector('#pt-save-status');
+    await savePast();
+    try { await outboxSyncAll(); } catch(e) {}
+    const pend = outboxPending(testAnswersKey(entry.dateStr, studentId));
+    const now = new Date();
+    if(st) st.textContent = pend ? 'Saved on this device. It will sync when the connection returns.' : '✓ Saved ' + String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0');
+  });
+  overlay.querySelector('[data-pt-close]').addEventListener('click', async ()=>{
+    await savePast();
+    overlay.remove();
+    openArchivedDay(entry.dateStr);
+  });
+}
+function fridayTestResponsesHTML(test, answers){
+  const row = (label, val)=>'<div style="margin-top:8px;"><div style="font-size:12px;font-weight:700;color:var(--ink-soft);">' + esc(label) + '</div><div style="font-size:13.5px;white-space:pre-wrap;">' + (esc(val || '') || '<em style="color:var(--ink-soft)">No answer given</em>') + '</div></div>';
+  let h = '<div class="mini-lbl" style="margin-top:12px;">Friday Test Responses</div>';
+  (test.vocab || []).forEach((v,i)=>{ h += row('Vocabulary · ' + v.word, answers.vocab[i]); });
+  h += row('Current Event', answers.currentEvent);
+  (test.financialLit || []).forEach((f,i)=>{ h += row('Financial Lit · ' + f.concept, answers.financialLit[i]); });
+  (test.statesCapitals || []).forEach((s2,i)=>{ h += row('States & Capitals · ' + s2.state + ' ' + (autoGrade(answers.statesCapitals[i], s2.answer) ? '✓' : '✗'), answers.statesCapitals[i]); });
+  h += row('Fun Fact', answers.funFact);
+  h += row('History', answers.history);
+  h += row('Science', answers.science);
+  h += row('Real World Scenario', answers.scenario);
+  return h;
 }
 
 function wireTestFormInputs(container, studentId){
@@ -4411,8 +4504,10 @@ async function recordGrade(studentId, entry){
     const key = entry.date + '|' + entry.subject + '|' + entry.source;
     const pct = Math.max(0, Math.min(100, Math.round(entry.pct)));
     const prev = gb.entries[key];
-    if(prev && prev.pct === pct) return; // unchanged: skip the write
+    if(prev && prev.override && !entry.override) return; // parent override stands until cleared
+    if(prev && prev.pct === pct && !!prev.override === !!entry.override) return; // unchanged: skip the write
     gb.entries[key] = { date: entry.date, subject: entry.subject, label: entry.label || '', pct: pct, source: entry.source, ts: Date.now() };
+    if(entry.override) gb.entries[key].override = true;
     await storageSet(gradebookKey(studentId), gb);
   } catch(e){ console.warn('recordGrade failed', e); }
 }
@@ -6552,7 +6647,7 @@ function wsResponsesHTML(worksheet, answers, checks){
   return parts.join('') + (total ? `<div style="font-size:11.5px;color:var(--ink-soft);margin-top:4px;">${answered} of ${total} questions answered</div>` : '');
 }
 
-function buildFullDayHTML(dateObj, content, checks, weekWords, wsResponses, ceResponses, readingLogs){
+function buildFullDayHTML(dateObj, content, checks, weekWords, wsResponses, ceResponses, readingLogs, testResponses){
   let devo = content.devotional || {};
   const wd = dateObj.getDay();
   const isTestDay = wd===5;
@@ -6653,9 +6748,9 @@ function buildFullDayHTML(dateObj, content, checks, weekWords, wsResponses, ceRe
       readingLogHTML = `<div class="mini-lbl" style="margin-top:12px;">Reading log</div><div style="font-size:13px;margin-top:4px;">📖 ${esc(logForStudent.title)}${logForStudent.chapter ? `, ch. ${esc(logForStudent.chapter)}` : ''}${pages}</div>`;
     }
     const editWsBtnHTML = isTestDay
-      ? `<button type="button" class="btn btn-ghost" data-editws="${s.id}" data-subject="friday" data-date="${toDateStr(dateObj)}" style="font-size:12.5px;padding:7px 14px;margin-top:10px;">✏️ Edit Friday review test</button>`
+      ? `<button type="button" class="btn btn-ghost" data-edittest="${s.id}" data-date="${toDateStr(dateObj)}" style="font-size:12.5px;padding:7px 14px;margin-top:10px;">✏️ Edit Friday test answers</button> <button type="button" class="btn btn-ghost" data-editws="${s.id}" data-subject="friday" data-date="${toDateStr(dateObj)}" style="font-size:12.5px;padding:7px 14px;margin-top:10px;">✏️ Edit Friday review test</button>`
       : (wd>=1 && wd<=4 ? `<button type="button" class="btn btn-ghost" data-editws="${s.id}" data-subject="${(wd===1||wd===2)?'history':'science'}" data-date="${toDateStr(dateObj)}" style="font-size:12.5px;padding:7px 14px;margin-top:10px;">✏️ Edit ${(wd===1||wd===2)?'History':'Science'} worksheet</button>` : '');
-    const academicsHTML = isTestDay ? '' : `
+    const academicsHTML = isTestDay ? ((testResponses && testResponses[s.id]) ? fridayTestResponsesHTML(testResponses[s.id].test, testResponses[s.id].answers) : '') : `
         ${studentLessonHTML}
         ${respHTML}
         <div class="mini-lbl" style="margin-top:12px;">Academics</div>
@@ -6797,7 +6892,7 @@ function renderGradebookTab(){
   host.innerHTML = (state.students || []).map(s=>{
     const gb = (state.gradebook || {})[s.id];
     const entries = gb && gb.entries ? Object.values(gb.entries).sort((a,b)=> (b.date||'').localeCompare(a.date||'') || ((b.ts||0)-(a.ts||0))) : [];
-    const recent = entries.slice(0, 8).map(en=>'<div class="info-line"><span>' + fmtDate(en.date) + ' \u00B7 ' + esc(GRADE_SUBJECT_LABELS[en.subject]||en.subject) + (en.label ? ' \u00B7 ' + esc(en.label) : '') + '</span><span><strong>' + en.pct + '%</strong></span></div>').join('');
+    const recent = entries.slice(0, 8).map(en=>'<div class="info-line"><span>' + fmtDate(en.date) + ' \u00B7 ' + esc(GRADE_SUBJECT_LABELS[en.subject]||en.subject) + (en.label ? ' \u00B7 ' + esc(en.label) : '') + (en.override ? ' \u00B7 Parent override' : '') + '</span><span><strong>' + en.pct + '%</strong> <button type="button" class="btn btn-ghost" data-gb-edit="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;margin-left:6px;">Edit</button></span></div>').join('');
     return '<div class="card" style="margin-bottom:12px;">'
       + '<div style="display:flex;justify-content:space-between;align-items:center;">'
       + '<div style="font-family:\'Oswald\',sans-serif;font-size:17px;font-weight:700;">' + esc(firstName(s.name)) + '</div>'
@@ -6806,6 +6901,44 @@ function renderGradebookTab(){
       + (recent ? '<div class="mini-lbl" style="margin-top:10px;">Recent grades</div>' + recent : '')
       + '</div>';
   }).join('') || '<div class="archive-empty">No students yet.</div>';
+  host.querySelectorAll('[data-gb-edit]').forEach(btn=>btn.addEventListener('click', ()=> openGradeOverrideModal(btn.dataset.gbEdit, btn.dataset.gbKey)));
+}
+async function openGradeOverrideModal(studentId, key){
+  const gb = await loadGradebook(studentId);
+  const en = gb.entries[key];
+  if(!en) return;
+  const student = state.students.find(s=>s.id===studentId);
+  const overlay = document.createElement('div');
+  overlay.className = 'modal-overlay open';
+  overlay.innerHTML = '<div class="modal" style="max-width:420px;">'
+    + '<h3 style="margin-top:0;">Edit grade</h3>'
+    + '<p style="font-size:13.5px;color:var(--ink-soft);">' + esc(firstName(student ? student.name : '')) + ' · ' + esc(GRADE_SUBJECT_LABELS[en.subject] || en.subject) + (en.label ? ' · ' + esc(en.label) : '') + ' · ' + esc(en.date) + '</p>'
+    + '<label>Score (percent)</label>'
+    + '<input type="number" id="gbOverrideInput" min="0" max="100" step="1" inputmode="numeric" value="' + en.pct + '" style="width:100%;padding:10px;border:1.5px solid var(--line-light);border-radius:8px;font-family:\'Oswald\',sans-serif;font-size:16px;">'
+    + '<p style="font-size:12.5px;color:var(--ink-soft);margin-top:8px;">Save override keeps your score even if auto-grading runs again. Clear override lets auto-grading update it.</p>'
+    + '<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;">'
+    + '<button type="button" class="btn btn-primary" id="gbOverrideSave">Save override</button>'
+    + '<button type="button" class="btn btn-ghost" id="gbOverrideClear">Clear override</button>'
+    + '<button type="button" class="btn btn-ghost" id="gbOverrideCancel">Cancel</button>'
+    + '</div></div>';
+  document.body.appendChild(overlay);
+  overlay.querySelector('#gbOverrideSave').addEventListener('click', async ()=>{
+    const v = parseFloat(overlay.querySelector('#gbOverrideInput').value);
+    if(isNaN(v)){ overlay.remove(); return; }
+    gb.entries[key] = { date: en.date, subject: en.subject, label: en.label || '', pct: Math.max(0, Math.min(100, Math.round(v))), source: en.source, ts: Date.now(), override: true };
+    await storageSet(gradebookKey(studentId), gb);
+    overlay.remove();
+    renderGradebookTab();
+    showToast('Grade override saved.');
+  });
+  overlay.querySelector('#gbOverrideClear').addEventListener('click', async ()=>{
+    gb.entries[key] = { date: en.date, subject: en.subject, label: en.label || '', pct: en.pct, source: en.source, ts: Date.now() };
+    await storageSet(gradebookKey(studentId), gb);
+    overlay.remove();
+    renderGradebookTab();
+    showToast('Override cleared. Auto-grading can update this grade again.');
+  });
+  overlay.querySelector('#gbOverrideCancel').addEventListener('click', ()=> overlay.remove());
 }
 
 async function openArchiveModal(){
@@ -6934,7 +7067,17 @@ async function openArchivedDay(dstr){
       if(r && r.title) readingLogs[s.id] = r;
     }
   } catch(e) {}
-  openDayLightbox(dateObj, content, checks, weekWords, false, wsResponses, ceResponses, readingLogs);
+  let testResponses = {};
+  try {
+    if(dateObj.getDay() === 5){
+      for(const s of (content.students || state.students || [])){
+        const test = await buildWeeklyTest(s.grade, mondayOfWeek(dateObj), s.id);
+        const answers = (await storageGet(testAnswersKey(dstr, s.id))) || defaultTestAnswers();
+        testResponses[s.id] = { test, answers };
+      }
+    }
+  } catch(e) {}
+  openDayLightbox(dateObj, content, checks, weekWords, false, wsResponses, ceResponses, readingLogs, testResponses);
 }
 
 function stepArchivedDay(dir){
@@ -7126,7 +7269,7 @@ async function loadUpcomingTab(){
 }
 
 /* ---- Day detail lightbox + image download ---- */
-function openDayLightbox(dateObj, content, checks, weekWords, isUpcoming, wsResponses, ceResponses, readingLogs){
+function openDayLightbox(dateObj, content, checks, weekWords, isUpcoming, wsResponses, ceResponses, readingLogs, testResponses){
   const title = dateObj.toLocaleDateString('en-US',{weekday:'long', month:'long', day:'numeric'});
   document.getElementById('lightboxTitle').textContent = title;
   document.getElementById('lightboxSub').textContent = isUpcoming
@@ -7147,7 +7290,7 @@ function openDayLightbox(dateObj, content, checks, weekWords, isUpcoming, wsResp
   }
   if(posEl) posEl.textContent = hasNav ? ('Archived day ' + (archiveNavIdx+1) + ' of ' + archiveDateList.length + ' \u00b7 arrows or swipe to browse') : '';
   const contentEl = document.getElementById('lightboxContent');
-  contentEl.innerHTML = buildFullDayHTML(dateObj, content, checks, weekWords, wsResponses, ceResponses, readingLogs);
+  contentEl.innerHTML = buildFullDayHTML(dateObj, content, checks, weekWords, wsResponses, ceResponses, readingLogs, testResponses);
   // Accordion: one student open at a time; tap a header to switch.
   contentEl.querySelectorAll('[data-arch-toggle]').forEach(head=>{
     head.addEventListener('click', ()=>{
@@ -7159,6 +7302,9 @@ function openDayLightbox(dateObj, content, checks, weekWords, isUpcoming, wsResp
   });
   contentEl.querySelectorAll('[data-editws]').forEach(btn=>{
     btn.addEventListener('click', ()=> openPastWorksheet(btn.dataset.date, btn.dataset.editws, btn.dataset.subject));
+  });
+  contentEl.querySelectorAll('[data-edittest]').forEach(btn=>{
+    btn.addEventListener('click', ()=> openPastTest(btn.dataset.date, btn.dataset.edittest));
   });
   document.getElementById('dayLightboxOverlay').classList.add('open');
 
@@ -10039,17 +10185,22 @@ async function loadGradingContent(){
     return `<div class="card" style="margin-bottom:10px;">
       <div class="mini-lbl" style="margin-top:0;">${esc(label)}</div>
       ${promptText ? `<p style="font-size:12.5px;color:var(--ink-soft);margin:4px 0;">${esc(promptText)}</p>` : ''}
-      <p style="font-size:14px;margin:6px 0;white-space:pre-wrap;">${esc(answerText)||'<em style="color:var(--ink-soft)">No answer given</em>'}</p>
+      <label>Student answer (editable)</label>
+      <textarea data-answerfield="${key}" style="width:100%;min-height:44px;padding:8px;border:1.5px solid var(--line-light);border-radius:8px;font-family:'Oswald',sans-serif;font-size:13px;">${esc(answerText||'')}</textarea>
       <label>Feedback</label>
       <textarea data-gradefield="${key}" style="width:100%;min-height:44px;padding:8px;border:1.5px solid var(--line-light);border-radius:8px;font-family:'Oswald',sans-serif;font-size:13px;">${esc(value||'')}</textarea>
     </div>`;
   }
-  function autoGradeRow(label, answerText, expected){
+  function autoGradeRow(label, answerText, expected, answerKey){
     const correct = autoGrade(answerText, expected);
     return `<div class="info-line" style="align-items:center;">
-      <span>${esc(label)}</span>
-      <span>${esc(answerText)||'—'} <b style="color:${correct?'var(--green)':'var(--orange)'};margin-left:6px;">${correct?'✓ Correct':'✗ Incorrect'}</b></span>
+      <span>${esc(label)}${expected ? `<div style="font-size:11.5px;color:var(--ink-soft);">Answer key: ${esc(expected)}</div>` : ''}</span>
+      <span><input type="text" data-answerfield="${answerKey}" value="${escAttr(answerText||'')}" style="width:170px;padding:6px 8px;border:1.5px solid var(--line-light);border-radius:6px;font-family:'Oswald',sans-serif;"> <b style="color:${correct?'var(--green)':'var(--orange)'};margin-left:6px;">${correct?'✓ Correct':'✗ Incorrect'}</b></span>
     </div>`;
+  }
+  function overrideRow(subject, grades){
+    const v = grades && grades.overrides && grades.overrides[subject] != null ? grades.overrides[subject] : '';
+    return `<div style="margin-top:10px;"><label>Override score % (blank = auto-grade)</label><input type="number" data-override="${subject}" min="0" max="100" step="1" value="${v}" style="width:120px;padding:7px 8px;border:1.5px solid var(--line-light);border-radius:6px;font-family:'Oswald',sans-serif;"></div>`;
   }
 
   if(wd===5){
@@ -10083,17 +10234,32 @@ async function loadGradingContent(){
       </div>`;
     }
     html += `<div class="card" style="margin-bottom:10px;">
-      <div class="mini-lbl" style="margin-top:0;">Financial Lit (auto-graded)</div>
-      ${test.financialLit.map((f,i)=>autoGradeRow(f.concept, answers.financialLit[i], f.answer)).join('')}
+      <div class="mini-lbl" style="margin-top:0;">Financial Lit</div>
+      ${test.financialLit.map((f,i)=> f.question
+        ? `<div style="margin-bottom:10px;"><div style="font-size:13px;color:var(--ink-soft);font-weight:700;">${esc(f.concept)}</div><p style="font-size:13px;margin:4px 0;">${esc(f.question)}</p><label>Student answer (editable)</label><textarea data-answerfield="fl-${i}" style="width:100%;min-height:44px;padding:8px;border:1.5px solid var(--line-light);border-radius:8px;font-family:'Oswald',sans-serif;font-size:13px;">${esc(answers.financialLit[i]||'')}</textarea></div>`
+        : autoGradeRow(f.concept, answers.financialLit[i], f.answer, 'fl-' + i)).join('')}
+      ${test.financialLit.some(f=>(f.answer||'').trim()) ? overrideRow('financiallit', grades) : ''}
     </div>`;
     html += `<div class="card" style="margin-bottom:10px;">
       <div class="mini-lbl" style="margin-top:0;">States & Capitals (auto-graded)</div>
-      ${test.statesCapitals.map((s,i)=>autoGradeRow(s.state, answers.statesCapitals[i], s.answer)).join('')}
+      ${test.statesCapitals.map((s,i)=>autoGradeRow(s.state, answers.statesCapitals[i], s.answer, 'sc-' + i)).join('')}
+      ${overrideRow('states', grades)}
     </div>`;
     html += feedbackRow('Fun Fact', '', answers.funFact, 'funFact', grades.funFactFeedback);
     html += feedbackRow('History', test.historyTopic, answers.history, 'history', grades.historyFeedback);
     html += feedbackRow('Science', test.scienceTopic, answers.science, 'science', grades.scienceFeedback);
     html += feedbackRow('Real World Scenario', test.scenario, answers.scenario, 'scenario', grades.scenarioFeedback);
+    const spSub = await storageGet(spanishTestKey(dateStr, studentId));
+    if(spSub){
+      html += `<div class="card" style="margin-bottom:10px;">
+        <div class="mini-lbl" style="margin-top:0;">Spanish Speaking Test (auto-graded)</div>
+        <div style="font-size:13px;color:var(--ink-soft);margin:4px 0;">${spSub.graded ? 'Graded · Rubric average ' + spSub.rubricAvg + ' of 3' : 'Submitted. Grading is pending.'} · Numbers ${spSub.numbers ? spSub.numbers.score : 0} of 5</div>
+        <label>Rubric average override (0 to 3)</label>
+        <input type="number" data-spanish-rubric min="0" max="3" step="0.1" value="${spSub.rubricAvg != null ? spSub.rubricAvg : ''}" style="width:120px;padding:7px 8px;border:1.5px solid var(--line-light);border-radius:6px;font-family:'Oswald',sans-serif;">
+        <label style="margin-top:8px;">Feedback</label>
+        <textarea data-spanish-feedback style="width:100%;min-height:44px;padding:8px;border:1.5px solid var(--line-light);border-radius:8px;font-family:'Oswald',sans-serif;font-size:13px;">${esc(spSub.feedback||'')}</textarea>
+      </div>`;
+    }
     content.innerHTML = html;
     return;
   }
@@ -10181,8 +10347,65 @@ document.getElementById('saveGrading').addEventListener('click', async ()=>{
     scenarioFeedback: content.querySelector('[data-gradefield="scenario"]')?.value || '',
     gradedAt: new Date().toISOString()
   };
+  // Editable student answers: corrections save back to the test record.
+  const answers = (await storageGet(testAnswersKey(dateStr, studentId))) || defaultTestAnswers();
+  content.querySelectorAll('[data-answerfield]').forEach(el=>{
+    const k = el.dataset.answerfield;
+    const parts2 = k.split('-');
+    const last = parts2[parts2.length-1];
+    if(/^\d+$/.test(last)){
+      const field = parts2[parts2.length-2];
+      const idx = +last;
+      if(field==='vocab') answers.vocab[idx] = el.value;
+      else if(field==='fl') answers.financialLit[idx] = el.value;
+      else if(field==='sc') answers.statesCapitals[idx] = el.value;
+    } else {
+      answers[k] = el.value;
+    }
+  });
+  answers.savedAt = answers.savedAt || new Date().toISOString();
+  await storageSet(testAnswersKey(dateStr, studentId), answers);
+  // Parent overrides for auto-graded sections.
+  const [yy,mm,dd] = dateStr.split('-').map(Number);
+  const dateObj2 = new Date(yy, mm-1, dd, 12);
+  const student2 = state.students.find(s=>s.id===studentId);
+  const test2 = student2 ? await buildWeeklyTest(student2.grade, mondayOfWeek(dateObj2), studentId) : null;
+  grades.overrides = {};
+  const gb2 = await loadGradebook(studentId);
+  for(const el of content.querySelectorAll('[data-override]')){
+    const subj = el.dataset.override;
+    const key2 = dateStr + '|' + subj + '|friday-form';
+    if(el.value !== '' && el.value != null){
+      const pct = Math.max(0, Math.min(100, Math.round(parseFloat(el.value))));
+      if(!isNaN(pct)){
+        grades.overrides[subj] = pct;
+        await recordGrade(studentId, { date: dateStr, subject: subj, label: 'Friday test', pct: pct, source: 'friday-form', override: true });
+      }
+    } else if(gb2.entries[key2] && gb2.entries[key2].override){
+      const prev2 = gb2.entries[key2];
+      gb2.entries[key2] = { date: prev2.date, subject: prev2.subject, label: prev2.label || '', pct: prev2.pct, source: prev2.source, ts: Date.now() };
+      await storageSet(gradebookKey(studentId), gb2);
+    }
+  }
+  if(test2) maybeRecordTestObjectiveScores(studentId, { test: test2, answers }, dateStr);
+  // Spanish auto-grade override.
+  const spRubricEl = content.querySelector('[data-spanish-rubric]');
+  if(spRubricEl){
+    const spSub = await storageGet(spanishTestKey(dateStr, studentId));
+    const avg = parseFloat(spRubricEl.value);
+    if(spSub && !isNaN(avg)){
+      const clamped = Math.max(0, Math.min(3, Math.round(avg * 10) / 10));
+      spSub.graded = true;
+      spSub.rubricAvg = clamped;
+      spSub.feedback = content.querySelector('[data-spanish-feedback]')?.value || spSub.feedback || '';
+      spSub.gradedAt = Date.now();
+      await storageSet(spanishTestKey(dateStr, studentId), spSub);
+      await recordGrade(studentId, { date: dateStr, subject: 'spanish', label: 'Spanish Week 1 test', pct: Math.round(clamped / 3 * 100), source: 'spanish-test', override: true });
+    }
+  }
   await storageSet(testGradesKey(dateStr, studentId), grades);
-  showToast('Feedback saved');
+  showToast('Answers and grades saved');
+  await loadGradingContent();
 });
 
 
@@ -10259,7 +10482,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130p';
+const APP_VERSION = '20261130q';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
