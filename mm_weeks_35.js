@@ -796,9 +796,7 @@ const MM_WEEKS_35 = [
           {
             "type": "shortanswer",
             "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
-            "items": [
-              
-            ]
+            "items": []
           },
           {
             "instructions": "Answer these questions about the reading.",
@@ -4281,7 +4279,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -4312,10 +4310,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include how they built their homes, how they saved water, and what crops they grew. Write 4 to 6 sentences.",
+                "guidance": "Include how they built their homes, how they saved water, and what crops they grew. Write 4 to 6 sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h7-0-w1",
                 "prompt": "Describe how the Southwest tribes farmed the desert."
               }
@@ -4430,10 +4428,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include where his voyage started, how long he traveled on foot, what skills helped him survive, and what he reported about the Southwest.",
+                "guidance": "Include where his voyage started, how long he traveled on foot, what skills helped him survive, and what he reported about the Southwest. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h7-1-w1",
                 "prompt": "Write a paragraph about Estevanico's journey across North America."
               }
@@ -4515,7 +4513,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -4546,10 +4544,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include what a producer, a consumer, and a decomposer do, and explain which way the arrows point.",
+                "guidance": "Include what a producer, a consumer, and a decomposer do, and explain which way the arrows point. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s7-0-w1",
                 "prompt": "Explain how a food chain works, using one example from the reading."
               }
@@ -4692,10 +4690,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include each link of the chain, how the kangaroo rat saves water, and why short chains mean tough living.",
+                "guidance": "Include each link of the chain, how the kangaroo rat saves water, and why short chains mean tough living. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s7-1-w1",
                 "prompt": "Describe the desert food chain from the reading and explain why it is fragile."
               }
@@ -4795,7 +4793,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -4957,10 +4955,8 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
-            "items": [
-              
-            ]
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": []
           },
           {
             "instructions": "Answer these questions about the reading.",
@@ -4979,10 +4975,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include what Europeans wanted from Asia, what new ships and tools helped them, and what dangers they faced on the voyage.",
+                "guidance": "Include what Europeans wanted from Asia, what new ships and tools helped them, and what dangers they faced on the voyage. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h8-0-w1",
                 "prompt": "Explain why sailors risked sailing into the unknown ocean."
               }
@@ -5097,10 +5093,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include what happened to the Narvaez expedition, how long he traveled, what he learned along the way, and why his story matters.",
+                "guidance": "Include what happened to the Narvaez expedition, how long he traveled, what he learned along the way, and why his story matters. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h8-1-w1",
                 "prompt": "Describe Estevanico's journey from Florida to Mexico."
               }
@@ -5182,10 +5178,8 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
-            "items": [
-              
-            ]
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": []
           },
           {
             "instructions": "Answer these questions about the reading.",
@@ -5209,10 +5203,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Give an example of each from the reading and explain why a web is stronger than a single chain.",
+                "guidance": "Give an example of each from the reading and explain why a web is stronger than a single chain. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s8-0-w1",
                 "prompt": "Explain the difference between a food chain and a food web."
               }
@@ -5355,10 +5349,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with the producers, follow at least two paths of who eats whom, and explain which animals matter most to the web.",
+                "guidance": "Start with the producers, follow at least two paths of who eats whom, and explain which animals matter most to the web. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s8-1-w1",
                 "prompt": "Describe the pond food web from the reading."
               }
@@ -5458,7 +5452,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -5602,7 +5596,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -5633,10 +5627,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain the European view and the Native view, and tell which facts each side focuses on.",
+                "guidance": "Explain the European view and the Native view, and tell which facts each side focuses on. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h9-0-w1",
                 "prompt": "Describe the two views of 1492 from the reading."
               }
@@ -5751,7 +5745,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -5782,10 +5776,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include what each side received, one harmful effect, and one food on your table that came from the exchange.",
+                "guidance": "Include what each side received, one harmful effect, and one food on your table that came from the exchange. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h9-1-w1",
                 "prompt": "Explain the Columbian Exchange and how it still affects your meals today."
               }
@@ -5878,7 +5872,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -5909,10 +5903,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name each team, give one example from the reading, and explain how the teams connect to each other.",
+                "guidance": "Name each team, give one example from the reading, and explain how the teams connect to each other. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s9-0-w1",
                 "prompt": "Describe the three teams in an ecosystem and how they form a circle."
               }
@@ -6020,7 +6014,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -6051,10 +6045,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include one clear example for each team and one tricky example that fits more than one team.",
+                "guidance": "Include one clear example for each team and one tricky example that fits more than one team. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s9-1-w1",
                 "prompt": "Explain how scientists sort living things into the three teams, using examples from the reading."
               }
@@ -6154,7 +6148,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -6296,10 +6290,8 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
-            "items": [
-              
-            ]
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": []
           },
           {
             "instructions": "Answer these questions about the reading.",
@@ -6323,10 +6315,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include who lived and worked there, what they did from morning to evening, and what was hard about mission life.",
+                "guidance": "Include who lived and worked there, what they did from morning to evening, and what was hard about mission life. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h10-0-w1",
                 "prompt": "Describe a day at a Spanish mission."
               }
@@ -6449,7 +6441,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -6480,10 +6472,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include where he was born, what he did as a conquistador, what he planted, and why his harvest mattered.",
+                "guidance": "Include where he was born, what he did as a conquistador, what he planted, and why his harvest mattered. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h10-1-w1",
                 "prompt": "Write a paragraph about Juan Garrido's life."
               }
@@ -6577,7 +6569,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -6608,10 +6600,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include the producers and at least two animals, and explain what happens in spring and in winter.",
+                "guidance": "Include the producers and at least two animals, and explain what happens in spring and in winter. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s10-0-w1",
                 "prompt": "Describe life in a pond through the seasons."
               }
@@ -6722,7 +6714,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -6753,10 +6745,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include the producers, follow one path of who eats whom, and explain what breaks the web.",
+                "guidance": "Include the producers, follow one path of who eats whom, and explain what breaks the web. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s10-1-w1",
                 "prompt": "Explain the pond food web from the reading and why clean water matters."
               }
@@ -6856,7 +6848,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -6999,7 +6991,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -7008,52 +7000,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h11-0-c1",
-                  "question": "What did French traders want most of all in the fur trade?",
-                  "answer": "Beaver fur, because beaver hats were the height of fashion in Europe."
-                },
-                {
-                  "id": "h11-0-c2",
-                  "question": "Why did the fur trade finally fade?",
-                  "answer": "Fashions changed when silk hats replaced beaver hats in Europe, and beavers grew scarce from heavy hunting."
-                },
-                {
-                  "id": "h11-0-c3",
-                  "question": "In the sentence 'They traded metal tools, cloth, and beads for piles of soft pelts,' what does the word 'pelts' mean?",
-                  "answer": "Pelts are animal skins with the fur still on them. The traders wanted piles of soft beaver pelts."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h11-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about the fur trade. Explain what the French traded, who they traded with, and why the trade finally faded.",
-                  "guidance": "Include: the trade goods (metal tools, cloth, and beads), the beaver pelts they wanted, the Native trappers as skilled partners, and the two reasons the trade ended (changed fashions and fewer beavers)."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h11-0-vw1",
-                  "prompt": "Use each word in a sentence about the fur trade.",
-                  "words": [
-                    "trade",
-                    "beaver"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h11-0-c1",
+                "question": "What did French traders want most of all in the fur trade?",
+                "answer": "Beaver fur, because beaver hats were the height of fashion in Europe."
+              },
+              {
+                "id": "h11-0-c2",
+                "question": "Why did the fur trade finally fade?",
+                "answer": "Fashions changed when silk hats replaced beaver hats in Europe, and beavers grew scarce from heavy hunting."
+              },
+              {
+                "id": "h11-0-c3",
+                "question": "In the sentence 'They traded metal tools, cloth, and beads for piles of soft pelts,' what does the word 'pelts' mean?",
+                "answer": "Pelts are animal skins with the fur still on them. The traders wanted piles of soft beaver pelts."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h11-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about the fur trade. Explain what the French traded, who they traded with, and why the trade finally faded.",
+                "guidance": "Include: the trade goods (metal tools, cloth, and beads), the beaver pelts they wanted, the Native trappers as skilled partners, and the two reasons the trade ended (changed fashions and fewer beavers). Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h11-0-vw1",
+                "prompt": "Use each word in a sentence about the fur trade.",
+                "words": [
+                  "trade",
+                  "beaver"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7156,7 +7148,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -7165,52 +7157,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h11-1-c1",
-                  "question": "Where did Jean Baptiste Point du Sable build his trading post?",
-                  "answer": "He settled where the Chicago River meets Lake Michigan."
-                },
-                {
-                  "id": "h11-1-c2",
-                  "question": "Why was that spot a perfect place for trade?",
-                  "answer": "The river and lake made it easy for Native trappers and travelers to reach him, so he could buy furs and sell goods."
-                },
-                {
-                  "id": "h11-1-c3",
-                  "question": "In the sentence 'When he later sold his property, the records listed a large estate, proof of his success,' what does the word 'estate' mean?",
-                  "answer": "His land, buildings, and belongings. The large estate showed he had done well in trade."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h11-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Jean Baptiste Point du Sable. Tell where he settled, what he built there, who he traded with, and how his trading post grew into the city of Chicago.",
-                  "guidance": "Include: the spot where the Chicago River meets Lake Michigan, his cabin and trading post, the Native trappers he traded with, his wife Catherine, and how Chicago honors him today."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h11-1-vw1",
-                  "prompt": "Use each word in a sentence about Jean Baptiste Point du Sable.",
-                  "words": [
-                    "merchant",
-                    "trade"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h11-1-c1",
+                "question": "Where did Jean Baptiste Point du Sable build his trading post?",
+                "answer": "He settled where the Chicago River meets Lake Michigan."
+              },
+              {
+                "id": "h11-1-c2",
+                "question": "Why was that spot a perfect place for trade?",
+                "answer": "The river and lake made it easy for Native trappers and travelers to reach him, so he could buy furs and sell goods."
+              },
+              {
+                "id": "h11-1-c3",
+                "question": "In the sentence 'When he later sold his property, the records listed a large estate, proof of his success,' what does the word 'estate' mean?",
+                "answer": "His land, buildings, and belongings. The large estate showed he had done well in trade."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h11-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Jean Baptiste Point du Sable. Tell where he settled, what he built there, who he traded with, and how his trading post grew into the city of Chicago.",
+                "guidance": "Include: the spot where the Chicago River meets Lake Michigan, his cabin and trading post, the Native trappers he traded with, his wife Catherine, and how Chicago honors him today. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h11-1-vw1",
+                "prompt": "Use each word in a sentence about Jean Baptiste Point du Sable.",
+                "words": [
+                  "merchant",
+                  "trade"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -7284,7 +7276,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -7293,46 +7285,46 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s11-0-c2",
-                  "question": "Why do many desert animals hide during the day and come out at night?",
-                  "answer": "The day is too hot and dry, so they stay cool and save water by moving at night."
-                },
-                {
-                  "id": "s11-0-c3",
-                  "question": "In the sentence 'When rare rains come, wildflowers explode into bloom,' what does 'explode into bloom' mean?",
-                  "answer": "It means millions of wildflowers open all at once, very quickly."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s11-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about the desert ecosystem. Describe how desert plants and animals save water, and tell what happens when rare rain finally comes.",
-                  "guidance": "Include: one plant trick (a cactus storing water or waxy skin), one animal trick (hunting at night or the kangaroo rat getting water from seeds), and the superbloom that follows rain."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s11-0-vw1",
-                  "prompt": "Use the word in a sentence about the desert ecosystem.",
-                  "words": [
-                    "cactus"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s11-0-c2",
+                "question": "Why do many desert animals hide during the day and come out at night?",
+                "answer": "The day is too hot and dry, so they stay cool and save water by moving at night."
+              },
+              {
+                "id": "s11-0-c3",
+                "question": "In the sentence 'When rare rains come, wildflowers explode into bloom,' what does 'explode into bloom' mean?",
+                "answer": "It means millions of wildflowers open all at once, very quickly."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s11-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about the desert ecosystem. Describe how desert plants and animals save water, and tell what happens when rare rain finally comes.",
+                "guidance": "Include: one plant trick (a cactus storing water or waxy skin), one animal trick (hunting at night or the kangaroo rat getting water from seeds), and the superbloom that follows rain. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s11-0-vw1",
+                "prompt": "Use the word in a sentence about the desert ecosystem.",
+                "words": [
+                  "cactus"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7423,7 +7415,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -7432,51 +7424,51 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s11-1-c1",
-                  "question": "What do producers, consumers, and decomposers do in both deserts and ponds?",
-                  "answer": "Producers make food, consumers eat, and decomposers recycle."
-                },
-                {
-                  "id": "s11-1-c2",
-                  "question": "Why does comparing a desert and a pond help scientists?",
-                  "answer": "Comparing opposites shows what every ecosystem shares, like the flow of energy and the cycling of water and nutrients."
-                },
-                {
-                  "id": "s11-1-c3",
-                  "question": "In the sentence 'Protecting both means guarding water itself,' what does 'guarding water' mean?",
-                  "answer": "It means keeping water clean and safe from pollution, pumping, and development."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s11-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences comparing a desert and a pond. Tell how they are opposites, then tell what they share.",
-                  "guidance": "Include: the water difference (almost none in a desert, everywhere in a pond), one way plants differ, and the shared truth that every ecosystem runs on clean water."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s11-1-vw1",
-                  "prompt": "Use the word in a sentence about how deserts and ponds differ.",
-                  "words": [
-                    "cactus"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s11-1-c1",
+                "question": "What do producers, consumers, and decomposers do in both deserts and ponds?",
+                "answer": "Producers make food, consumers eat, and decomposers recycle."
+              },
+              {
+                "id": "s11-1-c2",
+                "question": "Why does comparing a desert and a pond help scientists?",
+                "answer": "Comparing opposites shows what every ecosystem shares, like the flow of energy and the cycling of water and nutrients."
+              },
+              {
+                "id": "s11-1-c3",
+                "question": "In the sentence 'Protecting both means guarding water itself,' what does 'guarding water' mean?",
+                "answer": "It means keeping water clean and safe from pollution, pumping, and development."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s11-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences comparing a desert and a pond. Tell how they are opposites, then tell what they share.",
+                "guidance": "Include: the water difference (almost none in a desert, everywhere in a pond), one way plants differ, and the shared truth that every ecosystem runs on clean water. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s11-1-vw1",
+                "prompt": "Use the word in a sentence about how deserts and ponds differ.",
+                "words": [
+                  "cactus"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -7556,7 +7548,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -7700,7 +7692,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -7709,52 +7701,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h12-0-c1",
-                  "question": "What gave the settlers permission to build Jamestown?",
-                  "answer": "The king's charter gave them permission."
-                },
-                {
-                  "id": "h12-0-c2",
-                  "question": "Why did Jamestown's settlers go hungry during the starving time?",
-                  "answer": "The gentlemen settlers spent their days hunting for gold instead of planting food, so when winter came there was not enough to eat."
-                },
-                {
-                  "id": "h12-0-c3",
-                  "question": "In the sentence 'In the winter of 1609-1610, called the starving time, food ran out,' what does the phrase 'starving time' mean?",
-                  "answer": "It was a terrible winter when food ran out and many settlers starved. Only 60 of 500 settlers survived."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h12-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Jamestown's hard years. Tell why the settlers struggled, what happened in the starving time, and how the colony finally survived.",
-                  "guidance": "Include: the gold hunt instead of planting food, the swampy land and disease, the starving time winter when only 60 of 500 survived, and how tobacco farming saved the colony."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h12-0-vw1",
-                  "prompt": "Use each word in a sentence about Jamestown's hard years.",
-                  "words": [
-                    "settler",
-                    "starving time"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h12-0-c1",
+                "question": "What gave the settlers permission to build Jamestown?",
+                "answer": "The king's charter gave them permission."
+              },
+              {
+                "id": "h12-0-c2",
+                "question": "Why did Jamestown's settlers go hungry during the starving time?",
+                "answer": "The gentlemen settlers spent their days hunting for gold instead of planting food, so when winter came there was not enough to eat."
+              },
+              {
+                "id": "h12-0-c3",
+                "question": "In the sentence 'In the winter of 1609-1610, called the starving time, food ran out,' what does the phrase 'starving time' mean?",
+                "answer": "It was a terrible winter when food ran out and many settlers starved. Only 60 of 500 settlers survived."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h12-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Jamestown's hard years. Tell why the settlers struggled, what happened in the starving time, and how the colony finally survived.",
+                "guidance": "Include: the gold hunt instead of planting food, the swampy land and disease, the starving time winter when only 60 of 500 survived, and how tobacco farming saved the colony. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h12-0-vw1",
+                "prompt": "Use each word in a sentence about Jamestown's hard years.",
+                "words": [
+                  "settler",
+                  "starving time"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -7857,7 +7849,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -7866,52 +7858,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h12-1-c1",
-                  "question": "In what written records does Angela's name appear?",
-                  "answer": "Her name appears in the colony records of Jamestown. Hers was one of the first African names written in English America."
-                },
-                {
-                  "id": "h12-1-c2",
-                  "question": "Why could some Africans in early Virginia gain freedom, but not later?",
-                  "answer": "At first Virginia had no laws of lifelong slavery, so some worked for a term of years and then gained freedom. Later, harsh laws turned African labor into lifelong, hereditary slavery."
-                },
-                {
-                  "id": "h12-1-c3",
-                  "question": "In the sentence 'harsh laws that turned African labor into lifelong, hereditary slavery,' what does the word 'hereditary' mean?",
-                  "answer": "It means passed down from parent to child, so the children of enslaved people were enslaved too."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h12-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Angela and the first Africans in Virginia. Tell how she arrived, what her life showed about early Virginia, and why her name still matters.",
-                  "guidance": "Include: her arrival in 1619 from a Portuguese slave ship, the fact that early Virginia had no lifelong slavery laws, the harsh later laws, and that remembering Angela honors all the unnamed people who built America."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h12-1-vw1",
-                  "prompt": "Use each word in a sentence about early colonial Virginia.",
-                  "words": [
-                    "charter",
-                    "settler"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h12-1-c1",
+                "question": "In what written records does Angela's name appear?",
+                "answer": "Her name appears in the colony records of Jamestown. Hers was one of the first African names written in English America."
+              },
+              {
+                "id": "h12-1-c2",
+                "question": "Why could some Africans in early Virginia gain freedom, but not later?",
+                "answer": "At first Virginia had no laws of lifelong slavery, so some worked for a term of years and then gained freedom. Later, harsh laws turned African labor into lifelong, hereditary slavery."
+              },
+              {
+                "id": "h12-1-c3",
+                "question": "In the sentence 'harsh laws that turned African labor into lifelong, hereditary slavery,' what does the word 'hereditary' mean?",
+                "answer": "It means passed down from parent to child, so the children of enslaved people were enslaved too."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h12-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Angela and the first Africans in Virginia. Tell how she arrived, what her life showed about early Virginia, and why her name still matters.",
+                "guidance": "Include: her arrival in 1619 from a Portuguese slave ship, the fact that early Virginia had no lifelong slavery laws, the harsh later laws, and that remembering Angela honors all the unnamed people who built America. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h12-1-vw1",
+                "prompt": "Use each word in a sentence about early colonial Virginia.",
+                "words": [
+                  "charter",
+                  "settler"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -7985,7 +7977,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -7994,47 +7986,47 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s12-0-c2",
-                  "question": "Why would cutting down many rainforest trees cause the rain to stop?",
-                  "answer": "Trees release water vapor that forms clouds, which rain back down. Cutting too many trees breaks the cycle."
-                },
-                {
-                  "id": "s12-0-c3",
-                  "question": "In the sentence 'The forest floor is dim and damp,' what does the word 'dim' mean?",
-                  "answer": "Dark, with very little light, because the thick layers of leaves above block the sun."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s12-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about the layers of the rainforest. Name the layers from top to bottom and tell what lives in each.",
-                  "guidance": "Include: the emergent layer, canopy, understory, and forest floor, one animal that lives in each layer, and how rain feeds the layers from top to bottom."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s12-0-vw1",
-                  "prompt": "Use each word in a sentence about the rainforest.",
-                  "words": [
-                    "canopy",
-                    "drought"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s12-0-c2",
+                "question": "Why would cutting down many rainforest trees cause the rain to stop?",
+                "answer": "Trees release water vapor that forms clouds, which rain back down. Cutting too many trees breaks the cycle."
+              },
+              {
+                "id": "s12-0-c3",
+                "question": "In the sentence 'The forest floor is dim and damp,' what does the word 'dim' mean?",
+                "answer": "Dark, with very little light, because the thick layers of leaves above block the sun."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s12-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about the layers of the rainforest. Name the layers from top to bottom and tell what lives in each.",
+                "guidance": "Include: the emergent layer, canopy, understory, and forest floor, one animal that lives in each layer, and how rain feeds the layers from top to bottom. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s12-0-vw1",
+                "prompt": "Use each word in a sentence about the rainforest.",
+                "words": [
+                  "canopy",
+                  "drought"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -8125,7 +8117,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -8134,51 +8126,51 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s12-1-c1",
-                  "question": "How much of Earth's land species do rainforests hold?",
-                  "answer": "About half of all land species, even though rainforests cover only a small part of Earth."
-                },
-                {
-                  "id": "s12-1-c2",
-                  "question": "Why is it hard for scientists to count all the animals in a rainforest?",
-                  "answer": "Many species hide, and new species are still being discovered."
-                },
-                {
-                  "id": "s12-1-c3",
-                  "question": "In the sentence 'The rainforest is a library where most books have never been opened,' what does the author mean?",
-                  "answer": "The author means most rainforest species are still unknown to science, like unread books in a library."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s12-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about why rainforests are treasure chests of life. Tell how much life they hold, where scientists find it, and why we should protect them.",
-                  "guidance": "Include: about half of Earth's land species, animals found in different layers like the canopy, new species still being discovered, and why protecting rainforests matters."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s12-1-vw1",
-                  "prompt": "Use the word in a sentence about counting rainforest life.",
-                  "words": [
-                    "canopy"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s12-1-c1",
+                "question": "How much of Earth's land species do rainforests hold?",
+                "answer": "About half of all land species, even though rainforests cover only a small part of Earth."
+              },
+              {
+                "id": "s12-1-c2",
+                "question": "Why is it hard for scientists to count all the animals in a rainforest?",
+                "answer": "Many species hide, and new species are still being discovered."
+              },
+              {
+                "id": "s12-1-c3",
+                "question": "In the sentence 'The rainforest is a library where most books have never been opened,' what does the author mean?",
+                "answer": "The author means most rainforest species are still unknown to science, like unread books in a library."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s12-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about why rainforests are treasure chests of life. Tell how much life they hold, where scientists find it, and why we should protect them.",
+                "guidance": "Include: about half of Earth's land species, animals found in different layers like the canopy, new species still being discovered, and why protecting rainforests matters. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s12-1-vw1",
+                "prompt": "Use the word in a sentence about counting rainforest life.",
+                "words": [
+                  "canopy"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -8258,7 +8250,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -8420,7 +8412,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -8429,52 +8421,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h13-0-c1",
-                  "question": "What did the Pilgrims sign before leaving the Mayflower?",
-                  "answer": "The Mayflower Compact, an agreement to make fair laws and work together."
-                },
-                {
-                  "id": "h13-0-c2",
-                  "question": "Why did half of the Pilgrims die in their first winter?",
-                  "answer": "Cold, hunger, and disease struck, and they did not yet know how to live off the new land."
-                },
-                {
-                  "id": "h13-0-c3",
-                  "question": "In the sentence 'They wanted religious freedom, a place to worship as they chose,' what does 'religious freedom' mean?",
-                  "answer": "It means the right to practice their religion in their own way without being stopped."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h13-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about the first Thanksgiving. Tell why the Pilgrims came to America, what happened in their first winter, and who helped them survive to celebrate.",
-                  "guidance": "Include: the Mayflower voyage and the search for religious freedom, the brutal first winter that killed half of them, Squanto and the Wampanoag teaching them to plant corn, and the 1621 harvest feast."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h13-0-vw1",
-                  "prompt": "Use each word in a sentence about the Pilgrims at Plymouth.",
-                  "words": [
-                    "compact",
-                    "harvest"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h13-0-c1",
+                "question": "What did the Pilgrims sign before leaving the Mayflower?",
+                "answer": "The Mayflower Compact, an agreement to make fair laws and work together."
+              },
+              {
+                "id": "h13-0-c2",
+                "question": "Why did half of the Pilgrims die in their first winter?",
+                "answer": "Cold, hunger, and disease struck, and they did not yet know how to live off the new land."
+              },
+              {
+                "id": "h13-0-c3",
+                "question": "In the sentence 'They wanted religious freedom, a place to worship as they chose,' what does 'religious freedom' mean?",
+                "answer": "It means the right to practice their religion in their own way without being stopped."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h13-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about the first Thanksgiving. Tell why the Pilgrims came to America, what happened in their first winter, and who helped them survive to celebrate.",
+                "guidance": "Include: the Mayflower voyage and the search for religious freedom, the brutal first winter that killed half of them, Squanto and the Wampanoag teaching them to plant corn, and the 1621 harvest feast. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h13-0-vw1",
+                "prompt": "Use each word in a sentence about the Pilgrims at Plymouth.",
+                "words": [
+                  "compact",
+                  "harvest"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -8547,52 +8539,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h13-1-c1",
-                  "question": "Who showed the Pilgrims how to plant corn with fish as fertilizer?",
-                  "answer": "Squanto."
-                },
-                {
-                  "id": "h13-1-c2",
-                  "question": "Why did the Pilgrims bury their dead at night?",
-                  "answer": "So Native watchers would not know how few of them were left."
-                },
-                {
-                  "id": "h13-1-c3",
-                  "question": "In the sentence 'The Pilgrims' first winter tested everything they had,' what does 'tested everything they had' mean?",
-                  "answer": "It means the winter pushed them to their limits, using all their strength and courage."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h13-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about how the Pilgrims survived their first winter. Tell what went wrong, what Squanto taught them, and why learning the land mattered more than strength.",
-                  "guidance": "Include: the leaking ship, the lost food, and the sickness; burying the dead at night; Squanto's lessons on corn, eels, and trade; and peace with Massasoit, the Wampanoag leader."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h13-1-vw1",
-                  "prompt": "Use each word in a sentence about the Pilgrims' first winter.",
-                  "words": [
-                    "persevere",
-                    "harvest"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h13-1-c1",
+                "question": "Who showed the Pilgrims how to plant corn with fish as fertilizer?",
+                "answer": "Squanto."
+              },
+              {
+                "id": "h13-1-c2",
+                "question": "Why did the Pilgrims bury their dead at night?",
+                "answer": "So Native watchers would not know how few of them were left."
+              },
+              {
+                "id": "h13-1-c3",
+                "question": "In the sentence 'The Pilgrims' first winter tested everything they had,' what does 'tested everything they had' mean?",
+                "answer": "It means the winter pushed them to their limits, using all their strength and courage."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h13-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about how the Pilgrims survived their first winter. Tell what went wrong, what Squanto taught them, and why learning the land mattered more than strength.",
+                "guidance": "Include: the leaking ship, the lost food, and the sickness; burying the dead at night; Squanto's lessons on corn, eels, and trade; and peace with Massasoit, the Wampanoag leader. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h13-1-vw1",
+                "prompt": "Use each word in a sentence about the Pilgrims' first winter.",
+                "words": [
+                  "persevere",
+                  "harvest"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -8654,7 +8646,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -8663,52 +8655,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s13-0-c1",
-                  "question": "What is an adaptation?",
-                  "answer": "A body part or behavior that helps a living thing survive."
-                },
-                {
-                  "id": "s13-0-c2",
-                  "question": "How do penguins stay warm without thick fur like a polar bear?",
-                  "answer": "They huddle together to share warmth. Huddling is a behavior adaptation."
-                },
-                {
-                  "id": "s13-0-c3",
-                  "question": "In the sentence 'Every strange beak, foot, and feather tells a story of a problem nature solved,' what does the author mean?",
-                  "answer": "The author means each odd body part helped solve a survival problem, like getting food or staying warm."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s13-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about adaptations. Tell what an adaptation is and give three examples of animals whose body parts or behaviors solve a survival problem.",
-                  "guidance": "Include: the definition of adaptation, one body-part example (like the polar bear's thick fur or the cactus's waxy skin), one behavior example (like penguins huddling or opossums playing dead), and one extreme example (like the bombardier beetle or the arctic ground squirrel)."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s13-0-vw1",
-                  "prompt": "Use each word in a sentence about adaptations.",
-                  "words": [
-                    "adapt",
-                    "feather"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s13-0-c1",
+                "question": "What is an adaptation?",
+                "answer": "A body part or behavior that helps a living thing survive."
+              },
+              {
+                "id": "s13-0-c2",
+                "question": "How do penguins stay warm without thick fur like a polar bear?",
+                "answer": "They huddle together to share warmth. Huddling is a behavior adaptation."
+              },
+              {
+                "id": "s13-0-c3",
+                "question": "In the sentence 'Every strange beak, foot, and feather tells a story of a problem nature solved,' what does the author mean?",
+                "answer": "The author means each odd body part helped solve a survival problem, like getting food or staying warm."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s13-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about adaptations. Tell what an adaptation is and give three examples of animals whose body parts or behaviors solve a survival problem.",
+                "guidance": "Include: the definition of adaptation, one body-part example (like the polar bear's thick fur or the cactus's waxy skin), one behavior example (like penguins huddling or opossums playing dead), and one extreme example (like the bombardier beetle or the arctic ground squirrel). Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s13-0-vw1",
+                "prompt": "Use each word in a sentence about adaptations.",
+                "words": [
+                  "adapt",
+                  "feather"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -8805,51 +8797,51 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s13-1-c1",
-                  "question": "What are the three purposes scientists use to sort adaptations?",
-                  "answer": "Get food, stay safe, and handle weather."
-                },
-                {
-                  "id": "s13-1-c2",
-                  "question": "A giraffe's long neck reaches high leaves and spots danger far away. What does this tell you about its purpose?",
-                  "answer": "It does double duty. The long neck helps the giraffe get food and stay safe at the same time."
-                },
-                {
-                  "id": "s13-1-c3",
-                  "question": "In the sentence 'Some adaptations do double duty,' what does the phrase 'double duty' mean?",
-                  "answer": "It means the adaptation does two jobs at once."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s13-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about sorting adaptations by purpose. Give one example each for getting food, staying safe, and handling weather, plus one adaptation that does double duty.",
-                  "guidance": "Include: one food example (a hawk's sharp talons or an anteater's long tongue), one safety example (a turtle's shell or a skunk's spray), one weather example (a fox's thick coat or a camel's hump), and the giraffe's long neck as double duty."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s13-1-vw1",
-                  "prompt": "Use the word in a sentence about sorting adaptations by purpose.",
-                  "words": [
-                    "adapt"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s13-1-c1",
+                "question": "What are the three purposes scientists use to sort adaptations?",
+                "answer": "Get food, stay safe, and handle weather."
+              },
+              {
+                "id": "s13-1-c2",
+                "question": "A giraffe's long neck reaches high leaves and spots danger far away. What does this tell you about its purpose?",
+                "answer": "It does double duty. The long neck helps the giraffe get food and stay safe at the same time."
+              },
+              {
+                "id": "s13-1-c3",
+                "question": "In the sentence 'Some adaptations do double duty,' what does the phrase 'double duty' mean?",
+                "answer": "It means the adaptation does two jobs at once."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s13-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about sorting adaptations by purpose. Give one example each for getting food, staying safe, and handling weather, plus one adaptation that does double duty.",
+                "guidance": "Include: one food example (a hawk's sharp talons or an anteater's long tongue), one safety example (a turtle's shell or a skunk's spray), one weather example (a fox's thick coat or a camel's hump), and the giraffe's long neck as double duty. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s13-1-vw1",
+                "prompt": "Use the word in a sentence about sorting adaptations by purpose.",
+                "words": [
+                  "adapt"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -8929,7 +8921,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -9089,7 +9081,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -9098,47 +9090,47 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h14-0-c2",
-                  "question": "Why did New Englanders become fishers, shipbuilders, and traders instead of farmers?",
-                  "answer": "New England had rocky soil and cold winters, so farming was hard there."
-                },
-                {
-                  "id": "h14-0-c3",
-                  "question": "In the sentence 'Though all were English colonies, daily life in Massachusetts felt very different,' what does the word 'colonies' mean?",
-                  "answer": "Settlements ruled by England. The thirteen colonies were communities along the Atlantic coast."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h14-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences comparing two colonial regions. Tell how the land and weather shaped each region's way of life.",
-                  "guidance": "Include: which two regions you chose, what the land and weather were like in each, and what work people did there. For example, New England had rocky soil so people fished and built ships, while the Southern Colonies grew tobacco and rice."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h14-0-vw1",
-                  "prompt": "Use each word in a sentence about the thirteen colonies.",
-                  "words": [
-                    "colony",
-                    "region"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h14-0-c2",
+                "question": "Why did New Englanders become fishers, shipbuilders, and traders instead of farmers?",
+                "answer": "New England had rocky soil and cold winters, so farming was hard there."
+              },
+              {
+                "id": "h14-0-c3",
+                "question": "In the sentence 'Though all were English colonies, daily life in Massachusetts felt very different,' what does the word 'colonies' mean?",
+                "answer": "Settlements ruled by England. The thirteen colonies were communities along the Atlantic coast."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h14-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences comparing two colonial regions. Tell how the land and weather shaped each region's way of life.",
+                "guidance": "Include: which two regions you chose, what the land and weather were like in each, and what work people did there. For example, New England had rocky soil so people fished and built ships, while the Southern Colonies grew tobacco and rice. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h14-0-vw1",
+                "prompt": "Use each word in a sentence about the thirteen colonies.",
+                "words": [
+                  "colony",
+                  "region"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -9211,52 +9203,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h14-1-c1",
-                  "question": "Who built the grand homes and churches of the colonial South?",
-                  "answer": "Enslaved Black craftspeople. Black carpenters framed the houses, bricklayers laid the walls, and blacksmiths forged the hinges and tools."
-                },
-                {
-                  "id": "h14-1-c2",
-                  "question": "Why do we not know the names of most of these builders?",
-                  "answer": "Their names were rarely recorded in history books, even though their work still stands."
-                },
-                {
-                  "id": "h14-1-c3",
-                  "question": "In the sentence 'Their names rarely appear in history books, but their work still stands,' what does 'their work still stands' mean?",
-                  "answer": "It means the buildings they made are still standing today in places like Williamsburg and Charleston."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h14-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about the enslaved Black builders of the colonial South. Tell what skills they had, what they built, and why their story matters.",
-                  "guidance": "Include: the trades they practiced (carpentry, bricklaying, blacksmithing), how masters rented them out for profit, and the fact that their buildings still stand even though their names were never recorded."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h14-1-vw1",
-                  "prompt": "Use each word in a sentence about colonial builders.",
-                  "words": [
-                    "craftsman",
-                    "colony"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h14-1-c1",
+                "question": "Who built the grand homes and churches of the colonial South?",
+                "answer": "Enslaved Black craftspeople. Black carpenters framed the houses, bricklayers laid the walls, and blacksmiths forged the hinges and tools."
+              },
+              {
+                "id": "h14-1-c2",
+                "question": "Why do we not know the names of most of these builders?",
+                "answer": "Their names were rarely recorded in history books, even though their work still stands."
+              },
+              {
+                "id": "h14-1-c3",
+                "question": "In the sentence 'Their names rarely appear in history books, but their work still stands,' what does 'their work still stands' mean?",
+                "answer": "It means the buildings they made are still standing today in places like Williamsburg and Charleston."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h14-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about the enslaved Black builders of the colonial South. Tell what skills they had, what they built, and why their story matters.",
+                "guidance": "Include: the trades they practiced (carpentry, bricklaying, blacksmithing), how masters rented them out for profit, and the fact that their buildings still stand even though their names were never recorded. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h14-1-vw1",
+                "prompt": "Use each word in a sentence about colonial builders.",
+                "words": [
+                  "craftsman",
+                  "colony"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -9318,7 +9310,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -9327,51 +9319,51 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s14-0-c1",
-                  "question": "How does the Arctic fox's fur change with the seasons?",
-                  "answer": "It is brown in summer and white in winter."
-                },
-                {
-                  "id": "s14-0-c2",
-                  "question": "Why would a stick insect survive better than a bright green beetle on a brown twig?",
-                  "answer": "The stick insect looks exactly like a twig, so predators cannot see it. The bright beetle stands out."
-                },
-                {
-                  "id": "s14-0-c3",
-                  "question": "In the sentence 'A stick insect looks exactly like a twig,' what does the word 'camouflage' mean?",
-                  "answer": "Camouflage means blending into your surroundings so you are hard to see."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s14-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about camouflage. Tell what camouflage is, give three examples of animals that use it, and explain why the best hiders are the ones you never see.",
-                  "guidance": "Include: the definition (blending into surroundings), the polar bear, the stick insect, and the Arctic fox or chameleon as examples, and the idea that camouflage helps both hunters and prey."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s14-0-vw1",
-                  "prompt": "Use the word in a sentence about camouflage.",
-                  "words": [
-                    "disguise"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s14-0-c1",
+                "question": "How does the Arctic fox's fur change with the seasons?",
+                "answer": "It is brown in summer and white in winter."
+              },
+              {
+                "id": "s14-0-c2",
+                "question": "Why would a stick insect survive better than a bright green beetle on a brown twig?",
+                "answer": "The stick insect looks exactly like a twig, so predators cannot see it. The bright beetle stands out."
+              },
+              {
+                "id": "s14-0-c3",
+                "question": "In the sentence 'A stick insect looks exactly like a twig,' what does the word 'camouflage' mean?",
+                "answer": "Camouflage means blending into your surroundings so you are hard to see."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s14-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about camouflage. Tell what camouflage is, give three examples of animals that use it, and explain why the best hiders are the ones you never see.",
+                "guidance": "Include: the definition (blending into surroundings), the polar bear, the stick insect, and the Arctic fox or chameleon as examples, and the idea that camouflage helps both hunters and prey. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s14-0-vw1",
+                "prompt": "Use the word in a sentence about camouflage.",
+                "words": [
+                  "disguise"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -9472,51 +9464,51 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s14-1-c1",
-                  "question": "Why do predators leave the harmless king snake alone?",
-                  "answer": "It copies the deadly coral snake's red, yellow, and black bands, so predators think it is dangerous."
-                },
-                {
-                  "id": "s14-1-c2",
-                  "question": "Why does the viceroy butterfly copy the monarch?",
-                  "answer": "The monarch tastes terrible to birds, so birds avoid the viceroy too."
-                },
-                {
-                  "id": "s14-1-c3",
-                  "question": "In the sentence 'The mimic octopus can copy a lionfish, a sea snake, or a jellyfish,' what does the word 'copy' mean?",
-                  "answer": "It means the octopus changes its shape and looks to resemble a dangerous animal so predators stay away."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s14-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about mimicry. Tell how mimicry differs from camouflage and give three examples of mimics and what they copy.",
-                  "guidance": "Include: that camouflage blends in while mimicry copies something else, the king snake copying the coral snake, the viceroy copying the monarch, and one more example (the owl-eye moth spots, the walking stick, or the mimic octopus)."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s14-1-vw1",
-                  "prompt": "Use the word in a sentence about mimicry.",
-                  "words": [
-                    "disguise"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s14-1-c1",
+                "question": "Why do predators leave the harmless king snake alone?",
+                "answer": "It copies the deadly coral snake's red, yellow, and black bands, so predators think it is dangerous."
+              },
+              {
+                "id": "s14-1-c2",
+                "question": "Why does the viceroy butterfly copy the monarch?",
+                "answer": "The monarch tastes terrible to birds, so birds avoid the viceroy too."
+              },
+              {
+                "id": "s14-1-c3",
+                "question": "In the sentence 'The mimic octopus can copy a lionfish, a sea snake, or a jellyfish,' what does the word 'copy' mean?",
+                "answer": "It means the octopus changes its shape and looks to resemble a dangerous animal so predators stay away."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s14-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about mimicry. Tell how mimicry differs from camouflage and give three examples of mimics and what they copy.",
+                "guidance": "Include: that camouflage blends in while mimicry copies something else, the king snake copying the coral snake, the viceroy copying the monarch, and one more example (the owl-eye moth spots, the walking stick, or the mimic octopus). Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s14-1-vw1",
+                "prompt": "Use the word in a sentence about mimicry.",
+                "words": [
+                  "disguise"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -9596,7 +9588,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -9758,7 +9750,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -9767,52 +9759,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h15-0-c1",
-                  "question": "At what age might a colonial boy become an apprentice?",
-                  "answer": "Around age twelve."
-                },
-                {
-                  "id": "h15-0-c2",
-                  "question": "Why did colonial children have to work so hard?",
-                  "answer": "Families depended on every member. There were no weekends off, and work began at sunrise and ended at sunset."
-                },
-                {
-                  "id": "h15-0-c3",
-                  "question": "In the sentence 'He would work for years without pay, learning to be a blacksmith, printer, or carpenter,' what does the word 'apprentice' mean?",
-                  "answer": "A young person who moves in with a master craftsman and works without pay to learn a trade."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h15-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about a school day for a colonial child. Describe where the child learns, what skills are taught, and how the day feels.",
-                  "guidance": "Include: where the child learns (a dame school, at home, or in a master's shop as an apprentice), the skills taught (reading, cooking, sewing, spinning, or a trade like blacksmithing), and how the long workday compares to your school day today."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h15-0-vw1",
-                  "prompt": "Use each word in a sentence about colonial childhood.",
-                  "words": [
-                    "apprentice",
-                    "dame school"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h15-0-c1",
+                "question": "At what age might a colonial boy become an apprentice?",
+                "answer": "Around age twelve."
+              },
+              {
+                "id": "h15-0-c2",
+                "question": "Why did colonial children have to work so hard?",
+                "answer": "Families depended on every member. There were no weekends off, and work began at sunrise and ended at sunset."
+              },
+              {
+                "id": "h15-0-c3",
+                "question": "In the sentence 'He would work for years without pay, learning to be a blacksmith, printer, or carpenter,' what does the word 'apprentice' mean?",
+                "answer": "A young person who moves in with a master craftsman and works without pay to learn a trade."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h15-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about a school day for a colonial child. Describe where the child learns, what skills are taught, and how the day feels.",
+                "guidance": "Include: where the child learns (a dame school, at home, or in a master's shop as an apprentice), the skills taught (reading, cooking, sewing, spinning, or a trade like blacksmithing), and how the long workday compares to your school day today. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h15-0-vw1",
+                "prompt": "Use each word in a sentence about colonial childhood.",
+                "words": [
+                  "apprentice",
+                  "dame school"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -9885,51 +9877,51 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "h15-1-c1",
-                  "question": "What did Phillis Wheatley publish in 1773?",
-                  "answer": "Her book of poems in London, making her the first African American woman to publish a book."
-                },
-                {
-                  "id": "h15-1-c2",
-                  "question": "Why was it remarkable that Wheatley wrote about freedom and the promise of America?",
-                  "answer": "Because she herself was enslaved when she wrote it."
-                },
-                {
-                  "id": "h15-1-c3",
-                  "question": "In the sentence 'Her poetry proved that genius has no color,' what does the author mean?",
-                  "answer": "The author means brilliance belongs to all people, no matter their race. An enslaved Black girl could be a great writer."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "h15-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Phillis Wheatley. Tell how she learned to read and write, what she wrote about, and why she belongs among America's first great writers.",
-                  "guidance": "Include: that she was brought to Boston as an enslaved girl, that the Wheatley family taught her and she learned English, Latin, and Greek, what her poems were about (freedom and faith), and that leaders like George Washington admired her work."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "h15-1-vw1",
-                  "prompt": "Use the word in a sentence about Phillis Wheatley's life.",
-                  "words": [
-                    "journey"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "h15-1-c1",
+                "question": "What did Phillis Wheatley publish in 1773?",
+                "answer": "Her book of poems in London, making her the first African American woman to publish a book."
+              },
+              {
+                "id": "h15-1-c2",
+                "question": "Why was it remarkable that Wheatley wrote about freedom and the promise of America?",
+                "answer": "Because she herself was enslaved when she wrote it."
+              },
+              {
+                "id": "h15-1-c3",
+                "question": "In the sentence 'Her poetry proved that genius has no color,' what does the author mean?",
+                "answer": "The author means brilliance belongs to all people, no matter their race. An enslaved Black girl could be a great writer."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h15-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Phillis Wheatley. Tell how she learned to read and write, what she wrote about, and why she belongs among America's first great writers.",
+                "guidance": "Include: that she was brought to Boston as an enslaved girl, that the Wheatley family taught her and she learned English, Latin, and Greek, what her poems were about (freedom and faith), and that leaders like George Washington admired her work. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "h15-1-vw1",
+                "prompt": "Use the word in a sentence about Phillis Wheatley's life.",
+                "words": [
+                  "journey"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -9991,7 +9983,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -10000,51 +9992,51 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s15-0-c1",
-                  "question": "Which animal makes the longest migration on Earth?",
-                  "answer": "The Arctic tern, which flies from the Arctic to Antarctica and back each year."
-                },
-                {
-                  "id": "s15-0-c2",
-                  "question": "Why do animals migrate even though the journey is dangerous?",
-                  "answer": "Because the destination offers what home cannot in that season: food, warmer weather, or safe places to have babies."
-                },
-                {
-                  "id": "s15-0-c3",
-                  "question": "In the sentence 'They navigate by the sun, the stars, Earth's magnetic field, and even smell,' what does the word 'navigate' mean?",
-                  "answer": "It means to find their way over long distances."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s15-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about migration. Tell what migration is, give three examples of migrating animals, and explain why the dangerous journey is worth it.",
-                  "guidance": "Include: the definition (seasonal movement from one place to another), the monarch butterflies, Arctic terns, and wildebeest as examples, how animals find their way (the sun, stars, magnetic field, and smell), and why they go (food, warmth, and safe places for babies)."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s15-0-vw1",
-                  "prompt": "Use the word in a sentence about animal migration.",
-                  "words": [
-                    "journey"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s15-0-c1",
+                "question": "Which animal makes the longest migration on Earth?",
+                "answer": "The Arctic tern, which flies from the Arctic to Antarctica and back each year."
+              },
+              {
+                "id": "s15-0-c2",
+                "question": "Why do animals migrate even though the journey is dangerous?",
+                "answer": "Because the destination offers what home cannot in that season: food, warmer weather, or safe places to have babies."
+              },
+              {
+                "id": "s15-0-c3",
+                "question": "In the sentence 'They navigate by the sun, the stars, Earth's magnetic field, and even smell,' what does the word 'navigate' mean?",
+                "answer": "It means to find their way over long distances."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s15-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about migration. Tell what migration is, give three examples of migrating animals, and explain why the dangerous journey is worth it.",
+                "guidance": "Include: the definition (seasonal movement from one place to another), the monarch butterflies, Arctic terns, and wildebeest as examples, how animals find their way (the sun, stars, magnetic field, and smell), and why they go (food, warmth, and safe places for babies). Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s15-0-vw1",
+                "prompt": "Use the word in a sentence about animal migration.",
+                "words": [
+                  "journey"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -10145,51 +10137,51 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer each question in your own words using the reading.",
-              "items": [
-                {
-                  "id": "s15-1-c1",
-                  "question": "How does a hibernating bear survive months without eating?",
-                  "answer": "Its heartbeat slows, its temperature drops, and it lives off stored body fat."
-                },
-                {
-                  "id": "s15-1-c2",
-                  "question": "Why might doctors study hibernating bears?",
-                  "answer": "Scientists wonder if slowing the human body could help trauma patients or astronauts on long space trips."
-                },
-                {
-                  "id": "s15-1-c3",
-                  "question": "In the sentence 'Hibernation is one of nature's cleverest energy-saving plans,' what does the phrase 'energy-saving' mean?",
-                  "answer": "It means the animal uses very little energy, so it can survive winter without eating."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences. Use the guidance to help you.",
-              "items": [
-                {
-                  "id": "s15-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about hibernation. Tell what happens inside a hibernating animal's body, and tell how hibernation research might help people one day.",
-                  "guidance": "Include: what happens to the heartbeat, temperature, and food (stored body fat), one animal that truly hibernates (a bear or ground squirrel), one that only naps (a raccoon or skunk), and how studying bears might help trauma patients or astronauts."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write an original sentence for each word. Show you know what the word means.",
-              "items": [
-                {
-                  "id": "s15-1-vw1",
-                  "prompt": "Use the word in a sentence about how animals survive winter.",
-                  "words": [
-                    "journey"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer each question in your own words using the reading.",
+            "items": [
+              {
+                "id": "s15-1-c1",
+                "question": "How does a hibernating bear survive months without eating?",
+                "answer": "Its heartbeat slows, its temperature drops, and it lives off stored body fat."
+              },
+              {
+                "id": "s15-1-c2",
+                "question": "Why might doctors study hibernating bears?",
+                "answer": "Scientists wonder if slowing the human body could help trauma patients or astronauts on long space trips."
+              },
+              {
+                "id": "s15-1-c3",
+                "question": "In the sentence 'Hibernation is one of nature's cleverest energy-saving plans,' what does the phrase 'energy-saving' mean?",
+                "answer": "It means the animal uses very little energy, so it can survive winter without eating."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s15-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about hibernation. Tell what happens inside a hibernating animal's body, and tell how hibernation research might help people one day.",
+                "guidance": "Include: what happens to the heartbeat, temperature, and food (stored body fat), one animal that truly hibernates (a bear or ground squirrel), one that only naps (a raccoon or skunk), and how studying bears might help trauma patients or astronauts. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write an original sentence for each word. Show you know what the word means.",
+            "items": [
+              {
+                "id": "s15-1-vw1",
+                "prompt": "Use the word in a sentence about how animals survive winter.",
+                "words": [
+                  "journey"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -10269,7 +10261,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -10431,7 +10423,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -10440,52 +10432,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h16-0-c1",
-                  "question": "Which two countries both claimed the Ohio River valley in the 1750s?",
-                  "answer": "France and Britain both claimed the Ohio River valley, a rich land of forests and furs."
-                },
-                {
-                  "id": "h16-0-c2",
-                  "question": "Why do you think France made strong alliances with Native nations like the Huron and Algonquin?",
-                  "answer": "France had fewer settlers than Britain, so it needed Native partners for help in the war and the fur trade."
-                },
-                {
-                  "id": "h16-0-c3",
-                  "question": "The reading says, 'Fighting raged across the frontier, the wild edge of settlement.' What does frontier mean in this sentence?",
-                  "answer": "The frontier was the wild edge of settlement, the land where few colonists lived yet."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h16-0-w1",
-                  "prompt": "Why did the French and Indian War start? Write a paragraph of 4 to 6 sentences explaining your answer.",
-                  "guidance": "Tell who wanted the Ohio River valley and why the land was valuable. Explain who helped France and who helped Britain. Tell how the war ended and what Britain did to pay for it. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h16-0-vw1",
-                  "prompt": "Use each word in a sentence about the French and Indian War.",
-                  "words": [
-                    "alliance",
-                    "frontier"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h16-0-c1",
+                "question": "Which two countries both claimed the Ohio River valley in the 1750s?",
+                "answer": "France and Britain both claimed the Ohio River valley, a rich land of forests and furs."
+              },
+              {
+                "id": "h16-0-c2",
+                "question": "Why do you think France made strong alliances with Native nations like the Huron and Algonquin?",
+                "answer": "France had fewer settlers than Britain, so it needed Native partners for help in the war and the fur trade."
+              },
+              {
+                "id": "h16-0-c3",
+                "question": "The reading says, 'Fighting raged across the frontier, the wild edge of settlement.' What does frontier mean in this sentence?",
+                "answer": "The frontier was the wild edge of settlement, the land where few colonists lived yet."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h16-0-w1",
+                "prompt": "Why did the French and Indian War start? Write a paragraph of 4 to 6 sentences explaining your answer.",
+                "guidance": "Tell who wanted the Ohio River valley and why the land was valuable. Explain who helped France and who helped Britain. Tell how the war ended and what Britain did to pay for it. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h16-0-vw1",
+                "prompt": "Use each word in a sentence about the French and Indian War.",
+                "words": [
+                  "alliance",
+                  "frontier"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -10558,52 +10550,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h16-1-c1",
-                  "question": "Who served in the colonial militias during the French and Indian War?",
-                  "answer": "Free Black men served, and some enslaved men were sent by their masters to fight in their place."
-                },
-                {
-                  "id": "h16-1-c2",
-                  "question": "Why did many Black veterans use their military service to claim freedom?",
-                  "answer": "They had fought for America, so they believed America's promises of liberty should apply to them too."
-                },
-                {
-                  "id": "h16-1-c3",
-                  "question": "The reading says, 'The war ended French power in North America, but the fight for liberty was just beginning.' What does liberty mean in this sentence?",
-                  "answer": "Liberty means freedom, the right to live free and make your own choices."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h16-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Black soldiers in the French and Indian War.",
-                  "guidance": "Tell who these soldiers were and what jobs they did in the war. Explain what some of them gained from their service. Tell what their service shows about the fight for liberty in America. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h16-1-vw1",
-                  "prompt": "Use each word in a sentence about Black soldiers in colonial militias.",
-                  "words": [
-                    "treaty",
-                    "enemy"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h16-1-c1",
+                "question": "Who served in the colonial militias during the French and Indian War?",
+                "answer": "Free Black men served, and some enslaved men were sent by their masters to fight in their place."
+              },
+              {
+                "id": "h16-1-c2",
+                "question": "Why did many Black veterans use their military service to claim freedom?",
+                "answer": "They had fought for America, so they believed America's promises of liberty should apply to them too."
+              },
+              {
+                "id": "h16-1-c3",
+                "question": "The reading says, 'The war ended French power in North America, but the fight for liberty was just beginning.' What does liberty mean in this sentence?",
+                "answer": "Liberty means freedom, the right to live free and make your own choices."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h16-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Black soldiers in the French and Indian War.",
+                "guidance": "Tell who these soldiers were and what jobs they did in the war. Explain what some of them gained from their service. Tell what their service shows about the fight for liberty in America. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h16-1-vw1",
+                "prompt": "Use each word in a sentence about Black soldiers in colonial militias.",
+                "words": [
+                  "treaty",
+                  "enemy"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -10665,7 +10657,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -10674,52 +10666,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s16-0-c1",
-                  "question": "How many bones does your skeleton have?",
-                  "answer": "Your skeleton has 206 bones."
-                },
-                {
-                  "id": "s16-0-c2",
-                  "question": "How can your skeleton be strong enough to hold you up but still let you bend and twist?",
-                  "answer": "Bones are strong, and joints connect them so they can move. Your spine is a stack of small bones that bend and twist."
-                },
-                {
-                  "id": "s16-0-c3",
-                  "question": "The reading says, 'Your skeleton is a diary written in calcium.' What does this comparison mean?",
-                  "answer": "It means bones record what happened in a person's life, like age, diet, and injuries, the way a diary records events."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s16-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about your amazing skeleton.",
-                  "guidance": "Tell what your skeleton does for your body. Name two bones and explain what each one protects or does. Tell how joints help your bones move. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s16-0-vw1",
-                  "prompt": "Use each word in a sentence about your skeleton.",
-                  "words": [
-                    "joint",
-                    "alliance"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s16-0-c1",
+                "question": "How many bones does your skeleton have?",
+                "answer": "Your skeleton has 206 bones."
+              },
+              {
+                "id": "s16-0-c2",
+                "question": "How can your skeleton be strong enough to hold you up but still let you bend and twist?",
+                "answer": "Bones are strong, and joints connect them so they can move. Your spine is a stack of small bones that bend and twist."
+              },
+              {
+                "id": "s16-0-c3",
+                "question": "The reading says, 'Your skeleton is a diary written in calcium.' What does this comparison mean?",
+                "answer": "It means bones record what happened in a person's life, like age, diet, and injuries, the way a diary records events."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s16-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about your amazing skeleton.",
+                "guidance": "Tell what your skeleton does for your body. Name two bones and explain what each one protects or does. Tell how joints help your bones move. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s16-0-vw1",
+                "prompt": "Use each word in a sentence about your skeleton.",
+                "words": [
+                  "joint",
+                  "alliance"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -10820,47 +10812,47 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s16-1-c2",
-                  "question": "Why do you think scientists group the 206 bones instead of counting them one by one?",
-                  "answer": "Grouping makes a big number easier to count and remember, like counting by tens."
-                },
-                {
-                  "id": "s16-1-c3",
-                  "question": "The reading says, 'Children who play and run bank bone strength for life.' What does bank mean in this sentence?",
-                  "answer": "Bank means to save up, the way you save money in a bank. Playing and running saves bone strength for later in life."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s16-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about counting the bones in your body.",
-                  "guidance": "Tell where most of your bones are found. Give the numbers for the hands, feet, skull, spine, and ribs. Explain why exercise matters for bone strength. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s16-1-vw1",
-                  "prompt": "Use each word in a sentence about keeping your bones strong.",
-                  "words": [
-                    "joint",
-                    "enemy"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s16-1-c2",
+                "question": "Why do you think scientists group the 206 bones instead of counting them one by one?",
+                "answer": "Grouping makes a big number easier to count and remember, like counting by tens."
+              },
+              {
+                "id": "s16-1-c3",
+                "question": "The reading says, 'Children who play and run bank bone strength for life.' What does bank mean in this sentence?",
+                "answer": "Bank means to save up, the way you save money in a bank. Playing and running saves bone strength for later in life."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s16-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about counting the bones in your body.",
+                "guidance": "Tell where most of your bones are found. Give the numbers for the hands, feet, skull, spine, and ribs. Explain why exercise matters for bone strength. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s16-1-vw1",
+                "prompt": "Use each word in a sentence about keeping your bones strong.",
+                "words": [
+                  "joint",
+                  "enemy"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -10940,7 +10932,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -11084,7 +11076,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -11093,52 +11085,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h17-0-c1",
-                  "question": "What did the Stamp Act tax?",
-                  "answer": "The Stamp Act taxed every piece of paper, from newspapers to playing cards."
-                },
-                {
-                  "id": "h17-0-c2",
-                  "question": "Why were the colonists angry about the taxes even more than about the money itself?",
-                  "answer": "They had no representatives in Parliament, so they believed the taxes were unfair. Their cry was no taxation without representation."
-                },
-                {
-                  "id": "h17-0-c3",
-                  "question": "The reading says, 'Under pressure, Parliament agreed to repeal the Stamp Act.' What does repeal mean in this sentence?",
-                  "answer": "Repeal means to cancel or take back a law."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h17-0-w1",
-                  "prompt": "Imagine you are a colonist making a protest poster against British taxes. Write a paragraph of 4 to 6 sentences explaining what your poster says and why.",
-                  "guidance": "Tell which tax your poster protests and why it is unfair. Use the colonists' cry of no taxation without representation. Tell what action you want other colonists to take, like a boycott. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h17-0-vw1",
-                  "prompt": "Use each word in a sentence about taxes and protests.",
-                  "words": [
-                    "boycott",
-                    "repeal"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h17-0-c1",
+                "question": "What did the Stamp Act tax?",
+                "answer": "The Stamp Act taxed every piece of paper, from newspapers to playing cards."
+              },
+              {
+                "id": "h17-0-c2",
+                "question": "Why were the colonists angry about the taxes even more than about the money itself?",
+                "answer": "They had no representatives in Parliament, so they believed the taxes were unfair. Their cry was no taxation without representation."
+              },
+              {
+                "id": "h17-0-c3",
+                "question": "The reading says, 'Under pressure, Parliament agreed to repeal the Stamp Act.' What does repeal mean in this sentence?",
+                "answer": "Repeal means to cancel or take back a law."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h17-0-w1",
+                "prompt": "Imagine you are a colonist making a protest poster against British taxes. Write a paragraph of 4 to 6 sentences explaining what your poster says and why.",
+                "guidance": "Tell which tax your poster protests and why it is unfair. Use the colonists' cry of no taxation without representation. Tell what action you want other colonists to take, like a boycott. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h17-0-vw1",
+                "prompt": "Use each word in a sentence about taxes and protests.",
+                "words": [
+                  "boycott",
+                  "repeal"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -11241,7 +11233,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -11250,52 +11242,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h17-1-c1",
-                  "question": "Who was the first colonist to fall at the Boston Massacre?",
-                  "answer": "Crispus Attucks, a Black sailor of African and Native ancestry who had escaped slavery."
-                },
-                {
-                  "id": "h17-1-c2",
-                  "question": "Why did the patriots call the event the Boston Massacre instead of just a fight?",
-                  "answer": "They wanted to stir anger against Britain, and the name made the shooting sound like a cruel attack on colonists."
-                },
-                {
-                  "id": "h17-1-c3",
-                  "question": "The reading says, 'He ran from slavery toward freedom and found immortality in the cause of liberty.' What does immortality mean in this sentence?",
-                  "answer": "It means he will be remembered forever. His name lives on in monuments and history."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h17-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Crispus Attucks.",
-                  "guidance": "Tell who Attucks was and what happened to him on the night of the Boston Massacre. Explain why the patriots made him a symbol of liberty. Tell how he is honored today. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h17-1-vw1",
-                  "prompt": "Use each word in a sentence about Crispus Attucks and the Boston Massacre.",
-                  "words": [
-                    "protest",
-                    "freedom"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h17-1-c1",
+                "question": "Who was the first colonist to fall at the Boston Massacre?",
+                "answer": "Crispus Attucks, a Black sailor of African and Native ancestry who had escaped slavery."
+              },
+              {
+                "id": "h17-1-c2",
+                "question": "Why did the patriots call the event the Boston Massacre instead of just a fight?",
+                "answer": "They wanted to stir anger against Britain, and the name made the shooting sound like a cruel attack on colonists."
+              },
+              {
+                "id": "h17-1-c3",
+                "question": "The reading says, 'He ran from slavery toward freedom and found immortality in the cause of liberty.' What does immortality mean in this sentence?",
+                "answer": "It means he will be remembered forever. His name lives on in monuments and history."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h17-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Crispus Attucks.",
+                "guidance": "Tell who Attucks was and what happened to him on the night of the Boston Massacre. Explain why the patriots made him a symbol of liberty. Tell how he is honored today. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h17-1-vw1",
+                "prompt": "Use each word in a sentence about Crispus Attucks and the Boston Massacre.",
+                "words": [
+                  "protest",
+                  "freedom"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -11369,7 +11361,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -11378,52 +11370,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s17-0-c1",
-                  "question": "How do skeletal muscles work in pairs to move your arm?",
-                  "answer": "When one muscle tightens, the other relaxes. Bending your arm bulges the biceps while the triceps stretches."
-                },
-                {
-                  "id": "s17-0-c2",
-                  "question": "Why do muscles need exercise, food, and rest to stay strong?",
-                  "answer": "Exercise makes muscle fibers thicker and stronger, food gives them energy to work, and rest lets them recover."
-                },
-                {
-                  "id": "s17-0-c3",
-                  "question": "The reading says, 'Muscles work in pairs: when one tightens, the other relaxes.' What does relax mean in this sentence?",
-                  "answer": "Relax means to loosen or let go. The muscle stretches out instead of pulling tight."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s17-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about your muscles.",
-                  "guidance": "Tell what skeletal muscles do and how they work in pairs. Name another kind of muscle in your body and what it does. Explain what muscles need to stay strong. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s17-0-vw1",
-                  "prompt": "Use each word in a sentence about your muscles.",
-                  "words": [
-                    "flex",
-                    "freedom"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s17-0-c1",
+                "question": "How do skeletal muscles work in pairs to move your arm?",
+                "answer": "When one muscle tightens, the other relaxes. Bending your arm bulges the biceps while the triceps stretches."
+              },
+              {
+                "id": "s17-0-c2",
+                "question": "Why do muscles need exercise, food, and rest to stay strong?",
+                "answer": "Exercise makes muscle fibers thicker and stronger, food gives them energy to work, and rest lets them recover."
+              },
+              {
+                "id": "s17-0-c3",
+                "question": "The reading says, 'Muscles work in pairs: when one tightens, the other relaxes.' What does relax mean in this sentence?",
+                "answer": "Relax means to loosen or let go. The muscle stretches out instead of pulling tight."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s17-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about your muscles.",
+                "guidance": "Tell what skeletal muscles do and how they work in pairs. Name another kind of muscle in your body and what it does. Explain what muscles need to stay strong. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s17-0-vw1",
+                "prompt": "Use each word in a sentence about your muscles.",
+                "words": [
+                  "flex",
+                  "freedom"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -11524,52 +11516,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s17-1-c1",
-                  "question": "What does it mean when a muscle contracts?",
-                  "answer": "The muscle gets shorter and thicker, which pulls the bone."
-                },
-                {
-                  "id": "s17-1-c2",
-                  "question": "Why do runners need to strengthen both the front and back of their legs?",
-                  "answer": "Muscles work in pairs, so training only one side can cause injury. Balanced pairs keep the body working smoothly."
-                },
-                {
-                  "id": "s17-1-c3",
-                  "question": "The reading says, 'Stretching keeps muscles flexible so they do not get injured.' What does flexible mean in this sentence?",
-                  "answer": "Flexible means able to bend and stretch easily without tearing or hurting."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s17-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about how your muscles work in pairs.",
-                  "guidance": "Explain what happens when a muscle contracts. Tell why muscles cannot push, only pull. Give an example of a pair working together, like runners training the front and back of their legs. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s17-1-vw1",
-                  "prompt": "Use each word in a sentence about how muscle pairs work.",
-                  "words": [
-                    "flex",
-                    "freedom"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s17-1-c1",
+                "question": "What does it mean when a muscle contracts?",
+                "answer": "The muscle gets shorter and thicker, which pulls the bone."
+              },
+              {
+                "id": "s17-1-c2",
+                "question": "Why do runners need to strengthen both the front and back of their legs?",
+                "answer": "Muscles work in pairs, so training only one side can cause injury. Balanced pairs keep the body working smoothly."
+              },
+              {
+                "id": "s17-1-c3",
+                "question": "The reading says, 'Stretching keeps muscles flexible so they do not get injured.' What does flexible mean in this sentence?",
+                "answer": "Flexible means able to bend and stretch easily without tearing or hurting."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s17-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about how your muscles work in pairs.",
+                "guidance": "Explain what happens when a muscle contracts. Tell why muscles cannot push, only pull. Give an example of a pair working together, like runners training the front and back of their legs. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s17-1-vw1",
+                "prompt": "Use each word in a sentence about how muscle pairs work.",
+                "words": [
+                  "flex",
+                  "freedom"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -11649,7 +11641,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -11793,7 +11785,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -11802,52 +11794,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h18-0-c1",
-                  "question": "What did the Sons of Liberty do on the night of December 16, 1773?",
-                  "answer": "They boarded three ships in Boston Harbor and dumped 342 chests of tea into the water."
-                },
-                {
-                  "id": "h18-0-c2",
-                  "question": "Why did Britain's punishment of Boston unite the colonies instead of scaring them?",
-                  "answer": "The harsh laws angered colonists everywhere, so other colonies sent food and support to Boston, and leaders began meeting together."
-                },
-                {
-                  "id": "h18-0-c3",
-                  "question": "The reading says, 'It was an act of bold defiance that destroyed a fortune in tea.' What does defiance mean in this sentence?",
-                  "answer": "Defiance means openly refusing to obey. The colonists refused to accept the unfair tea tax."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h18-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about the Boston Tea Party, telling both sides of the story.",
-                  "guidance": "Tell why the Sons of Liberty dumped the tea and how they saw their protest. Tell how British leaders saw the same event. Explain what Britain did next and how the colonies reacted. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h18-0-vw1",
-                  "prompt": "Use each word in a sentence about the Boston Tea Party.",
-                  "words": [
-                    "defiance",
-                    "harbor"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h18-0-c1",
+                "question": "What did the Sons of Liberty do on the night of December 16, 1773?",
+                "answer": "They boarded three ships in Boston Harbor and dumped 342 chests of tea into the water."
+              },
+              {
+                "id": "h18-0-c2",
+                "question": "Why did Britain's punishment of Boston unite the colonies instead of scaring them?",
+                "answer": "The harsh laws angered colonists everywhere, so other colonies sent food and support to Boston, and leaders began meeting together."
+              },
+              {
+                "id": "h18-0-c3",
+                "question": "The reading says, 'It was an act of bold defiance that destroyed a fortune in tea.' What does defiance mean in this sentence?",
+                "answer": "Defiance means openly refusing to obey. The colonists refused to accept the unfair tea tax."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h18-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about the Boston Tea Party, telling both sides of the story.",
+                "guidance": "Tell why the Sons of Liberty dumped the tea and how they saw their protest. Tell how British leaders saw the same event. Explain what Britain did next and how the colonies reacted. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h18-0-vw1",
+                "prompt": "Use each word in a sentence about the Boston Tea Party.",
+                "words": [
+                  "defiance",
+                  "harbor"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -11950,7 +11942,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -11959,52 +11951,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h18-1-c1",
-                  "question": "What did the Coercive Acts do to Boston?",
-                  "answer": "They closed Boston Harbor until the tea was paid for and limited town meetings."
-                },
-                {
-                  "id": "h18-1-c2",
-                  "question": "How did punishment meant to isolate Boston end up uniting the colonies?",
-                  "answer": "Other colonies sent food and support, and leaders from twelve colonies met in Philadelphia to form the First Continental Congress."
-                },
-                {
-                  "id": "h18-1-c3",
-                  "question": "The reading says, 'The Coercive Acts backfired completely.' What does backfired mean in this sentence?",
-                  "answer": "Backfired means the plan had the opposite result. The punishment united the colonies instead of dividing them."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h18-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences comparing the two sides of the Boston Tea Party.",
-                  "guidance": "Tell how the Sons of Liberty saw the Tea Party and what they did carefully, like harming no one and cleaning the ships. Tell how British leaders saw it and why they passed the Coercive Acts. Explain which side's plan worked better and why. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h18-1-vw1",
-                  "prompt": "Use each word in a sentence about the two sides of the Boston Tea Party.",
-                  "words": [
-                    "rebel",
-                    "tax"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h18-1-c1",
+                "question": "What did the Coercive Acts do to Boston?",
+                "answer": "They closed Boston Harbor until the tea was paid for and limited town meetings."
+              },
+              {
+                "id": "h18-1-c2",
+                "question": "How did punishment meant to isolate Boston end up uniting the colonies?",
+                "answer": "Other colonies sent food and support, and leaders from twelve colonies met in Philadelphia to form the First Continental Congress."
+              },
+              {
+                "id": "h18-1-c3",
+                "question": "The reading says, 'The Coercive Acts backfired completely.' What does backfired mean in this sentence?",
+                "answer": "Backfired means the plan had the opposite result. The punishment united the colonies instead of dividing them."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h18-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences comparing the two sides of the Boston Tea Party.",
+                "guidance": "Tell how the Sons of Liberty saw the Tea Party and what they did carefully, like harming no one and cleaning the ships. Tell how British leaders saw it and why they passed the Coercive Acts. Explain which side's plan worked better and why. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h18-1-vw1",
+                "prompt": "Use each word in a sentence about the two sides of the Boston Tea Party.",
+                "words": [
+                  "rebel",
+                  "tax"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -12078,7 +12070,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -12087,52 +12079,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s18-0-c1",
-                  "question": "What happens to food in the small intestine?",
-                  "answer": "The small intestine, a tube over twenty feet long, soaks up nutrients from food into your blood."
-                },
-                {
-                  "id": "s18-0-c2",
-                  "question": "Why does your body need helpful organs like the liver and pancreas during digestion?",
-                  "answer": "The liver makes bile and the pancreas makes juices that break food down, so the intestines can soak up nutrients."
-                },
-                {
-                  "id": "s18-0-c3",
-                  "question": "The reading says, 'Your stomach, a stretchy bag that churns food like a washing machine.' What does churn mean in this sentence?",
-                  "answer": "Churn means to mix and stir around. The stomach mixes food the way a washing machine mixes clothes."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s18-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about your digestive system.",
-                  "guidance": "Tell where digestion starts and name the organs food passes through in order. Explain what the small intestine and large intestine each do. Tell what the liver and pancreas add to digestion. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s18-0-vw1",
-                  "prompt": "Use each word in a sentence about your digestive system.",
-                  "words": [
-                    "nutrient",
-                    "harbor"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s18-0-c1",
+                "question": "What happens to food in the small intestine?",
+                "answer": "The small intestine, a tube over twenty feet long, soaks up nutrients from food into your blood."
+              },
+              {
+                "id": "s18-0-c2",
+                "question": "Why does your body need helpful organs like the liver and pancreas during digestion?",
+                "answer": "The liver makes bile and the pancreas makes juices that break food down, so the intestines can soak up nutrients."
+              },
+              {
+                "id": "s18-0-c3",
+                "question": "The reading says, 'Your stomach, a stretchy bag that churns food like a washing machine.' What does churn mean in this sentence?",
+                "answer": "Churn means to mix and stir around. The stomach mixes food the way a washing machine mixes clothes."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s18-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about your digestive system.",
+                "guidance": "Tell where digestion starts and name the organs food passes through in order. Explain what the small intestine and large intestine each do. Tell what the liver and pancreas add to digestion. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s18-0-vw1",
+                "prompt": "Use each word in a sentence about your digestive system.",
+                "words": [
+                  "nutrient",
+                  "harbor"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -12233,52 +12225,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s18-1-c1",
-                  "question": "List the digestive organs in the order food passes through them.",
-                  "answer": "Mouth, esophagus, stomach, small intestine, large intestine."
-                },
-                {
-                  "id": "s18-1-c2",
-                  "question": "Why does knowing the order of the digestive organs help doctors?",
-                  "answer": "Doctors can follow food's path to find the problem. A stomachache's location tells them which organ to check first."
-                },
-                {
-                  "id": "s18-1-c3",
-                  "question": "The reading says, 'Knowing the order of organs turns symptoms into a map for healing.' What does symptoms mean in this sentence?",
-                  "answer": "Symptoms are signs of illness, like a stomachache. They point the doctor toward the sick organ."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s18-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about the order of your digestive organs.",
-                  "guidance": "List the organs in order and tell what job each one does. Explain how the order is like an assembly line. Tell how a doctor uses the order to find illness. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s18-1-vw1",
-                  "prompt": "Use each word in a sentence about the order of your digestive organs.",
-                  "words": [
-                    "nutrient",
-                    "harbor"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s18-1-c1",
+                "question": "List the digestive organs in the order food passes through them.",
+                "answer": "Mouth, esophagus, stomach, small intestine, large intestine."
+              },
+              {
+                "id": "s18-1-c2",
+                "question": "Why does knowing the order of the digestive organs help doctors?",
+                "answer": "Doctors can follow food's path to find the problem. A stomachache's location tells them which organ to check first."
+              },
+              {
+                "id": "s18-1-c3",
+                "question": "The reading says, 'Knowing the order of organs turns symptoms into a map for healing.' What does symptoms mean in this sentence?",
+                "answer": "Symptoms are signs of illness, like a stomachache. They point the doctor toward the sick organ."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s18-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about the order of your digestive organs.",
+                "guidance": "List the organs in order and tell what job each one does. Explain how the order is like an assembly line. Tell how a doctor uses the order to find illness. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s18-1-vw1",
+                "prompt": "Use each word in a sentence about the order of your digestive organs.",
+                "words": [
+                  "nutrient",
+                  "harbor"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -12358,7 +12350,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -12507,7 +12499,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -12516,52 +12508,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h19-0-c1",
-                  "question": "What are the famous words in the Declaration about what all men are created?",
-                  "answer": "The Declaration says all men are created equal, with the right to life, liberty, and the pursuit of happiness."
-                },
-                {
-                  "id": "h19-0-c2",
-                  "question": "Why did the Declaration promise more than the new nation delivered at first?",
-                  "answer": "Enslaved people, women, and Native peoples were left out of its promises, and including them would take centuries of struggle."
-                },
-                {
-                  "id": "h19-0-c3",
-                  "question": "The reading says, 'The Declaration also listed grievances, complaints about the king's unfair taxes and laws.' What does grievances mean in this sentence?",
-                  "answer": "Grievances are complaints about unfair treatment. The colonists listed how the king had treated them unfairly."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h19-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about the big ideas in the Declaration of Independence.",
-                  "guidance": "Tell the famous promise about equality, life, liberty, and the pursuit of happiness. Explain what grievances the Declaration listed. Tell who was left out of the promises and why the fight to include them took centuries. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h19-0-vw1",
-                  "prompt": "Use each word in a sentence about the Declaration of Independence.",
-                  "words": [
-                    "independence",
-                    "announce"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h19-0-c1",
+                "question": "What are the famous words in the Declaration about what all men are created?",
+                "answer": "The Declaration says all men are created equal, with the right to life, liberty, and the pursuit of happiness."
+              },
+              {
+                "id": "h19-0-c2",
+                "question": "Why did the Declaration promise more than the new nation delivered at first?",
+                "answer": "Enslaved people, women, and Native peoples were left out of its promises, and including them would take centuries of struggle."
+              },
+              {
+                "id": "h19-0-c3",
+                "question": "The reading says, 'The Declaration also listed grievances, complaints about the king's unfair taxes and laws.' What does grievances mean in this sentence?",
+                "answer": "Grievances are complaints about unfair treatment. The colonists listed how the king had treated them unfairly."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h19-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about the big ideas in the Declaration of Independence.",
+                "guidance": "Tell the famous promise about equality, life, liberty, and the pursuit of happiness. Explain what grievances the Declaration listed. Tell who was left out of the promises and why the fight to include them took centuries. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h19-0-vw1",
+                "prompt": "Use each word in a sentence about the Declaration of Independence.",
+                "words": [
+                  "independence",
+                  "announce"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -12664,7 +12656,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -12673,52 +12665,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h19-1-c1",
-                  "question": "Who was Lemuel Haynes, and what did he do after the war?",
-                  "answer": "Haynes was a Black minuteman who fought the British. After the war he became a minister, one of the first Black ordained ministers in America."
-                },
-                {
-                  "id": "h19-1-c2",
-                  "question": "Why did Haynes preach against slavery?",
-                  "answer": "He believed the liberty Americans had fought for should belong to everyone, not just some people."
-                },
-                {
-                  "id": "h19-1-c3",
-                  "question": "The reading says, 'Haynes lived the contradiction of his age.' What does contradiction mean in this sentence?",
-                  "answer": "A contradiction is when two things do not match. He fought for freedom in a nation that still held people in bondage."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h19-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Lemuel Haynes.",
-                  "guidance": "Tell who Haynes was and how he served as a minuteman. Explain what he did as a minister after the war. Tell what contradiction he lived and how he faced it. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h19-1-vw1",
-                  "prompt": "Use each word in a sentence about Lemuel Haynes.",
-                  "words": [
-                    "equality",
-                    "grievance"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h19-1-c1",
+                "question": "Who was Lemuel Haynes, and what did he do after the war?",
+                "answer": "Haynes was a Black minuteman who fought the British. After the war he became a minister, one of the first Black ordained ministers in America."
+              },
+              {
+                "id": "h19-1-c2",
+                "question": "Why did Haynes preach against slavery?",
+                "answer": "He believed the liberty Americans had fought for should belong to everyone, not just some people."
+              },
+              {
+                "id": "h19-1-c3",
+                "question": "The reading says, 'Haynes lived the contradiction of his age.' What does contradiction mean in this sentence?",
+                "answer": "A contradiction is when two things do not match. He fought for freedom in a nation that still held people in bondage."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h19-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Lemuel Haynes.",
+                "guidance": "Tell who Haynes was and how he served as a minuteman. Explain what he did as a minister after the war. Tell what contradiction he lived and how he faced it. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h19-1-vw1",
+                "prompt": "Use each word in a sentence about Lemuel Haynes.",
+                "words": [
+                  "equality",
+                  "grievance"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -12792,7 +12784,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -12801,47 +12793,47 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s19-0-c2",
-                  "question": "Why can you feel your pulse in your wrist?",
-                  "answer": "Each beat of your heart pushes blood through your body, and you can feel that push in the vessels at your wrist."
-                },
-                {
-                  "id": "s19-0-c3",
-                  "question": "The reading says, 'Valves keep the blood flowing the right way, like one-way doors.' What does valves mean in this sentence?",
-                  "answer": "Valves are flaps inside the heart that open to let blood through and close to stop it from flowing backward."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s19-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about your heart.",
-                  "guidance": "Tell how many times your heart beats each day and how far your blood vessels would stretch. Explain what the four chambers do. Tell how blood picks up oxygen and delivers it to the body. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s19-0-vw1",
-                  "prompt": "Use each word in a sentence about your heart.",
-                  "words": [
-                    "pulse",
-                    "independence"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s19-0-c2",
+                "question": "Why can you feel your pulse in your wrist?",
+                "answer": "Each beat of your heart pushes blood through your body, and you can feel that push in the vessels at your wrist."
+              },
+              {
+                "id": "s19-0-c3",
+                "question": "The reading says, 'Valves keep the blood flowing the right way, like one-way doors.' What does valves mean in this sentence?",
+                "answer": "Valves are flaps inside the heart that open to let blood through and close to stop it from flowing backward."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s19-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about your heart.",
+                "guidance": "Tell how many times your heart beats each day and how far your blood vessels would stretch. Explain what the four chambers do. Tell how blood picks up oxygen and delivers it to the body. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s19-0-vw1",
+                "prompt": "Use each word in a sentence about your heart.",
+                "words": [
+                  "pulse",
+                  "independence"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -12942,42 +12934,42 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s19-1-c3",
-                  "question": "The reading says, 'Athletes often have slower resting pulses because their strong hearts pump more blood per beat.' What does resting mean in this sentence?",
-                  "answer": "Resting means at rest, when the body is calm and not exercising."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s19-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about measuring your pulse.",
-                  "guidance": "Tell how to find your pulse and count it. Explain what a child's normal resting pulse is and what happens after running. Tell why athletes have slower resting pulses. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s19-1-vw1",
-                  "prompt": "Use each word in a sentence about measuring your pulse.",
-                  "words": [
-                    "pulse",
-                    "announce"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s19-1-c3",
+                "question": "The reading says, 'Athletes often have slower resting pulses because their strong hearts pump more blood per beat.' What does resting mean in this sentence?",
+                "answer": "Resting means at rest, when the body is calm and not exercising."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s19-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about measuring your pulse.",
+                "guidance": "Tell how to find your pulse and count it. Explain what a child's normal resting pulse is and what happens after running. Tell why athletes have slower resting pulses. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s19-1-vw1",
+                "prompt": "Use each word in a sentence about measuring your pulse.",
+                "words": [
+                  "pulse",
+                  "announce"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -13057,7 +13049,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -13201,7 +13193,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -13210,52 +13202,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h20-0-c1",
-                  "question": "What happened at Lexington Green in April 1775?",
-                  "answer": "British soldiers marched toward Concord, minutemen gathered, and a shot rang out, though no one knows who fired first."
-                },
-                {
-                  "id": "h20-0-c2",
-                  "question": "Why did the British suffer heavy losses on their march back to Boston?",
-                  "answer": "Colonial militia fired at them from behind trees and stone walls along the road."
-                },
-                {
-                  "id": "h20-0-c3",
-                  "question": "The reading says, 'It was the shot heard round the world.' What does this famous phrase mean?",
-                  "answer": "It means the first shot at Lexington started a war whose effects spread around the whole world."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h20-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Lexington and Concord.",
-                  "guidance": "Tell why the British marched to Concord and who spread the alarm. Describe what happened at Lexington Green and on the march back to Boston. Explain why this day mattered for the start of the war. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h20-0-vw1",
-                  "prompt": "Use each word in a sentence about Lexington and Concord.",
-                  "words": [
-                    "militia",
-                    "retreat"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h20-0-c1",
+                "question": "What happened at Lexington Green in April 1775?",
+                "answer": "British soldiers marched toward Concord, minutemen gathered, and a shot rang out, though no one knows who fired first."
+              },
+              {
+                "id": "h20-0-c2",
+                "question": "Why did the British suffer heavy losses on their march back to Boston?",
+                "answer": "Colonial militia fired at them from behind trees and stone walls along the road."
+              },
+              {
+                "id": "h20-0-c3",
+                "question": "The reading says, 'It was the shot heard round the world.' What does this famous phrase mean?",
+                "answer": "It means the first shot at Lexington started a war whose effects spread around the whole world."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h20-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Lexington and Concord.",
+                "guidance": "Tell why the British marched to Concord and who spread the alarm. Describe what happened at Lexington Green and on the march back to Boston. Explain why this day mattered for the start of the war. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h20-0-vw1",
+                "prompt": "Use each word in a sentence about Lexington and Concord.",
+                "words": [
+                  "militia",
+                  "retreat"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -13358,7 +13350,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -13367,52 +13359,52 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "h20-1-c1",
-                  "question": "What brave act did Peter Salem do at the Battle of Bunker Hill?",
-                  "answer": "He aimed his musket at a British officer rallying his men and stopped him, breaking the spirit of the attack."
-                },
-                {
-                  "id": "h20-1-c2",
-                  "question": "Why was it remarkable that Salem appeared in John Trumbull's famous painting of the battle?",
-                  "answer": "He was born enslaved, yet his courage earned him a place in America's founding art."
-                },
-                {
-                  "id": "h20-1-c3",
-                  "question": "The reading says, 'His courage at Bunker Hill made him a hero of the Revolution.' What does hero mean in this sentence?",
-                  "answer": "A hero is someone admired for brave acts. Salem is admired for risking his life for liberty."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "h20-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about Peter Salem.",
-                  "guidance": "Tell who Salem was and how he won his freedom to enlist. Describe his brave act at Bunker Hill. Explain why he is remembered as a hero of the Revolution. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "h20-1-vw1",
-                  "prompt": "Use each word in a sentence about Peter Salem.",
-                  "words": [
-                    "siege",
-                    "alert"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "h20-1-c1",
+                "question": "What brave act did Peter Salem do at the Battle of Bunker Hill?",
+                "answer": "He aimed his musket at a British officer rallying his men and stopped him, breaking the spirit of the attack."
+              },
+              {
+                "id": "h20-1-c2",
+                "question": "Why was it remarkable that Salem appeared in John Trumbull's famous painting of the battle?",
+                "answer": "He was born enslaved, yet his courage earned him a place in America's founding art."
+              },
+              {
+                "id": "h20-1-c3",
+                "question": "The reading says, 'His courage at Bunker Hill made him a hero of the Revolution.' What does hero mean in this sentence?",
+                "answer": "A hero is someone admired for brave acts. Salem is admired for risking his life for liberty."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "h20-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about Peter Salem.",
+                "guidance": "Tell who Salem was and how he won his freedom to enlist. Describe his brave act at Bunker Hill. Explain why he is remembered as a hero of the Revolution. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "h20-1-vw1",
+                "prompt": "Use each word in a sentence about Peter Salem.",
+                "words": [
+                  "siege",
+                  "alert"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -13486,7 +13478,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -13495,47 +13487,47 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s20-0-c1",
-                  "question": "What path does air take to reach your lungs?",
-                  "answer": "Air enters through your nose and mouth, travels down your windpipe, and splits into two tubes leading to your lungs."
-                },
-                {
-                  "id": "s20-0-c3",
-                  "question": "The reading says, 'Inside, tiny air sacs called alveoli pass oxygen into your blood and collect carbon dioxide to breathe out.' What does alveoli mean in this sentence?",
-                  "answer": "Alveoli are the tiny air sacs in your lungs where oxygen enters the blood and waste gas leaves it."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s20-0-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about your lungs and breathing.",
-                  "guidance": "Tell the path air takes from your nose to your lungs. Explain what the alveoli and diaphragm do. Tell how your lungs and heart work together as partners. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s20-0-vw1",
-                  "prompt": "Use each word in a sentence about breathing.",
-                  "words": [
-                    "inhale",
-                    "retreat"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s20-0-c1",
+                "question": "What path does air take to reach your lungs?",
+                "answer": "Air enters through your nose and mouth, travels down your windpipe, and splits into two tubes leading to your lungs."
+              },
+              {
+                "id": "s20-0-c3",
+                "question": "The reading says, 'Inside, tiny air sacs called alveoli pass oxygen into your blood and collect carbon dioxide to breathe out.' What does alveoli mean in this sentence?",
+                "answer": "Alveoli are the tiny air sacs in your lungs where oxygen enters the blood and waste gas leaves it."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s20-0-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about your lungs and breathing.",
+                "guidance": "Tell the path air takes from your nose to your lungs. Explain what the alveoli and diaphragm do. Tell how your lungs and heart work together as partners. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s20-0-vw1",
+                "prompt": "Use each word in a sentence about breathing.",
+                "words": [
+                  "inhale",
+                  "retreat"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -13636,47 +13628,47 @@ const MM_WEEKS_35 = [
               }
             ]
           },
-            {
-              "type": "comprehension",
-              "instructions": "Answer these questions about the reading.",
-              "items": [
-                {
-                  "id": "s20-1-c1",
-                  "question": "How can you estimate your lung capacity with a balloon?",
-                  "answer": "Take a deep breath, blow once into the balloon, and measure around its widest part."
-                },
-                {
-                  "id": "s20-1-c3",
-                  "question": "The reading says, 'Smokers damage their alveoli and shrink their capacity.' What does capacity mean in this sentence?",
-                  "answer": "Capacity is how much air your lungs can hold. Smoking makes that amount smaller."
-                }
-              ]
-            },
-            {
-              "type": "writing",
-              "instructions": "Write a paragraph of 4 to 6 sentences.",
-              "items": [
-                {
-                  "id": "s20-1-w1",
-                  "prompt": "Write a paragraph of 4 to 6 sentences about lung capacity.",
-                  "guidance": "Tell what lung capacity is and how to measure it with a balloon. Explain why bigger lungs help athletes and singers. Tell two things that damage lungs and two things that keep them strong. Use complete sentences."
-                }
-              ]
-            },
-            {
-              "type": "vocabwrite",
-              "instructions": "Write one original sentence for each word that shows you know its meaning.",
-              "items": [
-                {
-                  "id": "s20-1-vw1",
-                  "prompt": "Use each word in a sentence about lung capacity.",
-                  "words": [
-                    "inhale",
-                    "alert"
-                  ]
-                }
-              ]
-            }
+          {
+            "type": "comprehension",
+            "instructions": "Answer these questions about the reading.",
+            "items": [
+              {
+                "id": "s20-1-c1",
+                "question": "How can you estimate your lung capacity with a balloon?",
+                "answer": "Take a deep breath, blow once into the balloon, and measure around its widest part."
+              },
+              {
+                "id": "s20-1-c3",
+                "question": "The reading says, 'Smokers damage their alveoli and shrink their capacity.' What does capacity mean in this sentence?",
+                "answer": "Capacity is how much air your lungs can hold. Smoking makes that amount smaller."
+              }
+            ]
+          },
+          {
+            "type": "writing",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
+            "items": [
+              {
+                "id": "s20-1-w1",
+                "prompt": "Write a paragraph of 4 to 6 sentences about lung capacity.",
+                "guidance": "Tell what lung capacity is and how to measure it with a balloon. Explain why bigger lungs help athletes and singers. Tell two things that damage lungs and two things that keep them strong. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'."
+              }
+            ]
+          },
+          {
+            "type": "vocabwrite",
+            "instructions": "Write one original sentence for each word that shows you know its meaning.",
+            "items": [
+              {
+                "id": "s20-1-vw1",
+                "prompt": "Use each word in a sentence about lung capacity.",
+                "words": [
+                  "inhale",
+                  "alert"
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -13756,7 +13748,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -13918,7 +13910,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -13926,8 +13918,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: By December 1776, Washington's army was losing and shrinking, so morale was low. On Christmas night, his troops crossed the icy Delaware in sleet and snow. At dawn they surprised sleeping Hessian soldiers at Trenton and captured nearly 1,000. The victory proved Americans could win, raised morale, and brought new recruits."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -13950,10 +13941,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with how hopeless things looked in December 1776. Describe the crossing and the surprise attack at Trenton. End with why the victories mattered. Use complete sentences.",
+                "guidance": "Start with how hopeless things looked in December 1776. Describe the crossing and the surprise attack at Trenton. End with why the victories mattered. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h21-0-w1",
                 "prompt": "Write a paragraph about the crossing of the Delaware. Why was it such a daring plan?"
               }
@@ -13973,7 +13964,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Prince Whipple Crosses Too",
@@ -14044,8 +14036,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -14068,10 +14059,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell who Whipple was and what he did on Christmas night. Tell what he did after gaining his freedom. End with why his story matters. Use complete sentences.",
+                "guidance": "Tell who Whipple was and what he did on Christmas night. Tell what he did after gaining his freedom. End with why his story matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h21-1-w1",
                 "prompt": "Write a paragraph about Prince Whipple and the crossing. How did he help, and why should we remember him?"
               }
@@ -14091,7 +14082,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -14152,7 +14144,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -14160,8 +14152,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Rocks are made of minerals, which are natural solids with crystal structure. Granite is a rock; quartz is a mineral inside it. You can identify minerals by color, hardness, and how they break. Talc is very soft while diamond is the hardest of all."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -14184,10 +14175,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name at least two clues, such as color, hardness, or how it breaks. Give an example from the reading, like talc or diamond. Use complete sentences.",
+                "guidance": "Name at least two clues, such as color, hardness, or how it breaks. Give an example from the reading, like talc or diamond. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s21-0-w1",
                 "prompt": "Write a paragraph explaining how a geologist acts like a detective. What clues do they use to identify a mineral?"
               }
@@ -14207,7 +14198,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "The Hardness Scale",
@@ -14306,8 +14298,7 @@ const MM_WEEKS_35 = [
                 "text": "Rank your rocks from softest to hardest and label each."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -14330,10 +14321,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what the scale runs from, give two examples like talc and diamond, and tell how you could test a rock at home. Use complete sentences.",
+                "guidance": "Tell what the scale runs from, give two examples like talc and diamond, and tell how you could test a rock at home. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s21-1-w1",
                 "prompt": "Write a paragraph about how scientists test mineral hardness. Explain the scale and give an example."
               }
@@ -14353,7 +14344,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -14432,7 +14424,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -14594,7 +14586,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -14602,8 +14594,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Cornwallis camped at Yorktown expecting supply ships, but French warships blocked the harbor while American and French armies surrounded the town. Cannons pounded the British for weeks. A storm ruined his escape attempt. With no food or help, he surrendered 8,000 soldiers, ending the fighting and making independence certain."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -14626,10 +14617,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe the trap by land and sea, Cornwallis's failed escape across the river, and the surrender. End with why it made independence certain. Use complete sentences.",
+                "guidance": "Describe the trap by land and sea, Cornwallis's failed escape across the river, and the surrender. End with why it made independence certain. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h22-0-w1",
                 "prompt": "Write a paragraph explaining why the victory at Yorktown ended the war. What made the trap impossible to escape?"
               }
@@ -14649,7 +14640,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "James Armistead Lafayette: The Spy",
@@ -14720,8 +14712,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -14744,10 +14735,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell how he fooled the British officers, what his reports revealed, and what happened after the war. End with what his story teaches. Use complete sentences.",
+                "guidance": "Tell how he fooled the British officers, what his reports revealed, and what happened after the war. End with what his story teaches. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h22-1-w1",
                 "prompt": "Write a paragraph about James Armistead Lafayette. Why was his work as a spy so important?"
               }
@@ -14767,7 +14758,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -14828,7 +14820,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -14836,8 +14828,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Magma cools into igneous rock. Wind and water break rock into sediment, which presses into sedimentary rock over millions of years. Heat and pressure transform rock into metamorphic rock. If rock melts, it becomes magma and the cycle repeats."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -14860,10 +14851,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with magma, follow the cycle through igneous, sedimentary, and metamorphic rock, and end where it starts again. Use complete sentences.",
+                "guidance": "Start with magma, follow the cycle through igneous, sedimentary, and metamorphic rock, and end where it starts again. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s22-0-w1",
                 "prompt": "Write a paragraph explaining the rock cycle to a friend. Describe how a rock can change from one type to another."
               }
@@ -14883,7 +14874,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Rocks Around You",
@@ -14978,8 +14970,7 @@ const MM_WEEKS_35 = [
                 "text": "Label each with its type and the path it took."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -15002,10 +14993,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Pick two or three examples like a granite statue, a sandstone building, or a marble floor. Tell which rock type each is and how it formed. Use complete sentences.",
+                "guidance": "Pick two or three examples like a granite statue, a sandstone building, or a marble floor. Tell which rock type each is and how it formed. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s22-1-w1",
                 "prompt": "Write a paragraph describing the rocks you could find in your own town. What type is each, and what journey did it take?"
               }
@@ -15025,7 +15016,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -15104,7 +15096,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -15265,7 +15257,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -15273,8 +15265,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The Articles created a loose confederation where each state kept most power. Congress could declare war but could not tax or enforce laws. States printed their own money and argued over trade. The government could not pay soldiers or fix problems. It failed because it lacked the power to act like a real nation."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -15297,10 +15288,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name what Congress could not do, like tax or enforce laws. Explain what problems that caused. End with what the founders learned. Use complete sentences.",
+                "guidance": "Name what Congress could not do, like tax or enforce laws. Explain what problems that caused. End with what the founders learned. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h23-0-w1",
                 "prompt": "Write a paragraph explaining why the Articles of Confederation failed. What was missing?"
               }
@@ -15320,7 +15311,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Petitions for Freedom",
@@ -15391,8 +15383,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -15415,10 +15406,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what the petitions asked for, who organized them, and what ideas they used. End with what his persistence achieved. Use complete sentences.",
+                "guidance": "Tell what the petitions asked for, who organized them, and what ideas they used. End with what his persistence achieved. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h23-1-w1",
                 "prompt": "Write a paragraph about Prince Hall and the petitions for freedom. Why were the petitions powerful?"
               }
@@ -15438,7 +15429,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -15499,7 +15491,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -15507,8 +15499,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Topsoil is the dark, rich top layer full of decayed plants. Subsoil below holds minerals and clay. Parent material is rock chunks breaking into soil. Bedrock is the solid rock bottom. Roots and worms work mostly in the top layers."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -15531,10 +15522,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name the four horizons from top to bottom and tell what each one holds, like roots in the topsoil. Use complete sentences.",
+                "guidance": "Name the four horizons from top to bottom and tell what each one holds, like roots in the topsoil. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s23-0-w1",
                 "prompt": "Write a paragraph describing the layers of soil like a layer cake. What is in each layer?"
               }
@@ -15554,7 +15545,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Measuring Soil Layers",
@@ -15653,8 +15645,7 @@ const MM_WEEKS_35 = [
                 "text": "Label each layer and note its color and texture."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -15672,10 +15663,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell how to dig a pit, what to measure, and how the squeeze test works. Explain what dark, crumbly soil means. Use complete sentences.",
+                "guidance": "Tell how to dig a pit, what to measure, and how the squeeze test works. Explain what dark, crumbly soil means. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s23-1-w1",
                 "prompt": "Write a paragraph explaining how to read soil like a book. What does healthy soil look and feel like?"
               }
@@ -15695,7 +15686,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -15774,7 +15766,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -15936,7 +15928,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -15944,8 +15936,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Big states wanted representation by population; small states wanted equal votes per state. Roger Sherman proposed two chambers: the House based on population and the Senate with two votes per state. Both sides gave up something and gained something. The deal saved the convention and shaped the Constitution."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -15968,10 +15959,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what each side wanted, what Sherman proposed, and what the Constitution created. End with why it mattered. Use complete sentences.",
+                "guidance": "Tell what each side wanted, what Sherman proposed, and what the Constitution created. End with why it mattered. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h24-0-w1",
                 "prompt": "Write a paragraph about the Great Compromise. How did it solve the argument between big and small states?"
               }
@@ -15991,7 +15982,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "The Three-Fifths Compromise",
@@ -16062,8 +16054,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -16086,10 +16077,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what the South wanted, what the North objected to, and what the compromise decided. End with how it shaped America until the Civil War. Use complete sentences.",
+                "guidance": "Tell what the South wanted, what the North objected to, and what the compromise decided. End with how it shaped America until the Civil War. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h24-1-w1",
                 "prompt": "Write a paragraph about the Three-Fifths Compromise. What was the argument, and what did it cause?"
               }
@@ -16109,7 +16100,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -16170,7 +16162,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -16178,8 +16170,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Weathering breaks rock apart where it sits, like freezing water splitting cracks. Erosion carries the broken pieces away, like a river moving pebbles downstream. Wind can do both: blasting sand weathers rock, then lifting dust erodes it away."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -16202,10 +16193,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell the difference between weathering and erosion, name two forces that do the work, and give one example like the Grand Canyon. Use complete sentences.",
+                "guidance": "Tell the difference between weathering and erosion, name two forces that do the work, and give one example like the Grand Canyon. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s24-0-w1",
                 "prompt": "Write a paragraph explaining how weathering and erosion reshape Earth's surface. Give examples."
               }
@@ -16225,7 +16216,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Testing Erosion",
@@ -16324,8 +16316,7 @@ const MM_WEEKS_35 = [
                 "text": "Tilt the tray, pour again, and measure how far the soil traveled."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -16348,10 +16339,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe pouring water on flat soil versus tilted soil, explain why hillsides erode faster, and tell how plants and farmers fight erosion. Use complete sentences.",
+                "guidance": "Describe pouring water on flat soil versus tilted soil, explain why hillsides erode faster, and tell how plants and farmers fight erosion. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s24-1-w1",
                 "prompt": "Write a paragraph about the soil tray experiment. What does it teach about erosion?"
               }
@@ -16371,7 +16362,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -16450,7 +16442,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -16616,8 +16608,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -16640,10 +16631,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name your chosen right, such as free speech or a fair trial, and explain why it matters in your life. Give an example. Use complete sentences.",
+                "guidance": "Name your chosen right, such as free speech or a fair trial, and explain why it matters in your life. Give an example. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h25-0-w1",
                 "prompt": "Write a paragraph about the Bill of Rights. Which right is most important to you, and why?"
               }
@@ -16663,7 +16654,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Using Rights to Demand Freedom",
@@ -16739,7 +16731,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-s1",
@@ -16747,8 +16739,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The First Amendment matters most to me because free speech lets people protest unfair laws. Black Americans quoted these rights in petitions against slavery. Frederick Douglass used the Constitution to attack slavery. Each generation uses these words to push America closer to its promises of liberty."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -16771,10 +16762,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell how Black Americans used rights language in petitions and courts. Then choose a right and explain how you would use it. Use complete sentences.",
+                "guidance": "Tell how Black Americans used rights language in petitions and courts. Then choose a right and explain how you would use it. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h25-1-w1",
                 "prompt": "Write a paragraph about how freedom fighters used the Bill of Rights. Which right would you use to fight an injustice, and why?"
               }
@@ -16794,7 +16785,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -16867,7 +16859,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -16875,8 +16867,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Earth's plates slowly move and push against each other, building pressure along faults. When rock snaps, energy releases as an earthquake. Most happen along plate edges like California's San Andreas Fault. Seismographs measure the shaking."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -16899,10 +16890,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what tectonic plates are, how pressure builds along faults, and what happens when the rock snaps. Mention the focus and the epicenter. Use complete sentences.",
+                "guidance": "Tell what tectonic plates are, how pressure builds along faults, and what happens when the rock snaps. Mention the focus and the epicenter. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s25-0-w1",
                 "prompt": "Write a paragraph explaining what causes an earthquake. Describe what happens underground."
               }
@@ -16922,7 +16913,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Measuring Quakes: Magnitude",
@@ -17012,7 +17004,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -17020,8 +17012,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Earthquakes happen because the planet's rocky plates are always moving. When plates push against each other along a fault, energy builds up like a stretched rubber band. Suddenly the rocks slip, and the stored energy rushes out. That burst of energy makes the ground shake."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -17044,10 +17035,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain what magnitude measures, give the 32 times fact, and compare two magnitudes like 5 and 7. Use complete sentences.",
+                "guidance": "Explain what magnitude measures, give the 32 times fact, and compare two magnitudes like 5 and 7. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s25-1-w1",
                 "prompt": "Write a paragraph about the magnitude scale. Why does each whole number matter so much?"
               }
@@ -17067,7 +17058,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -17146,7 +17138,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -17290,7 +17282,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -17298,8 +17290,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Washington's hardest choice was stepping down after two terms when many wanted him to stay or be king. He chose to go home to his farm instead. This set the precedent that presidents serve and then leave power. It became one of America's most important traditions, protecting the republic."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -17317,10 +17308,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what many people wanted him to do, what he chose instead, and what tradition it started. End with why it still matters. Use complete sentences.",
+                "guidance": "Tell what many people wanted him to do, what he chose instead, and what tradition it started. End with why it still matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h26-0-w1",
                 "prompt": "Write a paragraph about Washington's hardest choice. What did he decide, and why was it so important?"
               }
@@ -17340,7 +17331,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Ona Judge Chooses Freedom",
@@ -17442,7 +17434,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -17450,8 +17442,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Washington earned the title for two reasons. First, he led the Continental Army to victory against Britain, winning the nation's independence. Second, as the first president, he set examples like serving only two terms that shaped the presidency. He could have been a king, but he chose to be a citizen."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -17474,10 +17465,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell why she fled, how Washington tried to bring her back, and how she lived the rest of her life. End with why her story matters. Use complete sentences.",
+                "guidance": "Tell why she fled, how Washington tried to bring her back, and how she lived the rest of her life. End with why her story matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h26-1-w1",
                 "prompt": "Write a paragraph about Ona Judge's choice. What did she risk, and what did she gain?"
               }
@@ -17497,7 +17488,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -17570,7 +17562,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -17578,8 +17570,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Pressure builds in an underground magma chamber until rock forces up through a vent. Some eruptions explode ash high; others ooze lava slowly. Cooled lava forms new rock, building mountains and islands. Volcanoes also release gases that can change weather."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -17597,10 +17588,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with pressure in the magma chamber, tell what happens at the vent, and explain how a mountain grows over many eruptions. Use complete sentences.",
+                "guidance": "Start with pressure in the magma chamber, tell what happens at the vent, and explain how a mountain grows over many eruptions. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s26-0-w1",
                 "prompt": "Write a paragraph explaining how a volcano forms and erupts. What happens step by step?"
               }
@@ -17620,7 +17611,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Three Types of Volcanoes",
@@ -17710,7 +17702,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -17718,8 +17710,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: 1. Melted rock called magma collects in a chamber deep under the volcano. 2. Pressure builds as more magma pushes up from below. 3. The magma forces its way through cracks toward the surface. 4. It bursts out as lava, ash, and gas in an eruption."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -17742,10 +17733,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe each type's shape and lava, name an example of each, and explain your choice. Use complete sentences.",
+                "guidance": "Describe each type's shape and lava, name an example of each, and explain your choice. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s26-1-w1",
                 "prompt": "Write a paragraph comparing the three types of volcanoes. Which would you least want to live near, and why?"
               }
@@ -17765,7 +17756,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -17844,7 +17836,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -17988,7 +17980,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -17996,8 +17988,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: It was a great deal in price: $15 million doubled the nation at four cents an acre and secured the Mississippi for trade. But critics said Jefferson had no constitutional right to buy land. Native peoples who lived there were never asked. I think it helped America grow but harmed those already living on the land."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -18020,10 +18011,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "State your opinion clearly. Give at least two reasons from the reading, such as the price, the river for trade, or the people who were never asked. Use complete sentences.",
+                "guidance": "State your opinion clearly. Give at least two reasons from the reading, such as the price, the river for trade, or the people who were never asked. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h27-0-w1",
                 "prompt": "Write a paragraph arguing whether the Louisiana Purchase was a good deal. Take a side and defend it."
               }
@@ -18043,7 +18034,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Haiti Forces the Sale",
@@ -18145,7 +18137,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -18153,8 +18145,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Buying Louisiana was a great deal for two reasons. First, America paid only about three cents an acre for land that doubled the country's size. Second, it gave the nation control of the Mississippi River and New Orleans, which farmers needed for trade. Fifteen million dollars bought America's future."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -18177,10 +18168,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell who led the revolt, what happened to the French armies, and why Napoleon sold Louisiana. End with what Haiti became in 1804. Use complete sentences.",
+                "guidance": "Tell who led the revolt, what happened to the French armies, and why Napoleon sold Louisiana. End with what Haiti became in 1804. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h27-1-w1",
                 "prompt": "Write a paragraph about how Haiti changed the map of North America. Why did their victory matter to America?"
               }
@@ -18200,7 +18191,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -18273,7 +18265,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -18281,8 +18273,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Most fossils form when remains are buried quickly in mud or sand, and minerals turn them to stone over millions of years. Imprints and trace fossils like footprints also survive. Fossils reveal what lived long ago, what they ate, and how Earth changed."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -18300,10 +18291,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe how a fossil forms step by step, then tell what fossils reveal about the past. Mention the tar pits or another example. Use complete sentences.",
+                "guidance": "Describe how a fossil forms step by step, then tell what fossils reveal about the past. Mention the tar pits or another example. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s27-0-w1",
                 "prompt": "Write a paragraph explaining how fossils form and what they tell us. Use an example from the reading."
               }
@@ -18323,7 +18314,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Ordering Fossils by Age",
@@ -18413,7 +18405,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -18421,8 +18413,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: First, an animal dies and its body is quickly buried in mud or sand. Next, the soft parts rot away, leaving only bones or shells. Then, minerals in the water slowly replace the bone, turning it to stone. Finally, after millions of years, erosion uncovers the fossil for scientists to find."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -18445,10 +18436,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain relative dating with rock layers and absolute dating with radioactive clocks. Give the trilobite and mammoth example. Use complete sentences.",
+                "guidance": "Explain relative dating with rock layers and absolute dating with radioactive clocks. Give the trilobite and mammoth example. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s27-1-w1",
                 "prompt": "Write a paragraph explaining how scientists order fossils from oldest to newest. Describe both dating methods."
               }
@@ -18468,7 +18459,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -18547,7 +18539,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -18691,7 +18683,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -18699,8 +18691,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: September 1805. The mountains rise like walls and snow blinds us. We are hungry, our horses weak, but we press on. Today we met kind Nez Perce people who shared food. I wonder if we will ever see the Pacific, but I write it all down so America will know."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -18723,10 +18714,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Lewis wrote in his journal every night, even when exhausted. Describe where you are, what you saw, and how you feel. Write in first person. Use complete sentences.",
+                "guidance": "Lewis wrote in his journal every night, even when exhausted. Describe where you are, what you saw, and how you feel. Write in first person. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h28-0-w1",
                 "prompt": "Write a journal entry as if you are Lewis or Clark on the expedition. Describe one day on the journey."
               }
@@ -18746,7 +18737,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "York: Essential Guide and Hunter",
@@ -18848,7 +18840,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -18856,8 +18848,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Sacagawea was essential for two reasons. First, she knew the land and found food the group desperately needed in the mountains. Second, her presence with a baby signaled peace to the Native nations they met, since no war party travels with a child. Without her, the expedition might have failed."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -18880,10 +18871,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Imagine his pride at his vote counting the same as everyone else's, and his thoughts about freedom. Write in first person. Use complete sentences.",
+                "guidance": "Imagine his pride at his vote counting the same as everyone else's, and his thoughts about freedom. Write in first person. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h28-1-w1",
                 "prompt": "Write a journal entry as York on the night of the vote at the Pacific. How would he feel?"
               }
@@ -18903,7 +18894,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -18976,7 +18968,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -18984,8 +18976,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The sun heats water and it evaporates as vapor. High up, vapor cools and condenses into cloud droplets. Heavy droplets fall as precipitation. Water collects in rivers and oceans, and the cycle repeats endlessly."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -19008,10 +18999,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with the drop in the ocean, follow it through evaporation, clouds, and rain, and end back at the sea. Use complete sentences.",
+                "guidance": "Start with the drop in the ocean, follow it through evaporation, clouds, and rain, and end back at the sea. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s28-0-w1",
                 "prompt": "Write a paragraph explaining the water cycle to a younger student. Follow one drop of water on its journey."
               }
@@ -19031,7 +19022,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Water's Percentages",
@@ -19121,7 +19113,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -19129,8 +19121,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: My drop starts in the ocean, where the sun's heat lifts it into the air as vapor. High in the sky it cools and joins a cloud with billions of other drops. Soon it falls as rain onto a mountain, flows down a river, and returns to the ocean to begin the journey again."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -19153,10 +19144,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell the percentages of salty, frozen, and fresh water. Explain why the fresh slice is so small and why saving water matters. Use complete sentences.",
+                "guidance": "Tell the percentages of salty, frozen, and fresh water. Explain why the fresh slice is so small and why saving water matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s28-1-w1",
                 "prompt": "Write a paragraph about Earth's water. Why should we save every drop?"
               }
@@ -19176,7 +19167,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -19255,7 +19247,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -19417,7 +19409,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -19425,8 +19417,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: In 1814, British ships bombed Fort McHenry in Baltimore all night. Francis Scott Key watched, and at dawn saw the American flag still waving. He wrote a poem that became the national anthem. Black sailors and soldiers helped defend the fort. The song mattered because it gave Americans pride after standing up to Britain."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -19449,10 +19440,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with what happened at Fort McHenry in 1814. Tell who wrote the song and why the sight of the flag mattered. End with why Americans still sing the song today. Use complete sentences.",
+                "guidance": "Start with what happened at Fort McHenry in 1814. Tell who wrote the song and why the sight of the flag mattered. End with why Americans still sing the song today. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h29-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about the Star-Spangled Banner. Tell what the song is and why it was written."
               }
@@ -19472,7 +19463,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Black Defenders of Baltimore and New Orleans",
@@ -19543,8 +19535,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -19567,10 +19558,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what happened during the famous bombardment of Fort McHenry, name who helped defend Baltimore, and explain why the song mattered to all Americans, including Black soldiers. Use complete sentences.",
+                "guidance": "Tell what happened during the famous bombardment of Fort McHenry, name who helped defend Baltimore, and explain why the song mattered to all Americans, including Black soldiers. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h29-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about the Star-Spangled Banner. Tell what the song is and why it was written."
               }
@@ -19590,7 +19581,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -19651,7 +19643,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -19659,8 +19651,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Cirrus clouds are thin and wispy, high up, often meaning change is coming. Cumulus are puffy white clouds of fair weather. Cumulonimbus are towering dark clouds that bring thunderstorms. Watching clouds helps predict the weather."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -19683,10 +19674,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name two cloud types from the reading, tell what they look like, and explain what weather each one predicts. End with why cloud watching is useful. Use complete sentences.",
+                "guidance": "Name two cloud types from the reading, tell what they look like, and explain what weather each one predicts. End with why cloud watching is useful. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s29-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences explaining how to read the sky. Describe at least two kinds of clouds and what weather each one warns about."
               }
@@ -19706,7 +19697,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "A Week of Sky Watching",
@@ -19805,8 +19797,7 @@ const MM_WEEKS_35 = [
                 "text": "Tally how many days had each type and note the weather."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -19829,10 +19820,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what you would look at each morning, what you would write down, and what pattern you might notice by the end of the week. Use complete sentences.",
+                "guidance": "Tell what you would look at each morning, what you would write down, and what pattern you might notice by the end of the week. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s29-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about keeping a sky-watching journal for one week. Tell what you would record each day and what patterns you hope to find."
               }
@@ -19852,7 +19843,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -19931,7 +19923,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -20093,7 +20085,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -20101,8 +20093,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: A mill girl rose before dawn and walked to the factory, where looms clacked loudly all day. She tended spinning machines for long hours in hot, dusty air. The good part was earning her own money, rare for young women then. The bad parts were the noise, danger, and exhaustion. Factory work brought both independence and hardship."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -20125,10 +20116,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe her long workday at the factory, tell how she spent her free time writing for the Lowell Offering, and tell what she hoped for her future. Use complete sentences.",
+                "guidance": "Describe her long workday at the factory, tell how she spent her free time writing for the Lowell Offering, and tell what she hoped for her future. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h30-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about a day in the life of a mill girl. Tell what she did and how she felt about her work."
               }
@@ -20148,7 +20139,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Jan Matzeliger: Shoemaking Genius",
@@ -20219,8 +20211,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -20243,10 +20234,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what a mill girl's long day in the factory was like, and tell how new machines like Matzeliger's lasting machine changed work for everyone. Use complete sentences.",
+                "guidance": "Tell what a mill girl's long day in the factory was like, and tell how new machines like Matzeliger's lasting machine changed work for everyone. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h30-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about a day in the life of a mill girl. Tell what she did and how she felt about her work."
               }
@@ -20266,7 +20257,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -20327,7 +20319,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -20335,8 +20327,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Hurricanes form over warm ocean water as moist air rises and spins. The calm eye sits in the center with fierce winds around it. They weaken over land because their warm water fuel runs out. They bring wind, rain, and storm surge."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -20359,10 +20350,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell where hurricanes form, what powers them, and name two dangers they bring to shore. End with why early warnings save lives. Use complete sentences.",
+                "guidance": "Tell where hurricanes form, what powers them, and name two dangers they bring to shore. End with why early warnings save lives. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s30-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences explaining how a hurricane forms and what dangers it brings."
               }
@@ -20382,7 +20373,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Tornadoes: Nature's Spinning Tops",
@@ -20481,8 +20473,7 @@ const MM_WEEKS_35 = [
                 "text": "Label what each category can damage."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -20505,10 +20496,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell where the safest place in your home is, what warning signs to watch for, and what to do when the siren sounds. Use complete sentences.",
+                "guidance": "Tell where the safest place in your home is, what warning signs to watch for, and what to do when the siren sounds. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s30-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about a tornado safety plan for your family. Tell where you would go and what you would do."
               }
@@ -20528,7 +20519,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -20607,7 +20599,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -20769,7 +20761,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -20777,8 +20769,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The 363-mile canal linked the Great Lakes to the Atlantic. Freight costs plunged as goods moved in days instead of weeks. Farmers sold grain in New York City, and canal towns boomed into cities. New York became the trading capital. It mattered because America learned big projects could transform the nation."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -20801,10 +20792,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell how the canal changed the speed and cost of moving goods, name a city that grew because of it, and explain why the canal made New York the nation's trading capital. Use complete sentences.",
+                "guidance": "Tell how the canal changed the speed and cost of moving goods, name a city that grew because of it, and explain why the canal made New York the nation's trading capital. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h31-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about how the Erie Canal changed America. Tell what changed and why it mattered."
               }
@@ -20824,7 +20815,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "The Hands That Dug and Fired",
@@ -20895,8 +20887,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -20919,10 +20910,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what the canal changed, name the workers whose hands built it, and explain why we should remember them. Use complete sentences.",
+                "guidance": "Tell what the canal changed, name the workers whose hands built it, and explain why we should remember them. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h31-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about how the Erie Canal changed America. Tell what changed and why it mattered."
               }
@@ -20942,7 +20933,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -21003,7 +20995,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -21011,8 +21003,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The sunlight zone reaches 660 feet and holds most ocean life. The twilight zone is dim and cold with big-eyed animals. The midnight zone is pitch black where creatures make their own light. Below lies the freezing abyss and the deep trenches."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -21035,10 +21026,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start at the sunlight zone and go deeper, telling what the light and animals are like in at least three zones. End with the trench. Use complete sentences.",
+                "guidance": "Start at the sunlight zone and go deeper, telling what the light and animals are like in at least three zones. End with the trench. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s31-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences describing a dive from the ocean surface to the Mariana Trench. Tell what you would see in each zone."
               }
@@ -21058,7 +21049,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Ordering the Deep",
@@ -21157,8 +21149,7 @@ const MM_WEEKS_35 = [
                 "text": "Label each with its depth range and one animal."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -21181,10 +21172,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name two dangers of the deep, such as pressure, darkness, or cold, tell what tools scientists use, and end with why exploring matters. Use complete sentences.",
+                "guidance": "Name two dangers of the deep, such as pressure, darkness, or cold, tell what tools scientists use, and end with why exploring matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s31-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences explaining why the deep ocean is hard to explore. Tell what stops us and what we still hope to learn."
               }
@@ -21204,7 +21195,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -21283,7 +21275,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -21450,7 +21442,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -21458,8 +21450,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The Cherokee had built a strong nation with farms, schools, and a newspaper. But settlers wanted their land, and the Indian Removal Act of 1830 ordered them out. In 1838, soldiers forced 16,000 Cherokee to march 1,000 miles to Oklahoma. About 4,000 died of disease, cold, and sorrow. It remains one of America's saddest chapters."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -21482,10 +21473,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell who the Cherokee were, what the Indian Removal Act did, and what happened on the Trail of Tears. End with why this story still matters. Use complete sentences.",
+                "guidance": "Tell who the Cherokee were, what the Indian Removal Act did, and what happened on the Trail of Tears. End with why this story still matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h32-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences telling the Cherokee story. Tell what happened and why it happened."
               }
@@ -21505,7 +21496,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Black Cherokee on the Trail",
@@ -21576,8 +21568,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -21600,10 +21591,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what the Trail of Tears was, tell who else suffered on it besides the Cherokee, and explain why their descendants still fight for their rights. Use complete sentences.",
+                "guidance": "Tell what the Trail of Tears was, tell who else suffered on it besides the Cherokee, and explain why their descendants still fight for their rights. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h32-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences telling the Cherokee story. Tell what happened and why it happened."
               }
@@ -21623,7 +21614,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -21684,7 +21676,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -21692,8 +21684,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The moon's gravity pulls on Earth's water, creating a bulge that follows the moon. Most coasts get two high and two low tides daily, about six hours apart. When the sun lines up with the moon, spring tides grow extra high and low."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -21716,10 +21707,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what causes tides, tell how often they happen, and give one example of how tides shape the shore, such as tidal pools or the Bay of Fundy. Use complete sentences.",
+                "guidance": "Tell what causes tides, tell how often they happen, and give one example of how tides shape the shore, such as tidal pools or the Bay of Fundy. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s32-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences explaining what tides are and why they matter to shore life."
               }
@@ -21739,7 +21730,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Currents: Rivers in the Sea",
@@ -21838,8 +21830,7 @@ const MM_WEEKS_35 = [
                 "text": "Mark the intervals between tides in hours."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -21857,10 +21848,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what drives surface and deep currents, name one current, and tell two things currents carry or change. Use complete sentences.",
+                "guidance": "Tell what drives surface and deep currents, name one current, and tell two things currents carry or change. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s32-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about how ocean currents shape the world. Tell what moves them and what they carry."
               }
@@ -21880,7 +21871,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -21959,7 +21951,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -22103,7 +22095,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -22111,8 +22103,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: It was heroic because 200 defenders held off thousands for thirteen days, inspiring Texas to keep fighting. It became a rallying cry that led to victory at San Jacinto. But it was also a sacrifice, since nearly all defenders died. I think it was both: brave and terribly costly, which is why we still debate it."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -22135,10 +22126,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Pick a side and give at least two reasons from the reading. Tell why the battle still matters to Texas today. Use complete sentences.",
+                "guidance": "Pick a side and give at least two reasons from the reading. Tell why the battle still matters to Texas today. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h33-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences arguing your side of the Alamo debate. Was it a heroic last stand or a needless sacrifice? Tell why you think so."
               }
@@ -22158,7 +22149,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Hendrick Arnold: Black Scout",
@@ -22260,7 +22252,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -22268,8 +22260,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: At the Alamo, about 200 Texan defenders held an old mission against thousands of Mexican soldiers. After thirteen days, the Mexicans broke through and killed nearly every defender. The Texans lost the battle but won a rallying cry: Remember the Alamo. Their sacrifice inspired the army that later won Texas independence."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -22292,10 +22283,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Pick a side, give reasons from the reading, and include what Black Texans like Hendrick Arnold gave to the fight. Use complete sentences.",
+                "guidance": "Pick a side, give reasons from the reading, and include what Black Texans like Hendrick Arnold gave to the fight. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h33-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences arguing your side of the Alamo debate. Was it a heroic last stand or a needless sacrifice? Tell why you think so."
               }
@@ -22315,7 +22306,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -22388,7 +22380,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -22396,8 +22388,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. I remember with: My Very Educated Mother Just Served Us Nachos. Jupiter is bigger than all other planets combined. Neptune has the fastest winds, faster than sound."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -22415,10 +22406,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Pick two planets from the reading, tell one way they are alike and two ways they are different. Use complete sentences.",
+                "guidance": "Pick two planets from the reading, tell one way they are alike and two ways they are different. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s33-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences comparing two planets. Tell how they are alike and different."
               }
@@ -22438,7 +22429,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Neighbors in Space",
@@ -22528,7 +22520,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -22536,8 +22528,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Earth and Mars are alike because both are rocky planets with days close to 24 hours long. They are different because Earth has liquid water and breathable air while Mars is freezing and dry, and Earth has one large moon while Mars has two tiny ones. Earth supports life; Mars, so far as we know, does not."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -22560,10 +22551,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell the difference between inner and outer planets, give one example of each, and tell why distance from the sun matters. Use complete sentences.",
+                "guidance": "Tell the difference between inner and outer planets, give one example of each, and tell why distance from the sun matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s33-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences explaining why each planet is a different world even though they are neighbors."
               }
@@ -22583,7 +22574,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -22662,7 +22654,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -22826,7 +22818,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -22834,8 +22826,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Dear Ma, I am writing from a muddy camp near Sacramento. We sleep in tents and pan the icy river all day. Most days I find only a few flakes, but hope keeps me digging. Prices are wild: eggs cost a dollar each. I miss home, but I will try one more month. Your son, Thomas."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -22858,10 +22849,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell how you got to California, describe the mining camp, and tell whether you are finding gold. Sign your letter with a miner's name. Use complete sentences.",
+                "guidance": "Tell how you got to California, describe the mining camp, and tell whether you are finding gold. Sign your letter with a miner's name. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h34-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences as a letter from a forty-niner to family back home. Tell who you are and what life in the mining camp is like."
               }
@@ -22881,7 +22872,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Alvin Coffey Buys Freedom",
@@ -22983,7 +22975,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -22991,8 +22983,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: I would not have joined the Gold Rush for two reasons. First, the journey was dangerous, with disease, hunger, and hardship on the trail. Second, very few miners got rich while merchants who sold supplies made the real money. The safer fortune was selling shovels, not digging with them."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -23015,10 +23006,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Write as Alvin Coffey or another Black miner, telling what you hope to do with the gold you find. Use complete sentences.",
+                "guidance": "Write as Alvin Coffey or another Black miner, telling what you hope to do with the gold you find. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h34-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences as a letter from a forty-niner to family back home. Tell who you are and what life in the mining camp is like."
               }
@@ -23038,7 +23029,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -23111,7 +23103,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -23119,8 +23111,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The moon is always round, but we see different amounts of its sunlit side. The cycle runs about 29 days: new moon, growing crescent, first quarter, gibbous, full moon, then shrinking back. The moon reflects sunlight; it makes none of its own."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -23143,10 +23134,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell that the moon reflects sunlight, name at least four phases in order, and tell how long a full cycle takes. Use complete sentences.",
+                "guidance": "Tell that the moon reflects sunlight, name at least four phases in order, and tell how long a full cycle takes. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s34-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences explaining the moon's phases to a younger student. Tell what causes them and name the main phases in order."
               }
@@ -23166,7 +23157,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Ordering the Eight Phases",
@@ -23256,7 +23248,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -23264,8 +23256,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The moon does not make its own light; we see it by reflected sunlight. As the moon orbits Earth, we see different amounts of its sunlit half. The changing shapes are not shadows but simply our changing view of the lit side."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -23288,10 +23279,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell how you would draw the moon each night, what pattern you would see, and what the moon can teach us about time. Use complete sentences.",
+                "guidance": "Tell how you would draw the moon each night, what pattern you would see, and what the moon can teach us about time. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s34-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about tracking the moon for one month. Tell what you would do each night and what you would learn."
               }
@@ -23311,7 +23302,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -23390,7 +23382,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -23554,7 +23546,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -23562,8 +23554,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Conductors guided escaping slaves by night from station to station, risking capture by slave catchers. They followed the North Star and used coded songs. Getting caught meant terrible punishment. Yet they risked everything, often for strangers, because they believed freedom was worth any danger."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -23581,10 +23572,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what a conductor's job was, name two dangers they faced, and explain why they helped strangers reach freedom. Use complete sentences.",
+                "guidance": "Tell what a conductor's job was, name two dangers they faced, and explain why they helped strangers reach freedom. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h35-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about a conductor's courage on the Underground Railroad. Tell what conductors did and why they risked so much."
               }
@@ -23604,7 +23595,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Harriet Tubman: Never Lost a Passenger",
@@ -23706,7 +23698,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -23714,8 +23706,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: The Underground Railroad needed secrecy for two reasons. First, helping enslaved people escape was against the law, and conductors could be fined or jailed. Second, slave catchers hunted escapees, so any leaked route or safe house could be destroyed. Silence kept both the guides and the travelers alive."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -23738,10 +23729,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Write about Harriet Tubman, telling what she did, what tools she used, such as disguises and the North Star, and why she kept going back. Use complete sentences.",
+                "guidance": "Write about Harriet Tubman, telling what she did, what tools she used, such as disguises and the North Star, and why she kept going back. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h35-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about a conductor's courage on the Underground Railroad. Tell what conductors did and why they risked so much."
               }
@@ -23761,7 +23752,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -23834,7 +23826,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -23842,8 +23834,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Constellations are pictures ancient people saw in connected stars. The Big Dipper looks like a ladle, and its two end stars point to Polaris, the North Star. Escaping slaves followed it north to freedom. The sky became a map for the Underground Railroad."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -23866,10 +23857,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what the Big Dipper points to, name one other constellation, and explain how escaping slaves used the stars. Use complete sentences.",
+                "guidance": "Tell what the Big Dipper points to, name one other constellation, and explain how escaping slaves used the stars. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s35-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about the night sky as a map. Tell how people used stars to find their way."
               }
@@ -23889,7 +23880,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Counting Stars, Connecting Dots",
@@ -23979,7 +23971,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -23987,8 +23979,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Orion the Hunter is one of the easiest constellations to find, with three bright stars forming his belt. Ancient Greeks saw a mighty hunter wearing a sword and holding a shield. The myth says Orion boasted he could kill any animal, so the gods placed him in the sky. His stars have guided travelers for thousands of years."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -24011,10 +24002,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell which constellation you would find first, how you would draw it, and what you would need, such as a dark sky away from city lights. Use complete sentences.",
+                "guidance": "Tell which constellation you would find first, how you would draw it, and what you would need, such as a dark sky away from city lights. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s35-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about mapping constellations on a clear night. Tell what you would find and draw."
               }
@@ -24034,7 +24025,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -24113,7 +24105,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -24257,7 +24249,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -24265,8 +24257,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The North had factories and growing cities with few enslaved people. The South ran on plantations and enslaved labor growing cotton. They fought over whether new states would allow slavery. Compromises kept a fragile balance, but the divide deepened. It mattered because the two economies wanted opposite futures."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -24289,10 +24280,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell one way the North and South were alike and two ways they were different, and explain why slavery was the issue they could not solve. Use complete sentences.",
+                "guidance": "Tell one way the North and South were alike and two ways they were different, and explain why slavery was the issue they could not solve. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h36-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences comparing the two Americas of the 1850s. Tell how the North and South were different and why they could not agree."
               }
@@ -24312,7 +24303,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Frederick Douglass Speaks Out",
@@ -24414,7 +24406,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -24422,8 +24414,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Slavery divided the nation in two deep ways. First, the North and South built different economies: the South depended on enslaved labor for cotton, while the North used free workers in factories. Second, they disagreed morally, with abolitionists calling slavery evil while Southern leaders defended it. The country could not agree on what kind of nation it was."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -24446,10 +24437,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Include how voices like Frederick Douglass's speeches pushed the North against slavery, and tell why the South held on to it. Use complete sentences.",
+                "guidance": "Include how voices like Frederick Douglass's speeches pushed the North against slavery, and tell why the South held on to it. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h36-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences comparing the two Americas of the 1850s. Tell how the North and South were different and why they could not agree."
               }
@@ -24469,7 +24460,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -24542,7 +24534,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -24550,8 +24542,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Earth spins once every 24 hours, so the side facing the sun has day and the far side has night. Earth also orbits the sun with a tilt. In summer our hemisphere tilts toward the sun for long warm days; in winter it tilts away for short cold days."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -24569,10 +24560,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell that Earth rotates and the sun does not move across the sky, tell how long one turn takes, and tell what causes the seasons. Use complete sentences.",
+                "guidance": "Tell that Earth rotates and the sun does not move across the sky, tell how long one turn takes, and tell what causes the seasons. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s36-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences explaining day and night to a younger student. Tell what moves and what stays still."
               }
@@ -24592,7 +24583,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "A 24-Hour Timeline",
@@ -24682,7 +24674,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -24690,8 +24682,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Earth has seasons because our planet is tilted as it orbits the sun. In summer, your half of Earth tilts toward the sun, so sunlight hits directly and days are long. In winter, your half tilts away, so sunlight strikes at a slant and days are short. The tilt, not the distance, makes the seasons."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -24714,10 +24705,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what times you would mark, how you would shade night and day, and what your timeline shows about your daily pattern. Use complete sentences.",
+                "guidance": "Tell what times you would mark, how you would shade night and day, and what your timeline shows about your daily pattern. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s36-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about making a 24-hour timeline of your own day. Tell what you would mark and shade."
               }
@@ -24737,7 +24728,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -24816,7 +24808,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -24977,7 +24969,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -24985,8 +24977,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Lincoln won in 1860 promising to stop slavery's spread. Southern states feared he would end slavery entirely, so they voted to secede and formed the Confederacy. In April 1861, they fired on Fort Sumter, starting the Civil War. Both sides expected a short war, but it lasted four years and became a fight to end slavery."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -25009,10 +25000,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with Lincoln's 1860 win and his promise to stop the spread of slavery. Explain why Southern states feared he would end slavery entirely. Tell what they did: formed the Confederacy and chose Jefferson Davis as president. End with how the war began when Confederate guns fired on Fort Sumter in April 1861. Use complete sentences.",
+                "guidance": "Start with Lincoln's 1860 win and his promise to stop the spread of slavery. Explain why Southern states feared he would end slavery entirely. Tell what they did: formed the Confederacy and chose Jefferson Davis as president. End with how the war began when Confederate guns fired on Fort Sumter in April 1861. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h37-0-w1",
                 "prompt": "Why did the Southern states secede? Write a paragraph of 4 to 6 sentences explaining their reasons."
               }
@@ -25032,7 +25023,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "The 54th Massachusetts",
@@ -25103,8 +25095,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -25127,10 +25118,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain that the Union army first refused Black volunteers, and that leaders like Frederick Douglass argued Black men should fight for their own freedom. Describe the regiment formed in 1863 and its assault at Fort Wagner under Robert Gould Shaw. Tell what their courage proved, and how 180,000 Black men served the Union cause. End with how the Boston monument honors them. Use complete sentences.",
+                "guidance": "Explain that the Union army first refused Black volunteers, and that leaders like Frederick Douglass argued Black men should fight for their own freedom. Describe the regiment formed in 1863 and its assault at Fort Wagner under Robert Gould Shaw. Tell what their courage proved, and how 180,000 Black men served the Union cause. End with how the Boston monument honors them. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h37-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about why the 54th Massachusetts fought so bravely."
               }
@@ -25150,7 +25141,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -25211,7 +25203,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -25219,8 +25211,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Solids have fixed shape and volume with tightly packed particles. Liquids have fixed volume but take their container's shape. Gases fill any space with racing particles. Heat melts solids to liquids and boils liquids to gases; cooling reverses the changes."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -25243,10 +25234,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe what solids, liquids, and gases do with shape and volume, using examples like ice, water, and air. Explain how heat changes states, such as ice melting to water and water boiling to steam. You may add plasma as a fourth state found in stars and lightning. Use complete sentences.",
+                "guidance": "Describe what solids, liquids, and gases do with shape and volume, using examples like ice, water, and air. Explain how heat changes states, such as ice melting to water and water boiling to steam. You may add plasma as a fourth state found in stars and lightning. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s37-0-w1",
                 "prompt": "Explain the three states of matter in a paragraph of 4 to 6 sentences."
               }
@@ -25266,7 +25257,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Sorting Matter",
@@ -25361,8 +25353,7 @@ const MM_WEEKS_35 = [
                 "text": "For each, write why it fits its state."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -25385,10 +25376,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with the two questions to ask: does it keep its shape, and does it keep its volume? Give examples like a book, milk, and the air in a balloon. Include a tricky one, such as sand or oobleck, and explain why it is tricky. End with why water is special, since it is found naturally as all three states on Earth. Use complete sentences.",
+                "guidance": "Start with the two questions to ask: does it keep its shape, and does it keep its volume? Give examples like a book, milk, and the air in a balloon. Include a tricky one, such as sand or oobleck, and explain why it is tricky. End with why water is special, since it is found naturally as all three states on Earth. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s37-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences explaining how to sort matter into solids, liquids, and gases."
               }
@@ -25408,7 +25399,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -25487,7 +25479,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -25629,7 +25621,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -25637,8 +25629,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The Emancipation Proclamation declared enslaved people in rebelling states free. It made ending slavery an open Union war goal and let Black men enlist. Enslaved people fled to Union lines by the thousands. But it left border-state slavery untouched, and the Confederacy ignored it. Full freedom needed the 13th Amendment."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -25661,10 +25652,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name the Emancipation Proclamation and what it declared. Explain what it did not do: it left slavery in the loyal border states, and the Confederacy ignored it. Tell how it changed the war's meaning and let Black men join the Union army. Explain how enslaved people freed themselves by fleeing to Union lines. Use complete sentences.",
+                "guidance": "Name the Emancipation Proclamation and what it declared. Explain what it did not do: it left slavery in the loyal border states, and the Confederacy ignored it. Tell how it changed the war's meaning and let Black men join the Union army. Explain how enslaved people freed themselves by fleeing to Union lines. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h38-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about what changed on January 1, 1863."
               }
@@ -25684,7 +25675,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Juneteenth: Freedom Reaches Texas",
@@ -25786,7 +25778,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -25794,8 +25786,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The Emancipation Proclamation declared enslaved people free in the states still rebelling against the Union. It did not free enslaved people in the border states that stayed loyal, and it could not be enforced where Union armies had not reached. Still, it turned the war into a fight against slavery and let Black men join the Union army."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -25818,10 +25809,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain why enslaved people in Texas did not know they were free until June 19, 1865. Tell how General Gordon Granger brought the news to Galveston. Describe the celebration, with reunions, church services of thanks, and feasts. Tell how Black Texans carried the tradition across the country until it became a national holiday. Use complete sentences.",
+                "guidance": "Explain why enslaved people in Texas did not know they were free until June 19, 1865. Tell how General Gordon Granger brought the news to Galveston. Describe the celebration, with reunions, church services of thanks, and feasts. Tell how Black Texans carried the tradition across the country until it became a national holiday. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h38-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about Juneteenth."
               }
@@ -25841,7 +25832,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -25902,7 +25894,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -25910,8 +25902,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Mass is how much matter something holds; volume is how much space it takes up. A bowling ball and beach ball have about the same volume but very different mass. Mass is measured in grams with a balance; volume in milliliters with a cup. Mass stays the same everywhere, but weight changes with gravity."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -25934,10 +25925,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Define mass as how much matter something holds and volume as how much space it takes up. Use the bowling ball and beach ball example to show the difference. Tell the units used for each and the tools that measure them, such as a balance scale and a measuring cup. Explain why your mass would stay the same on the moon but your weight would change. Use complete sentences.",
+                "guidance": "Define mass as how much matter something holds and volume as how much space it takes up. Use the bowling ball and beach ball example to show the difference. Tell the units used for each and the tools that measure them, such as a balance scale and a measuring cup. Explain why your mass would stay the same on the moon but your weight would change. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s38-0-w1",
                 "prompt": "Explain the difference between mass and volume in a paragraph of 4 to 6 sentences."
               }
@@ -25957,7 +25948,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Measuring Mass vs. Volume",
@@ -26056,8 +26048,7 @@ const MM_WEEKS_35 = [
                 "text": "Write which has more mass at the same volume."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -26080,10 +26071,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain that you would measure the mass and the volume of each material. Tell how to find density by dividing mass by volume. Use the cup of water and the cup of sand as your example. Predict which would sink and which would float, and explain how jewelers use density to catch fake gold. Use complete sentences.",
+                "guidance": "Explain that you would measure the mass and the volume of each material. Tell how to find density by dividing mass by volume. Use the cup of water and the cup of sand as your example. Predict which would sink and which would float, and explain how jewelers use density to catch fake gold. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s38-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences describing how you would compare two mystery materials using mass and volume."
               }
@@ -26103,7 +26094,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -26182,7 +26174,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -26344,7 +26336,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -26352,8 +26344,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: At Gettysburg in July 1863, 160,000 soldiers fought for three days. Pickett's Charge, a doomed Confederate attack, was destroyed. The South lost too many men to recover, making it the war's turning point. Later, Lincoln's Gettysburg Address honored the dead in a short speech about freedom and equality."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -26371,10 +26362,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Set the scene: three days of battle at Gettysburg in July 1863, the largest battle ever fought in North America, ending with Pickett's Charge. Explain why the battle was the turning point of the war. Tell how Lincoln dedicated the cemetery months later with a two-minute, 272-word speech about freedom and equality. Explain why saying less, as Lincoln proved, can mean more. Use complete sentences.",
+                "guidance": "Set the scene: three days of battle at Gettysburg in July 1863, the largest battle ever fought in North America, ending with Pickett's Charge. Explain why the battle was the turning point of the war. Tell how Lincoln dedicated the cemetery months later with a two-minute, 272-word speech about freedom and equality. Explain why saying less, as Lincoln proved, can mean more. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h39-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about the Gettysburg Address."
               }
@@ -26394,7 +26385,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Valor at Milliken's Bend and Port Hudson",
@@ -26465,8 +26457,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -26489,10 +26480,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe the battles: hand-to-hand combat at Milliken's Bend and repeated charges under heavy fire at Port Hudson. Tell what their bravery proved about Black soldiers. Explain how their sacrifice convinced Northerners and changed laws, including equal pay from Congress. End with how sacrifice spoke louder than speeches. Use complete sentences.",
+                "guidance": "Describe the battles: hand-to-hand combat at Milliken's Bend and repeated charges under heavy fire at Port Hudson. Tell what their bravery proved about Black soldiers. Explain how their sacrifice convinced Northerners and changed laws, including equal pay from Congress. End with how sacrifice spoke louder than speeches. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h39-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about the valor of Black soldiers at Milliken's Bend and Port Hudson."
               }
@@ -26512,7 +26503,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -26573,7 +26565,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -26581,8 +26573,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: A mixture stirs materials together without joining them, like trail mix where you see each part. A solution dissolves one material completely into another, like sugar in tea. The dissolved material is the solute; the liquid is the solvent. Air is a solution of gases."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -26600,10 +26591,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Define a mixture and give an example like trail mix. Define a solution and give an example like sugar in tea. Name the solute and the solvent in a solution. Explain saturation, using hot tea and iced tea to show how heat raises the limit. End with how the air you breathe is a solution of gases. Use complete sentences.",
+                "guidance": "Define a mixture and give an example like trail mix. Define a solution and give an example like sugar in tea. Name the solute and the solvent in a solution. Explain saturation, using hot tea and iced tea to show how heat raises the limit. End with how the air you breathe is a solution of gases. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s39-0-w1",
                 "prompt": "Explain mixtures and solutions in a paragraph of 4 to 6 sentences."
               }
@@ -26623,7 +26614,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Testing Mixtures vs. Solutions",
@@ -26722,8 +26714,7 @@ const MM_WEEKS_35 = [
                 "text": "Record which stays visible and which vanishes, then label each."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -26746,10 +26737,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe stirring sand into water and stirring sugar into water, and what you would see. Tell how shining a light through helps: mixtures look cloudy and solutions look clear. Explain how heat can dissolve more solute, like hot tea holding more sugar. End with one example from your body, such as blood, digestive juices, or tears. Use complete sentences.",
+                "guidance": "Describe stirring sand into water and stirring sugar into water, and what you would see. Tell how shining a light through helps: mixtures look cloudy and solutions look clear. Explain how heat can dissolve more solute, like hot tea holding more sugar. End with one example from your body, such as blood, digestive juices, or tears. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s39-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences describing a test to tell a mixture from a solution."
               }
@@ -26769,7 +26760,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -26848,7 +26840,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -27009,7 +27001,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -27017,8 +27009,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Reconstruction rebuilt the South after the war. The 13th Amendment ended slavery, the 14th made Black people citizens, and the 15th protected Black men's votes. Freedmen's schools opened and Black men held office. But the promise was fragile because violent groups fought to destroy these gains."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -27041,10 +27032,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what Reconstruction was and the big question it faced: how to rebuild the South and bring freed people into American life. Name the 13th, 14th, and 15th Amendments and what each did. Describe the hope: freedmen's schools opened, and Black men voted and held office for the first time. Explain why the promise was fragile, including violent groups and sharecropping debt. Use complete sentences.",
+                "guidance": "Tell what Reconstruction was and the big question it faced: how to rebuild the South and bring freed people into American life. Name the 13th, 14th, and 15th Amendments and what each did. Describe the hope: freedmen's schools opened, and Black men voted and held office for the first time. Explain why the promise was fragile, including violent groups and sharecropping debt. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h40-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about Reconstruction's promise."
               }
@@ -27064,7 +27055,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Hiram Revels: First Black Senator",
@@ -27135,8 +27127,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -27159,10 +27150,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell who he was: born free in North Carolina, a minister, and a chaplain for Black troops during the war. Explain how Mississippi's legislature chose him and how he became the first Black senator in 1870. Tell why his victory was a landmark of what democracy can do. You may mention the Black colleges founded during Reconstruction, such as Howard and Fisk, built by people who valued learning above comfort. Use complete sentences.",
+                "guidance": "Tell who he was: born free in North Carolina, a minister, and a chaplain for Black troops during the war. Explain how Mississippi's legislature chose him and how he became the first Black senator in 1870. Tell why his victory was a landmark of what democracy can do. You may mention the Black colleges founded during Reconstruction, such as Howard and Fisk, built by people who valued learning above comfort. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h40-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about Hiram Revels."
               }
@@ -27182,7 +27173,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -27243,7 +27235,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -27251,8 +27243,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Conduction moves heat through touch, like a metal spoon heating up in hot soup. Convection moves heat through flowing liquids or gases, like warm air rising and cool air sinking in a room. Both move heat from warmer to cooler places."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -27275,10 +27266,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name conduction, convection, and radiation. Give an example of each: a metal spoon in hot soup, warm air rising in a house, and sunlight warming your skin. Tell how convection drives weather and even moves continents. End with why understanding heat movement helps engineers design everything from ovens to winter coats. Use complete sentences.",
+                "guidance": "Name conduction, convection, and radiation. Give an example of each: a metal spoon in hot soup, warm air rising in a house, and sunlight warming your skin. Tell how convection drives weather and even moves continents. End with why understanding heat movement helps engineers design everything from ovens to winter coats. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s40-0-w1",
                 "prompt": "Explain how heat moves in a paragraph of 4 to 6 sentences."
               }
@@ -27298,7 +27289,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Testing Heat Movement",
@@ -27393,8 +27385,7 @@ const MM_WEEKS_35 = [
                 "text": "Watch steam over a pot and draw the convection loop."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -27412,10 +27403,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe touching a metal spoon and a wooden spoon left in the same room, and what you would feel. Describe watching steam rise over a pot for convection. Explain how engineers use these ideas: metal pot bottoms for conduction and low heating vents for convection. End with how a thermos blocks all three kinds of heat transfer. Use complete sentences.",
+                "guidance": "Describe touching a metal spoon and a wooden spoon left in the same room, and what you would feel. Describe watching steam rise over a pot for convection. Explain how engineers use these ideas: metal pot bottoms for conduction and low heating vents for convection. End with how a thermos blocks all three kinds of heat transfer. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s40-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences describing a test of heat movement you could do at home."
               }
@@ -27435,7 +27426,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -27514,7 +27506,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -27658,7 +27650,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -27666,8 +27658,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The railroad united the coasts, turning months of travel into days and linking markets nationwide. But it cut through Native lands, brought settlers who took more territory, and helped wipe out buffalo herds. It was worth it for businesses and travelers, but terribly costly for Native peoples. I think progress that harms others must be weighed honestly."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -27690,10 +27681,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with the gain: the Union Pacific and Central Pacific met at Promontory, Utah, in 1869, and trips that took months now took days. Tell the costs: it cut through Native lands, brought settlers who took more territory, and buffalo herds were nearly wiped out. Give your opinion with a reason from the reading. Use complete sentences.",
+                "guidance": "Start with the gain: the Union Pacific and Central Pacific met at Promontory, Utah, in 1869, and trips that took months now took days. Tell the costs: it cut through Native lands, brought settlers who took more territory, and buffalo herds were nearly wiped out. Give your opinion with a reason from the reading. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h41-0-w1",
                 "prompt": "The transcontinental railroad united America and wounded it at the same time. Write a paragraph of 4 to 6 sentences arguing whether it was worth the cost."
               }
@@ -27713,7 +27704,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Pullman Porters Organize",
@@ -27815,7 +27807,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -27823,8 +27815,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: The transcontinental railroad mattered for two reasons. First, it cut the trip across America from months to days, connecting the coasts. Second, it let goods, mail, and people move cheaply and quickly, which helped towns and businesses grow. The railroad tied one big country together with iron rails."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -27847,10 +27838,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain who the porters were: Black workers serving passengers in sleeping cars, working long hours for low pay. Tell how A. Philip Randolph led them to form the Brotherhood of Sleeping Car Porters in 1925. Explain what they won: recognition, fair pay, and dignity. Tell how their fight helped power the civil rights movement. Use complete sentences.",
+                "guidance": "Explain who the porters were: Black workers serving passengers in sleeping cars, working long hours for low pay. Tell how A. Philip Randolph led them to form the Brotherhood of Sleeping Car Porters in 1925. Explain what they won: recognition, fair pay, and dignity. Tell how their fight helped power the civil rights movement. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h41-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about why the Pullman porters' union mattered."
               }
@@ -27870,7 +27861,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -27943,7 +27935,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -27951,8 +27943,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Reflection is light bouncing off a surface. The rule is that the angle light hits equals the angle it bounces away. A mirror angled just right lets you see around a corner. Rough surfaces scatter light, which is why paper looks the same from every side."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -27975,10 +27966,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Define reflection as light bouncing off a surface. Give examples: a mirror and still water reflecting the sky. State the angle rule: the angle light hits equals the angle it bounces away. Explain why rough surfaces like paper look the same from every side. End with how reflection lets us see everything. Use complete sentences.",
+                "guidance": "Define reflection as light bouncing off a surface. Give examples: a mirror and still water reflecting the sky. State the angle rule: the angle light hits equals the angle it bounces away. Explain why rough surfaces like paper look the same from every side. End with how reflection lets us see everything. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s41-0-w1",
                 "prompt": "Explain reflection in a paragraph of 4 to 6 sentences."
               }
@@ -27998,7 +27989,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Refraction: Light Bends",
@@ -28080,7 +28072,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -28088,8 +28080,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Reflection happens when light bounces off a surface, like your face in a mirror. Refraction happens when light bends as it passes from one material to another, like a straw looking broken in a glass of water. Both are ways light changes direction, and both explain things we see every day."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -28112,10 +28103,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Define refraction as light bending as it moves from one material to another. Give examples: a straw in water looking broken, eyeglasses bending light to fix vision, and a prism bending white light into a rainbow. Tell how it makes pools look shallower and fish appear in a different spot. End with one way bending light changed the world, such as telescopes or cameras. Use complete sentences.",
+                "guidance": "Define refraction as light bending as it moves from one material to another. Give examples: a straw in water looking broken, eyeglasses bending light to fix vision, and a prism bending white light into a rainbow. Tell how it makes pools look shallower and fish appear in a different spot. End with one way bending light changed the world, such as telescopes or cameras. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s41-1-w1",
                 "prompt": "Explain refraction in a paragraph of 4 to 6 sentences."
               }
@@ -28135,7 +28126,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -28214,7 +28206,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -28358,7 +28350,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -28366,8 +28358,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Cowboys gathered Texas herds and drove them hundreds of miles north on trails like the Chisholm. They rode all day in dust, slept in shifts guarding the herd, and ate from the chuck wagon. Dangers included stampedes, river crossings, and storms. After three months, cattle sold for cash in cow towns."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -28390,10 +28381,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain why drives started: Texas had millions of wild cattle and the North paid good money for beef. Tell what the journey was like: about three months on trails like the Chisholm, riding all day, eating dust, and sleeping in shifts to guard the herd. Name the cook called cookie and the chuck wagon. Name the dangers and end with how barbed wire and railroads ended the cowboy era. Use complete sentences.",
+                "guidance": "Explain why drives started: Texas had millions of wild cattle and the North paid good money for beef. Tell what the journey was like: about three months on trails like the Chisholm, riding all day, eating dust, and sleeping in shifts to guard the herd. Name the cook called cookie and the chuck wagon. Name the dangers and end with how barbed wire and railroads ended the cowboy era. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h42-0-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences describing a cattle drive."
               }
@@ -28413,7 +28404,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Black Cowboys: Nat Love and Bose Ikard",
@@ -28515,7 +28507,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -28523,8 +28515,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: A cowboy's day started before sunrise, saddling his horse in the cold dark. He spent hours in the saddle, keeping the herd moving and watching for strays or storms. At night he took turns on guard duty, singing to calm the cattle. It was dusty, dangerous work from dawn to dark."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -28547,10 +28538,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with the fact that about one in four cowboys was Black, though movies rarely show it. Tell Nat Love's story: born enslaved, headed west at sixteen, became Deadwood Dick and won a roping contest in Deadwood. Tell Bose Ikard's story: a trusted rider on the Goodnight-Loving Trail, trusted with money and named in a will. End with how the real West was more diverse than legend says. Use complete sentences.",
+                "guidance": "Start with the fact that about one in four cowboys was Black, though movies rarely show it. Tell Nat Love's story: born enslaved, headed west at sixteen, became Deadwood Dick and won a roping contest in Deadwood. Tell Bose Ikard's story: a trusted rider on the Goodnight-Loving Trail, trusted with money and named in a will. End with how the real West was more diverse than legend says. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h42-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about Black cowboys like Nat Love and Bose Ikard."
               }
@@ -28570,7 +28561,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -28643,7 +28635,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -28651,8 +28643,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: A plucked string shakes hundreds of times per second. The shakes push air into waves that travel outward. The waves vibrate your eardrum, tiny bones pass the motion along, and your brain hears music. Sound needs air or another material to travel."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -28675,10 +28666,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Define sound as vibration traveling through air, water, or solids. Trace the path: a plucked guitar string shakes, pushes air into waves, your eardrum vibrates, tiny ear bones pass the motion along, and your brain hears music. Explain why there is no sound in space. End with how everything you hear, from whispers to thunder, is vibration on the move. Use complete sentences.",
+                "guidance": "Define sound as vibration traveling through air, water, or solids. Trace the path: a plucked guitar string shakes, pushes air into waves, your eardrum vibrates, tiny ear bones pass the motion along, and your brain hears music. Explain why there is no sound in space. End with how everything you hear, from whispers to thunder, is vibration on the move. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s42-0-w1",
                 "prompt": "Explain how sound travels in a paragraph of 4 to 6 sentences."
               }
@@ -28698,7 +28689,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Pitch: High and Low",
@@ -28788,7 +28780,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -28796,8 +28788,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: 1. Striking the drum makes its surface vibrate back and forth. 2. The vibrations push air particles, creating sound waves. 3. The waves travel through the air in all directions. 4. They reach your ear, where your eardrum vibrates and your brain hears the sound."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -28820,10 +28811,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Define pitch as how high or low a sound seems, decided by how fast something vibrates. Compare a small flute and a big tuba, and tell what happens when you tighten a guitar string. Tell what hertz means: shakes per second. Explain why dogs can hear a dog whistle that humans cannot. End with how every instrument's pitch comes from the speed of its shake. Use complete sentences.",
+                "guidance": "Define pitch as how high or low a sound seems, decided by how fast something vibrates. Compare a small flute and a big tuba, and tell what happens when you tighten a guitar string. Tell what hertz means: shakes per second. Explain why dogs can hear a dog whistle that humans cannot. End with how every instrument's pitch comes from the speed of its shake. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s42-1-w1",
                 "prompt": "Explain pitch in a paragraph of 4 to 6 sentences."
               }
@@ -28843,7 +28834,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -28922,7 +28914,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -29071,7 +29063,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -29079,8 +29071,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: My invention is a solar backpack that charges phones while you walk. It solves the problem of dead batteries on long days. Students, hikers, and travelers would buy it because it is light and free to power. I would patent it first, then sell it cheaper than chargers. Like Edison's bulb, it turns a daily annoyance into convenience."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -29103,10 +29094,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name your invention and tell what problem it solves. Explain how it changes daily life, the way light, voice, and wheels changed life. Tell why ordinary families would want it. End with what makes your invention new and useful. Use complete sentences.",
+                "guidance": "Name your invention and tell what problem it solves. Explain how it changes daily life, the way light, voice, and wheels changed life. Tell why ordinary families would want it. End with what makes your invention new and useful. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h43-0-w1",
                 "prompt": "Pretend you are an inventor like Edison, Bell, or Ford. Write a paragraph of 4 to 6 sentences pitching your invention."
               }
@@ -29126,7 +29117,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Black Inventors of the Age",
@@ -29228,7 +29220,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -29236,8 +29228,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Edison's light bulb changed everyday life for two reasons. First, it gave people safe, bright light at night, so work and reading could continue after dark. Second, it led to electric power systems that run everything from refrigerators to computers. One glowing bulb lit up the modern world."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -29260,10 +29251,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Choose Lewis Latimer, Granville Woods, or Elijah McCoy and tell what he invented. Explain how the invention helped railroads, telephones, light bulbs, or steam engines. Add one extra detail, like Woods defending his patents in court or buyers asking for the real McCoy. End with why their brilliance mattered in an age that tried to deny their genius. Use complete sentences.",
+                "guidance": "Choose Lewis Latimer, Granville Woods, or Elijah McCoy and tell what he invented. Explain how the invention helped railroads, telephones, light bulbs, or steam engines. Add one extra detail, like Woods defending his patents in court or buyers asking for the real McCoy. End with why their brilliance mattered in an age that tried to deny their genius. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h43-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about the Black inventors of the industrial age."
               }
@@ -29283,7 +29274,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -29356,7 +29348,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -29364,8 +29356,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Static electricity is charge built up on a surface, like a balloon rubbed on hair. Opposite charges attract and like charges repel. That is why hair strands push apart and balloons stick to walls. Lightning is the same idea on a giant scale."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -29388,10 +29379,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Define static electricity as a buildup of electric charge on a surface. Describe the balloon on hair example and why hair stands up, with each strand pushing away from the others. Explain that opposite charges attract and like charges repel. Tell how lightning is static electricity on a giant scale. End with the comb and paper bits test. Use complete sentences.",
+                "guidance": "Define static electricity as a buildup of electric charge on a surface. Describe the balloon on hair example and why hair stands up, with each strand pushing away from the others. Explain that opposite charges attract and like charges repel. Tell how lightning is static electricity on a giant scale. End with the comb and paper bits test. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s43-0-w1",
                 "prompt": "Explain static electricity in a paragraph of 4 to 6 sentences."
               }
@@ -29411,7 +29402,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Testing Static",
@@ -29501,7 +29493,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -29509,8 +29501,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Static electricity builds up when rubbing moves tiny charges called electrons from one object to another. The charges sit still until they find a path to escape, often with a zap. Examples include hair sticking up after brushing and the shock you feel touching a doorknob in winter. Lightning is static electricity on a giant scale."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -29533,10 +29524,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Start with your plan: charge a comb on wool and hold it near tiny paper pieces. Tell what you would change one thing at a time, such as balloon versus comb or dry air versus humid air. Explain how you would tally results as attract or not. End with why factories control humidity to tame static. Use complete sentences.",
+                "guidance": "Start with your plan: charge a comb on wool and hold it near tiny paper pieces. Tell what you would change one thing at a time, such as balloon versus comb or dry air versus humid air. Explain how you would tally results as attract or not. End with why factories control humidity to tame static. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s43-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences describing a static test you would run."
               }
@@ -29556,7 +29547,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -29635,7 +29627,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -29779,7 +29771,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -29787,8 +29779,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Over 12 million immigrants from Italy, Ireland, Poland, and many lands came through Ellis Island seeking jobs and freedom. Doctors would inspect each arrival for illness in the great hall. Most passed within a day, though some waited weeks. Then they entered America, often joining relatives in crowded cities. It was the doorway of hope."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -29806,10 +29797,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell where you sailed from and who you are traveling with. Describe climbing to the great hall with its high, echoing ceiling. Tell what happens at the inspection: doctors checking for illness and chalk marks on coats. End with walking down the stairs into America and how you feel. Use complete sentences.",
+                "guidance": "Tell where you sailed from and who you are traveling with. Describe climbing to the great hall with its high, echoing ceiling. Tell what happens at the inspection: doctors checking for illness and chalk marks on coats. End with walking down the stairs into America and how you feel. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h44-0-w1",
                 "prompt": "Imagine you are arriving at Ellis Island. Write a paragraph of 4 to 6 sentences about your arrival in America."
               }
@@ -29829,7 +29820,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Caribbean Newcomers in Harlem",
@@ -29931,7 +29923,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -29939,8 +29931,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: I see a huge hall packed with tired families holding their bags tight. I hear a hundred languages at once and officials shouting names I can barely understand. My heart pounds as I wait for the medical check, hoping they do not send me back. After weeks at sea, America is finally one room away."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -29963,10 +29954,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell who the newcomers were: Black immigrants from Jamaica, Barbados, and Trinidad. Describe settling in Harlem alongside Black Americans from the South. Tell what they built: new lives as workers, business owners, and artists. Include Marcus Garvey's movement and Caribbean food, music, and ideas blending into Harlem's culture. Use complete sentences.",
+                "guidance": "Tell who the newcomers were: Black immigrants from Jamaica, Barbados, and Trinidad. Describe settling in Harlem alongside Black Americans from the South. Tell what they built: new lives as workers, business owners, and artists. Include Marcus Garvey's movement and Caribbean food, music, and ideas blending into Harlem's culture. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h44-1-w1",
                 "prompt": "Write a paragraph of 4 to 6 sentences about who came to Harlem and what they built."
               }
@@ -29986,7 +29977,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -30059,7 +30051,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -30067,8 +30059,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Every magnet has a north and south pole. Opposite poles attract and like poles repel. Magnets are strongest at the poles. Cutting a magnet makes two smaller magnets, each with both poles."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -30091,10 +30082,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell that magnets pull certain metals without touching them. Name the two poles, north and south, and the rules: opposites attract and likes repel. Explain how a magnetized needle makes a compass that always points north. Tell what happens if you cut a magnet in half. End with how Earth's magnetic field protects us from the solar wind. Use complete sentences.",
+                "guidance": "Tell that magnets pull certain metals without touching them. Name the two poles, north and south, and the rules: opposites attract and likes repel. Explain how a magnetized needle makes a compass that always points north. Tell what happens if you cut a magnet in half. End with how Earth's magnetic field protects us from the solar wind. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s44-0-w1",
                 "prompt": "Explain how magnets work in a paragraph of 4 to 6 sentences."
               }
@@ -30114,7 +30105,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Electromagnets",
@@ -30204,7 +30196,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -30212,8 +30204,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Permanent magnets, like fridge magnets, are always magnetic because of how their atoms line up. Electromagnets only become magnetic when electricity flows through a coil of wire. A compass uses a permanent magnet to find north, while a junkyard crane uses an electromagnet to lift cars and drop them on command."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -30236,10 +30227,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell how to build it: wrap wire around an iron nail and connect a battery. Explain how to turn it off by disconnecting the battery. Tell how to make it stronger with more coils. Describe testing strength by counting how many paperclips it holds. End with one real use, such as junkyard cranes or maglev trains. Use complete sentences.",
+                "guidance": "Tell how to build it: wrap wire around an iron nail and connect a battery. Explain how to turn it off by disconnecting the battery. Tell how to make it stronger with more coils. Describe testing strength by counting how many paperclips it holds. End with one real use, such as junkyard cranes or maglev trains. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s44-1-w1",
                 "prompt": "Explain how to build and test an electromagnet in a paragraph of 4 to 6 sentences."
               }
@@ -30259,7 +30250,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -30338,7 +30330,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -30500,7 +30492,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -30508,8 +30500,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: I choose safer food. Muckrakers like Upton Sinclair exposed filthy meatpacking plants where rotten meat was sold. The public was outraged by what they read. Reformers demanded new laws, and Congress passed food safety rules. Writing the truth forced powerful change."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -30532,10 +30523,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain what problem the reformer saw, why it needed fixing, and what the reformer did about it. Use complete sentences.",
+                "guidance": "Explain what problem the reformer saw, why it needed fixing, and what the reformer did about it. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h45-0-w1",
                 "prompt": "Choose a reformer from the Progressive Era, such as Upton Sinclair or Jane Addams. Write a paragraph about his or her cause."
               }
@@ -30555,7 +30546,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Ida B. Wells: Crusader Against Lynching",
@@ -30626,8 +30618,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -30650,10 +30641,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what she fought against, why she chose writing as her weapon, and what her reporting accomplished. Use complete sentences.",
+                "guidance": "Tell what she fought against, why she chose writing as her weapon, and what her reporting accomplished. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h45-1-w1",
                 "prompt": "Write a paragraph about Ida B. Wells's cause."
               }
@@ -30673,7 +30664,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -30734,7 +30726,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -30742,8 +30734,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: A lever is a bar turning on a fulcrum. Pushing one end lifts a load on the other. Placing the fulcrum close to the load lets a small effort lift heavy weight. Levers trade distance for force; they do not create energy."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -30766,10 +30757,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name the parts (bar, fulcrum, load, effort), give an example like a seesaw or crowbar, and explain the trade between force and distance. Use complete sentences.",
+                "guidance": "Name the parts (bar, fulcrum, load, effort), give an example like a seesaw or crowbar, and explain the trade between force and distance. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s45-0-w1",
                 "prompt": "Explain how a lever works, as if you are teaching a younger student."
               }
@@ -30789,7 +30780,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Testing Levers",
@@ -30888,8 +30880,7 @@ const MM_WEEKS_35 = [
                 "text": "Move the fulcrum and measure how the effort changes."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -30912,10 +30903,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain your setup, what you would measure, and what you expect to happen when you move the fulcrum. Use complete sentences.",
+                "guidance": "Explain your setup, what you would measure, and what you expect to happen when you move the fulcrum. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s45-1-w1",
                 "prompt": "Describe a lever test you would run with a ruler, a pencil, and coins."
               }
@@ -30935,7 +30926,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -31014,7 +31006,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -31176,7 +31168,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -31184,8 +31176,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Dear Mother, I write from a muddy trench where we live like moles under the guns. The mud never dries and the nights are full of fear. We go over the top at dawn, and I pray I return. I miss home terribly. Tell Father I am brave, even when I shake. Your son, James."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -31208,10 +31199,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe what you see and hear, how daily life feels, and what you hope for. Write as if you were there. Use complete sentences.",
+                "guidance": "Describe what you see and hear, how daily life feels, and what you hope for. Write as if you were there. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h46-0-w1",
                 "prompt": "Write a paragraph as a soldier in the trenches writing a letter home in 1918."
               }
@@ -31231,7 +31222,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "The Harlem Hellfighters",
@@ -31302,8 +31294,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -31326,10 +31317,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what makes your unit special, how the French army treated you, and what you want for America when you return. Write as if you were there. Use complete sentences.",
+                "guidance": "Tell what makes your unit special, how the French army treated you, and what you want for America when you return. Write as if you were there. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h46-1-w1",
                 "prompt": "Write a paragraph as a Hellfighter writing a letter home about serving in France."
               }
@@ -31349,7 +31340,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -31410,7 +31402,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -31418,8 +31410,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: A pulley uses a wheel and rope to lift with less effort; more pulleys share the load. An inclined plane, or ramp, lets you push a load up gently instead of lifting straight. Both trade distance for force, making heavy work possible."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -31442,10 +31433,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe how each machine works, give one real example from the reading, and explain the trade between distance and force. Use complete sentences.",
+                "guidance": "Describe how each machine works, give one real example from the reading, and explain the trade between distance and force. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s46-0-w1",
                 "prompt": "Explain how pulleys and ramps help people do heavy work."
               }
@@ -31465,7 +31456,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Counting Ropes",
@@ -31564,8 +31556,7 @@ const MM_WEEKS_35 = [
                 "text": "Count the ropes in a diagram and compute the advantage."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -31588,10 +31579,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Connect the zigzag to slopes, force, and distance, and tell what trade the engineers are making. Use complete sentences.",
+                "guidance": "Connect the zigzag to slopes, force, and distance, and tell what trade the engineers are making. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s46-1-w1",
                 "prompt": "Explain why mountain roads zigzag instead of going straight up the mountain."
               }
@@ -31611,7 +31602,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -31690,7 +31682,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -31834,7 +31826,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -31842,8 +31834,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The Harlem Renaissance was an explosion of Black art in 1920s Harlem. Langston Hughes wrote poetry, Zora Neale Hurston wrote novels, and Duke Ellington played jazz. Black art reached wide audiences for the first time. It mattered because it proved Black culture is American culture, shaping music and writing for generations."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -31866,10 +31857,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Explain what it was, name some of the artists, and tell why it was important to America. Use complete sentences.",
+                "guidance": "Explain what it was, name some of the artists, and tell why it was important to America. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h47-0-w1",
                 "prompt": "Write a paragraph about the Harlem Renaissance."
               }
@@ -31889,7 +31880,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Boom Times and New Ways",
@@ -31991,7 +31983,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -31999,8 +31991,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: The 1920s were called roaring for two reasons. First, the economy boomed, and new things like cars, radios, and movies changed daily life. Second, jazz music, dancing, and bold new fashions made the culture feel loud and exciting. After the war, America wanted to celebrate, and it showed."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -32023,10 +32014,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what the Renaissance was, who created it, and why this decade mattered to America. Use complete sentences.",
+                "guidance": "Tell what the Renaissance was, who created it, and why this decade mattered to America. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h47-1-w1",
                 "prompt": "Write a paragraph about the Harlem Renaissance and the new freedoms of the 1920s."
               }
@@ -32046,7 +32037,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -32107,7 +32099,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -32115,8 +32107,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Gravity pulls everything toward Earth, holding us down and pulling rain from clouds. Bigger objects pull harder, so the moon's gravity is weak and astronauts bounce there. In space, gravity keeps the moon orbiting Earth and planets circling the sun."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -32139,10 +32130,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe how gravity affects you each day, how it affects the moon and planets, and what would happen without it. Use complete sentences.",
+                "guidance": "Describe how gravity affects you each day, how it affects the moon and planets, and what would happen without it. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s47-0-w1",
                 "prompt": "Explain what gravity does for us and for the universe."
               }
@@ -32162,7 +32153,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Friction: The Helpful Drag",
@@ -32261,8 +32253,7 @@ const MM_WEEKS_35 = [
                 "text": "Write which surface gripped most and why."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -32285,10 +32276,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Give one example of each from the reading, and tell how engineers work with friction. Use complete sentences.",
+                "guidance": "Give one example of each from the reading, and tell how engineers work with friction. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s47-1-w1",
                 "prompt": "Explain how friction can be both helpful and harmful."
               }
@@ -32308,7 +32299,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -32387,7 +32379,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -32549,7 +32541,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -32557,8 +32549,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Dear Diary, Father lost his factory job and we stand in the breadline for soup. Mother says to be brave, but my stomach aches. Dust covers everything since the rains stopped. I left school to help. Still, neighbors share what little they have, and I hope."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -32576,10 +32567,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe what you see around you, how your family is coping, and what gives you hope. Write as \"I.\" Use complete sentences.",
+                "guidance": "Describe what you see around you, how your family is coping, and what gives you hope. Write as \"I.\" Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h48-0-w1",
                 "prompt": "Write a paragraph as a diary entry from a child living through the Great Depression."
               }
@@ -32599,7 +32590,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Mary McLeod Bethune Advises the President",
@@ -32670,8 +32662,7 @@ const MM_WEEKS_35 = [
                 "answer": 4
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -32694,10 +32685,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what you asked the president for, why it mattered to Black families during the Depression, and how you felt afterward. Write as \"I.\" Use complete sentences.",
+                "guidance": "Tell what you asked the president for, why it mattered to Black families during the Depression, and how you felt afterward. Write as \"I.\" Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h48-1-w1",
                 "prompt": "Write a diary entry as Mary McLeod Bethune after a meeting with President Roosevelt."
               }
@@ -32717,7 +32708,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -32778,7 +32770,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -32786,8 +32778,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Kinetic energy is motion energy, like a rolling ball or running child. Potential energy is stored, like a ball held high or a stretched rubber band. When the ball drops, potential becomes kinetic. Energy changes form but never disappears."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -32810,10 +32801,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Define each type, give one playground example of each, and describe how they trade back and forth on a swing. Use complete sentences.",
+                "guidance": "Define each type, give one playground example of each, and describe how they trade back and forth on a swing. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s48-0-w1",
                 "prompt": "Explain kinetic and potential energy to a friend using examples from a playground."
               }
@@ -32833,7 +32824,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Sorting Energy",
@@ -32924,8 +32916,7 @@ const MM_WEEKS_35 = [
                 "text": "Watch a swing and mark when it switches forms."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -32948,10 +32939,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name two kinetic and two potential examples, explain why each one fits, and tell which one switches between both. Use complete sentences.",
+                "guidance": "Name two kinetic and two potential examples, explain why each one fits, and tell which one switches between both. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s48-1-w1",
                 "prompt": "Write a paragraph sorting examples of kinetic and potential energy you see at home."
               }
@@ -32971,7 +32962,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -33050,7 +33042,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -33193,7 +33185,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -33201,8 +33193,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: On the home front, factories made tanks and planes while women worked as welders. Families would ration sugar, meat, and gas so soldiers had enough. Children collected scrap and grew victory gardens. Everyone bought war bonds. It mattered because whole nations, not just soldiers, win wars."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -33225,10 +33216,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what ordinary Americans did, why their work mattered to the war, and what it shows about teamwork. Use complete sentences.",
+                "guidance": "Tell what ordinary Americans did, why their work mattered to the war, and what it shows about teamwork. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h49-0-w1",
                 "prompt": "Write a paragraph about the home front."
               }
@@ -33248,7 +33239,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "The Tuskegee Airmen",
@@ -33350,7 +33342,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -33358,8 +33350,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: World War II earned its name for two reasons. First, fighting happened on nearly every continent, from Europe to Africa to the Pacific islands. Second, dozens of nations joined the two sides, sending millions of soldiers around the globe. No war before it had touched so many countries at once."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -33382,10 +33373,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Describe what they did in the war, what they faced at home, and why their story still matters. Use complete sentences.",
+                "guidance": "Describe what they did in the war, what they faced at home, and why their story still matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h49-1-w1",
                 "prompt": "Write a paragraph about what the Tuskegee Airmen proved."
               }
@@ -33405,7 +33396,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -33478,7 +33470,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -33486,8 +33478,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Renewable energy comes from sources that never run out, like sunlight, wind, and flowing water. Nonrenewable energy comes from ancient fossils like coal and oil that will run out. Burning fossils pollutes the air. Renewables fight pollution and never run dry."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -33510,10 +33501,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what renewable and nonrenewable sources are, give one example of each, and explain one reason to switch. Use complete sentences.",
+                "guidance": "Tell what renewable and nonrenewable sources are, give one example of each, and explain one reason to switch. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s49-0-w1",
                 "prompt": "Explain why switching to renewable energy matters."
               }
@@ -33533,7 +33524,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Sorting Energy Sources",
@@ -33615,7 +33607,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -33623,8 +33615,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Solar energy is the best renewable choice for sunny places. First, sunlight is free and will never run out. Second, solar panels make no pollution while they work. If more homes used the sun, our air would be cleaner and our bills would shrink."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -33647,10 +33638,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name two ways from the reading, explain how each one saves energy, and tell why saving energy is the cheapest energy. Use complete sentences.",
+                "guidance": "Name two ways from the reading, explain how each one saves energy, and tell why saving energy is the cheapest energy. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s49-1-w1",
                 "prompt": "Write a paragraph about how your school could conserve energy."
               }
@@ -33670,7 +33661,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -33749,7 +33741,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -33892,7 +33884,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -33900,8 +33892,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The US and Soviet Union competed in the Cold War's space race to explore space first. The Soviets launched Sputnik in 1957, shocking America. The US answered with NASA and landed Apollo 11 on the moon in 1969. It gave us satellites and computers, and proved humans could go anywhere."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -33924,10 +33915,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what it was, who was racing, what the big moments were, and why it mattered. Use complete sentences.",
+                "guidance": "Tell what it was, who was racing, what the big moments were, and why it mattered. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h50-0-w1",
                 "prompt": "Write a paragraph about the space race."
               }
@@ -33947,7 +33938,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Ralph Bunche: Peacemaker",
@@ -34049,7 +34041,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -34057,8 +34049,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: The Cold War was a long struggle between the United States and the Soviet Union after World War II. The two superpowers never fought each other directly, but they competed with spies, weapons, and the space race. It stayed cold because both sides feared nuclear war, so they fought with threats instead of battles."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -34081,10 +34072,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what Bunche worked for around the world, why his Nobel Prize mattered, and what his life showed about human dignity. Use complete sentences.",
+                "guidance": "Tell what Bunche worked for around the world, why his Nobel Prize mattered, and what his life showed about human dignity. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h50-1-w1",
                 "prompt": "Write a paragraph about Ralph Bunche's race for peace during the Cold War."
               }
@@ -34104,7 +34095,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -34177,7 +34169,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -34185,8 +34177,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: First engineers ask what the problem is. Then they imagine many solutions and plan the best. Next they create a prototype to test. They test, watch failures, and improve the design, repeating until it works."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -34204,10 +34195,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Pick a problem, walk through each step, and tell what a prototype lets you do. Use complete sentences.",
+                "guidance": "Pick a problem, walk through each step, and tell what a prototype lets you do. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s50-0-w1",
                 "prompt": "Explain the engineering design process using an example you invent."
               }
@@ -34227,7 +34218,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Build and Test a Paper Tower",
@@ -34317,7 +34309,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -34325,8 +34317,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: 1. Ask: figure out the problem and its limits. 2. Imagine: brainstorm many possible solutions. 3. Plan: choose the best idea and draw it. 4. Create: build a model or prototype. 5. Improve: test it, find weaknesses, and make it better."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -34349,10 +34340,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what your first design was, what failed in testing, and what you changed. Use complete sentences.",
+                "guidance": "Tell what your first design was, what failed in testing, and what you changed. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s50-1-w1",
                 "prompt": "Write a paragraph describing your paper tower design and how you improved it."
               }
@@ -34372,7 +34363,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -34451,7 +34443,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -34595,7 +34587,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -34603,8 +34595,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: After Rosa Parks was arrested for refusing to give up her seat, Montgomery's Black community boycotted buses for 381 days. People walked miles and organized carpools. Martin Luther King Jr. emerged as a leader. The Supreme Court ruled segregation illegal. It proved peaceful protest could defeat unjust laws."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -34627,10 +34618,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what started it, what people did during the 381 days, and what it proved. Use complete sentences.",
+                "guidance": "Tell what started it, what people did during the 381 days, and what it proved. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h51-0-w1",
                 "prompt": "Write a paragraph about the Montgomery bus boycott."
               }
@@ -34650,7 +34641,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Leaders of the Movement",
@@ -34752,7 +34744,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -34760,8 +34752,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Nonviolent protest was powerful for two reasons. First, peaceful marchers showed the world the cruelty of their attackers, winning sympathy for their cause. Second, staying calm took great discipline, which proved the movement's strength and seriousness. Dignity under attack became its own kind of force."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -34784,10 +34775,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Name one or two leaders from the reading, tell what each one did, and explain why ordinary people mattered too. Use complete sentences.",
+                "guidance": "Name one or two leaders from the reading, tell what each one did, and explain why ordinary people mattered too. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h51-1-w1",
                 "prompt": "Write a paragraph about the leaders who grew out of the Montgomery bus boycott era."
               }
@@ -34807,7 +34798,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -34880,7 +34872,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -34888,8 +34880,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: Beam bridges are slabs on supports for short spans. Arch bridges curve and push weight outward into the ground. Suspension bridges hang the road from cables for huge spans. Truss bridges use strong triangles to spread weight."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -34912,10 +34903,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell how each one carries its load, when engineers would choose it, and which one you would pick to cross a wide river. Use complete sentences.",
+                "guidance": "Tell how each one carries its load, when engineers would choose it, and which one you would pick to cross a wide river. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s51-0-w1",
                 "prompt": "Compare two kinds of bridges from the reading."
               }
@@ -34935,7 +34926,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "The Bridge Challenge",
@@ -35025,7 +35017,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -35033,8 +35025,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Triangles make bridges strong because of their shape. When force pushes on a triangle, it spreads evenly to all three sides instead of bending one corner. Squares can fold into diamonds, but a triangle cannot change shape without breaking. That stable shape lets bridges carry heavy loads safely."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -35057,10 +35048,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell which shape you would try first, why you chose it, and how you would improve it after it sags. Use complete sentences.",
+                "guidance": "Tell which shape you would try first, why you chose it, and how you would improve it after it sags. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s51-1-w1",
                 "prompt": "Write a paragraph about your bridge design for the challenge."
               }
@@ -35080,7 +35071,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -35159,7 +35151,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
@@ -35293,7 +35285,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h1-s1",
@@ -35301,8 +35293,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: My place is as a citizen with rights to protect and duties to perform. I can learn, speak up, vote when I am old enough, and help my community. I want to add kindness and courage to the story. Like the heroes I studied, I can make choices that shape the future."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -35325,10 +35316,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what chapter you want to write, what choices you might make, and why your voice matters. Use complete sentences.",
+                "guidance": "Tell what chapter you want to write, what choices you might make, and why your voice matters. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h52-0-w1",
                 "prompt": "Write a paragraph about your place in the story of America."
               }
@@ -35348,7 +35339,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Barack Obama: A New Chapter",
@@ -35450,7 +35442,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "h2-ela1",
@@ -35458,8 +35450,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: Being an American means sharing in a story of freedom and responsibility. First, it means having rights like free speech that citizens must protect. Second, it means belonging to a nation built by many peoples working toward liberty together. An American is someone who carries that story forward."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -35482,10 +35473,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what he did before the presidency, what his election showed, and what chapter you hope to write. Use complete sentences.",
+                "guidance": "Tell what he did before the presidency, what his election showed, and what chapter you hope to write. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "h52-1-w1",
                 "prompt": "Write a paragraph about how Barack Obama's story connects to your own future."
               }
@@ -35505,7 +35496,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "science": [
@@ -35578,7 +35570,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s1-s1",
@@ -35586,8 +35578,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model answer: I will test which paper bridge design holds the most coins. I expect the truss design to win because triangles are strongest. I will test three times and graph the counts. Then I will share what I learned at the fair."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -35610,10 +35601,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "State your question and hypothesis, tell how you would test it, and explain how you would show your results. Use complete sentences.",
+                "guidance": "State your question and hypothesis, tell how you would test it, and explain how you would show your results. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s52-0-w1",
                 "prompt": "Write a paragraph describing a science investigation you would like to run."
               }
@@ -35633,7 +35624,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       },
       {
         "title": "Graph Your Findings",
@@ -35723,7 +35715,7 @@ const MM_WEEKS_35 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Complete the writing task below in complete sentences. When you finish, compare your work with the model answer and check that you included the key ideas.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
                 "id": "s2-ela1",
@@ -35731,8 +35723,7 @@ const MM_WEEKS_35 = [
                 "answer": "Model paragraph: My investigation asked which paper towel brand absorbs the most water. I poured the same amount of water on three brands and measured what each soaked up. I learned that the thickest brand held the most water. My conclusion was that thickness matters more than brand name."
               }
             ]
-          }
-        ,
+          },
           {
             "instructions": "Answer these questions about the reading.",
             "items": [
@@ -35755,10 +35746,10 @@ const MM_WEEKS_35 = [
             "type": "comprehension"
           },
           {
-            "instructions": "Write a paragraph of 4 to 6 sentences.",
+            "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
             "items": [
               {
-                "guidance": "Tell what kind of graph you would use, what your title and labels would be, and what story your graph tells. Use complete sentences.",
+                "guidance": "Tell what kind of graph you would use, what your title and labels would be, and what story your graph tells. Use complete sentences. Sentence starters you may use: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
                 "id": "s52-1-w1",
                 "prompt": "Write a paragraph explaining how you would turn your investigation results into a graph."
               }
@@ -35778,7 +35769,8 @@ const MM_WEEKS_35 = [
               }
             ],
             "type": "vocabwrite"
-          }]
+          }
+        ]
       }
     ],
     "friday": {
@@ -35857,7 +35849,7 @@ const MM_WEEKS_35 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 6 sentences. Then compare it with the model answer.",
+          "instructions": "Write 4 to 6 complete sentences. Answer the question, use details from the reading, and explain what the details show. You may use these sentence starters: 'The reading says...', 'One example is...', 'This shows...', and 'In conclusion...'.",
           "items": [
             {
               "id": "f-s1",
