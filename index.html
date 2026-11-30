@@ -2260,12 +2260,73 @@ async function uploadSpanishRecording(studentId, part, blob, secs){
     if(sb && sb.storage){
       const up = await sb.storage.from('spanish-recordings').upload(path, blob, { upsert:true, contentType: blob.type || 'audio/webm' });
       if(!up.error) return { kind:'bucket', path:path, key:key, inlineKey:key, secs:secs, ts:Date.now() };
+      try { await sb.storage.from('spanish-recordings').remove([path]); } catch(e) {}
     }
   } catch(e) {}
   return { kind:'inline', key:key, inlineKey:key, secs:secs, ts:Date.now() };
 }
+async function deleteSpanishRecording(studentId, part, meta){
+  const path = (meta && meta.path) || (studentId + '/' + state.dateStr + '/' + part + '.webm');
+  const key = (meta && (meta.inlineKey || meta.key)) || ('spanish-rec:' + state.dateStr + ':' + studentId + ':' + part);
+  try { if(sb && sb.storage) await sb.storage.from('spanish-recordings').remove([path]); } catch(e) {}
+  await storageDelete(key);
+}
+async function spUncheckSpanish(studentId){
+  if(state.checks[studentId] && state.checks[studentId]['spanish']){
+    delete state.checks[studentId]['spanish'];
+    await wsGuardedSet(checksKey(state.dateStr), state.checks);
+    wsScheduleWidgetPublish();
+  }
+}
+async function spRefreshDialogue(overlay, studentId, lesson){
+  if(lesson === 'test') return;
+  const g = spCache[studentId];
+  const total = SP_DIALOGUES[lesson].filter(t=>t.who==='y').length;
+  const done = SP_DIALOGUES[lesson].filter((t,i)=>t.who==='y' && g.recordings[studentId + '-dlg-' + i]).length;
+  const el = overlay.querySelector('#sp-dialogue-progress');
+  if(el) el.textContent = done === total ? 'Exit dialogue complete. Every line recorded.' : 'Your lines recorded: ' + done + ' of ' + total;
+  if(done === total) await spAutoCheck(studentId); else await spUncheckSpanish(studentId);
+}
 function spRecorderHTML(key, label, saved){
-  return '<div style="display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap;"><button type="button" class="btn btn-primary" id="sp-recbtn-' + key + '" data-sp-rec="' + key + '" style="padding:7px 14px;">● ' + label + '</button><span id="sp-recstatus-' + key + '" style="font-size:13px;font-weight:600;color:var(--ink-soft);">' + (saved ? 'Saved recording · ' + saved.secs + ' seconds' : '') + '</span></div><div id="sp-recaudio-' + key + '"></div>';
+  const btnLabel = saved ? 'Re-record' : label;
+  return '<div id="sp-recwrap-' + key + '" data-sp-label="' + escAttr(label) + '"><div style="display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap;"><button type="button" class="btn btn-primary" id="sp-recbtn-' + key + '" data-sp-rec="' + key + '" style="padding:7px 14px;">● ' + btnLabel + '</button>'
+    + (saved ? '<button type="button" class="btn btn-ghost" data-sp-del="' + key + '" style="padding:7px 12px;">Delete recording</button>' : '')
+    + '<span id="sp-recstatus-' + key + '" style="font-size:13px;font-weight:600;color:var(--ink-soft);">' + (saved ? 'Saved recording · ' + saved.secs + ' seconds. Only this final take is kept.' : '') + '</span></div><div id="sp-recaudio-' + key + '" data-sp-audio="' + key + '"></div></div>';
+}
+async function spLoadRecordingAudio(studentId, part, meta){
+  const key = (meta && (meta.inlineKey || meta.key)) || ('spanish-rec:' + state.dateStr + ':' + studentId + ':' + part);
+  try {
+    const res = await storageGetStrict(key);
+    if(res.ok && res.value && res.value.b64){
+      const bin = atob(res.value.b64);
+      const bytes = new Uint8Array(bin.length);
+      for(let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return URL.createObjectURL(new Blob([bytes], { type: res.value.mime || 'audio/webm' }));
+    }
+  } catch(e) {}
+  try {
+    if(meta && meta.path && sb && sb.storage){
+      const dl = await sb.storage.from('spanish-recordings').download(meta.path);
+      if(dl && dl.data) return URL.createObjectURL(dl.data);
+    }
+  } catch(e) {}
+  return null;
+}
+async function spHydrateRecordings(overlay, studentId){
+  const g = spCache[studentId];
+  if(!g) return;
+  const nodes = overlay.querySelectorAll('[data-sp-audio]');
+  for(const node of nodes){
+    const key = node.dataset.spAudio;
+    const meta = g.recordings[key];
+    if(!meta || node.dataset.spLoaded) continue;
+    node.dataset.spLoaded = '1';
+    node.innerHTML = '<div style="font-size:12.5px;color:var(--ink-soft);margin-top:6px;">Loading your recording...</div>';
+    const url = await spLoadRecordingAudio(studentId, key, meta);
+    if(!overlay.isConnected) return;
+    if(url) node.innerHTML = '<audio controls src="' + url + '" style="width:100%;margin-top:6px;"></audio>';
+    else node.innerHTML = '<div style="font-size:12.5px;color:var(--ink-soft);margin-top:6px;">Recording saved. Re-record if playback does not load.</div>';
+  }
 }
 function spStartRec(key, onDone){
   if(spActiveRec) spActiveRec.rec.stop();
@@ -2290,11 +2351,16 @@ function spStartRec(key, onDone){
       const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
       const audioEl = document.getElementById('sp-recaudio-' + key);
       if(audioEl) audioEl.innerHTML = '<audio controls src="' + URL.createObjectURL(blob) + '" style="width:100%;margin-top:6px;"></audio>';
-      if(btn){ btn.textContent = '● Record again'; btn.style.background = ''; }
+      if(btn){ btn.textContent = '● Re-record'; btn.style.background = ''; }
       if(status) status.textContent = 'Saving...';
       spActiveRec = null;
       if(onDone) await onDone(blob, secs);
-      if(status) status.textContent = 'Saved recording · ' + secs + ' seconds. Play it back, then re-record if you want a better take.';
+      if(btn && !document.querySelector('[data-sp-del="' + key + '"]')){
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button'; delBtn.className = 'btn btn-ghost'; delBtn.dataset.spDel = key; delBtn.style.padding = '7px 12px'; delBtn.textContent = 'Delete recording';
+        btn.after(delBtn);
+      }
+      if(status) status.textContent = 'Saved recording · ' + secs + ' seconds. Only this final take is kept. Delete it or re-record for a better take.';
     };
     rec.start();
     spActiveRec = { key:key, rec:rec };
@@ -2352,10 +2418,11 @@ async function openSpanishLesson(studentId){
   const lesson = spanishLessonId();
   const isTest = lesson === 'test';
   let testStatus = '';
+  let spTestGraded = false;
   if(isTest){
     const tRes = await storageGetStrict(spanishTestKey(state.dateStr, studentId));
     const t = tRes.ok ? tRes.value : null;
-    if(t && t.graded) testStatus = 'Graded · Rubric average ' + t.rubricAvg + ' of 3' + (t.feedback ? ' · ' + t.feedback : '');
+    if(t && t.graded){ spTestGraded = true; testStatus = 'Graded · Rubric average ' + t.rubricAvg + ' of 3' + (t.feedback ? ' · ' + t.feedback : ''); }
     else if(t && t.status === 'submitted') testStatus = 'Submitted. Grading is pending.';
   }
   const overlay = document.createElement('div');
@@ -2399,7 +2466,7 @@ async function openSpanishLesson(studentId){
     + '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;"><div><div style="font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);">Spanish · Week 1: Hola, soy yo</div>'
     + '<h3 style="margin:4px 0 0;">' + esc(isTest ? 'Week 1 speaking test' : 'Lesson ' + state.weekdayNum + ': ' + SP_LESSON_TITLES[lesson]) + '</h3>'
     + '<div style="font-size:13px;color:var(--ink-soft);">' + esc(firstName(student.name)) + ' · Prompts are spoken in English. Always answer in Spanish.</div></div>'
-    + '<button type="button" class="btn btn-ghost" data-sp-close="1" style="padding:7px 14px;">Close</button></div>'
+    + '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;"><button type="button" class="btn btn-primary" data-sp-save="1" style="padding:7px 14px;">💾 Save now</button><span id="sp-save-status" style="font-size:12.5px;font-weight:600;color:var(--ink-soft);"></span><button type="button" class="btn btn-ghost" data-sp-close="1" style="padding:7px 14px;">Close</button></div></div>'
     + body + '</div>';
   document.body.appendChild(overlay);
   const phraseText = (kind, i)=>{
@@ -2410,6 +2477,69 @@ async function openSpanishLesson(studentId){
     if(spActiveRec) spActiveRec.rec.stop();
     overlay.remove();
     await renderBoard();
+  });
+  overlay.querySelector('[data-sp-save]').addEventListener('click', async ()=>{
+    const btn = overlay.querySelector('[data-sp-save]');
+    const st = overlay.querySelector('#sp-save-status');
+    btn.disabled = true; btn.textContent = 'Saving...';
+    if(spActiveRec){ spActiveRec.rec.stop(); await new Promise(r=>setTimeout(r, 900)); }
+    await saveSpanish(studentId);
+    if(isTest && g.submitted){
+      const tRes = await storageGetStrict(spanishTestKey(state.dateStr, studentId));
+      const t = tRes.ok ? tRes.value : null;
+      const intro = g.recordings[studentId + '-intro'];
+      const surprise = g.recordings[studentId + '-surprise'];
+      if(!t && intro && surprise && g.numDone){
+        await storageSet(spanishTestKey(state.dateStr, studentId), { status:'submitted', submittedAt:Date.now(), graded:false, recordings:{ intro:intro, surprise:surprise }, numbers:{ score:g.numScore, total:5 }, surpriseSet:g.surpriseSet });
+      }
+    }
+    try { await outboxSyncAll(); } catch(e) {}
+    const pend = outboxPending(spanishKey(state.dateStr, studentId));
+    const now = new Date();
+    const hhmm = String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0');
+    if(st) st.textContent = pend ? 'Saved on this device. It will sync when the connection returns.' : '✓ Saved ' + hhmm;
+    btn.disabled = false; btn.textContent = '💾 Save now';
+  });
+  overlay.addEventListener('click', async (e)=>{
+    const delBtn = e.target.closest ? e.target.closest('[data-sp-del]') : null;
+    if(!delBtn) return;
+    const key = delBtn.dataset.spDel;
+    if(spActiveRec && spActiveRec.key === key) return;
+    const isTestRec = key === studentId + '-intro' || key === studentId + '-surprise';
+    if(isTestRec && spTestGraded){
+      const st = overlay.querySelector('#sp-test-status');
+      if(st) st.textContent = 'This test is already graded, so its recordings are locked.';
+      return;
+    }
+    delBtn.disabled = true; delBtn.textContent = 'Deleting...';
+    await deleteSpanishRecording(studentId, key, g.recordings[key]);
+    delete g.recordings[key];
+    if(key.indexOf('-shadow-') > -1){
+      delete g.shadow[key];
+      const area = overlay.querySelector('#sp-shadow-area-' + key);
+      if(area) area.innerHTML = '';
+      const total = SP_PHRASES[lesson].length + (lesson === 'l4' ? SP_REPAIR.length : 0);
+      const el = overlay.querySelector('#sp-shadow-progress');
+      if(el) el.textContent = 'Shadow recordings: ' + Object.keys(g.shadow).length + ' of ' + total;
+    } else {
+      const wrap = overlay.querySelector('#sp-recwrap-' + key);
+      if(wrap){ wrap.outerHTML = spRecorderHTML(key, wrap.dataset.spLabel || 'Record', null); wireSpRecorders(overlay, student, lesson); }
+    }
+    if(key === studentId + '-prompt'){
+      g.promptRecs = 0;
+      const el = overlay.querySelector('#sp-prompt-count');
+      if(el) el.textContent = '';
+    }
+    if(isTestRec && g.submitted){
+      await storageDelete(spanishTestKey(state.dateStr, studentId));
+      g.submitted = false;
+      await spUncheckSpanish(studentId);
+      const st = overlay.querySelector('#sp-test-status');
+      if(st) st.textContent = 'Submission withdrawn. Record again, then submit.';
+    }
+    await saveSpanish(studentId);
+    await spRefreshDialogue(overlay, studentId, lesson);
+    showToast('Recording deleted. No copy is kept on the server.');
   });
   overlay.querySelectorAll('[data-sp-listen]').forEach(btn=>btn.addEventListener('click', ()=>{
     const [kind, i] = btn.dataset.spListen.split(':');
@@ -2519,6 +2649,7 @@ async function openSpanishLesson(studentId){
     showToast('Spanish test submitted for grading.');
   });
   wireSpRecorders(overlay, student, lesson);
+  spHydrateRecordings(overlay, studentId);
 }
 function wireSpRecorders(overlay, student, lesson){
   const studentId = student.id;
@@ -2532,18 +2663,12 @@ function wireSpRecorders(overlay, student, lesson){
       spStartRec(key, async (blob, secs)=>{
         g.recordings[key] = await uploadSpanishRecording(studentId, key, blob, secs);
         if(key.indexOf('-prompt') > -1){
-          g.promptRecs++;
+          g.promptRecs = 1;
           const el = overlay.querySelector('#sp-prompt-count');
           if(el) el.textContent = 'Prompt recordings: ' + g.promptRecs;
         }
         await saveSpanish(studentId);
-        if(lesson !== 'test'){
-          const total = SP_DIALOGUES[lesson].filter(t=>t.who==='y').length;
-          const done = SP_DIALOGUES[lesson].filter((t,i)=>t.who==='y' && g.recordings[studentId + '-dlg-' + i]).length;
-          const el = overlay.querySelector('#sp-dialogue-progress');
-          if(el) el.textContent = done === total ? 'Exit dialogue complete. Every line recorded.' : 'Your lines recorded: ' + done + ' of ' + total;
-          if(done === total) await spAutoCheck(studentId);
-        }
+        await spRefreshDialogue(overlay, studentId, lesson);
       });
     });
   });
@@ -10134,7 +10259,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130o';
+const APP_VERSION = '20261130p';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
