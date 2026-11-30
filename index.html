@@ -717,8 +717,9 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
 <div class="modal-overlay" id="namePickerOverlay">
   <div class="modal" style="max-width:420px;text-align:center;">
     <h3 style="margin-top:0;">Who's starting today?</h3>
-    <p style="font-size:14.5px;line-height:1.6;">Pick a name to start the day. This stamps the start time for that student.</p>
+    <p style="font-size:14.5px;line-height:1.6;">Pick a name to start the day. This stamps the start time for that student, and starts the camera and entire screen sharing for monitoring.</p>
     <div id="namePickerButtons" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;"></div>
+    <p id="namePickerMsg" style="font-size:13.5px;color:var(--ink-soft);min-height:20px;margin:12px 0 0;"></p>
   </div>
 </div>
 
@@ -1304,7 +1305,7 @@ function showLoginScreen(msg){
   async function afterAuth(){
     document.body.classList.remove('locked');
     await loadPins();
-    if(isUnlocked()){ bootApp(); } else { showLockScreen(); }
+    if(isUnlocked()){ showNamePicker(); } else { showLockScreen(); }
   }
   document.getElementById('signInBtn').addEventListener('click', async ()=>{
     errEl.style.display = 'none';
@@ -1341,6 +1342,9 @@ function addSignOutButton(){
   b.title = 'Sign out'; b.setAttribute('aria-label', 'Sign out');
   b.innerHTML = '🚪 <span class="lbl">Sign out</span>';
   b.addEventListener('click', async ()=>{
+    try{ wsStopCamera(); }catch(e){}
+    try{ wsLiveEndSession(); }catch(e){}
+    sessionStudentId = null;
     try{ sessionStorage.removeItem(LOCK_KEY); }catch(e){}
     try{ await sb.auth.signOut(); }catch(e){}
     showLoginScreen();
@@ -2890,7 +2894,11 @@ async function renderBoard(){
   // (A pending camera check still shows the form fields, so it counts as live.)
   const testLive = !!document.querySelector('#testFormArea [data-testfield]');
   const wsOpen = !!document.getElementById('worksheetOverlay') && document.getElementById('worksheetOverlay').classList.contains('open');
-  if(!testLive && !wsOpen){ wsStopCamera(); wsLiveEndSession(); }
+  if(!testLive && !wsOpen){
+    if(sessionStudentId && !wsParentSession && wsCameraStream && wsScreenActive()){
+      if(!wsLiveSession || wsLiveSession.kind !== 'board') wsLiveStartSession(sessionStudentId, 'board', 'board');
+    } else { wsStopCamera(); wsLiveEndSession(); }
+  }
   if(savedY > 0) window.scrollTo(0, savedY);
   const grids = document.querySelectorAll('.students-grid');
   savedGridLefts.forEach((left, idx)=>{
@@ -6900,6 +6908,9 @@ function wsScreenLost(){
   if(typeof activeTestStudentId !== 'undefined' && activeTestStudentId && testCache[activeTestStudentId]){
     lost.push({ kind: 'test', subject: 'test', studentId: activeTestStudentId });
   }
+  if(!lost.length && sessionStudentId && !wsParentSession){
+    lost.push({ kind: 'board', subject: 'board', studentId: sessionStudentId });
+  }
   wsLiveEndSession('screen-lost');
   wsStopScreenShare();
   if(!lost.length) return;
@@ -6909,7 +6920,7 @@ function wsScreenLost(){
 function wsShowScreenLockOverlay(lost){
   const old = document.getElementById('screenLockOverlay');
   if(old) old.remove();
-  const names = lost.map(x=> x.kind === 'test' ? 'Friday test' : 'worksheet').join(' and ');
+  const names = lost.map(x=> x.kind === 'test' ? 'Friday test' : x.kind === 'board' ? 'board' : 'worksheet').join(' and ');
   const div = document.createElement('div');
   div.id = 'screenLockOverlay';
   div.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(20,28,46,.92);display:flex;align-items:center;justify-content:center;padding:20px;';
@@ -6955,6 +6966,12 @@ function wsStopWorksheetCamera(){
     document.querySelectorAll('[data-monitor-loc="worksheet"]').forEach(b=>b.remove());
     wsRestoreUtilProgress();
     if(typeof activeTestStudentId !== 'undefined' && activeTestStudentId) wsLiveStartSession(activeTestStudentId, 'test', 'test');
+    return;
+  }
+  if(sessionStudentId && !wsParentSession && wsCameraStream && wsScreenActive()){
+    document.querySelectorAll('[data-monitor-loc="worksheet"]').forEach(b=>b.remove());
+    wsRestoreUtilProgress();
+    wsLiveStartSession(sessionStudentId, 'board', 'board');
     return;
   }
   wsStopCamera();
@@ -7054,6 +7071,9 @@ function wsCameraLost(){
   if(typeof activeTestStudentId !== 'undefined' && activeTestStudentId && testCache[activeTestStudentId]){
     lost.push({ kind: 'test', subject: 'test', studentId: activeTestStudentId });
   }
+  if(!lost.length && sessionStudentId && !wsParentSession){
+    lost.push({ kind: 'board', subject: 'board', studentId: sessionStudentId });
+  }
   wsLiveEndSession('camera-lost');
   wsStopCamera();
   if(!lost.length) return;
@@ -7065,7 +7085,7 @@ function wsShowCameraLockOverlay(){
   const old = document.getElementById('cameraLockOverlay');
   if(old) old.remove();
   const lost = wsCameraLostSessions || [];
-  const names = lost.map(s=> s.kind === 'test' ? 'Friday test' : 'worksheet').join(' and ');
+  const names = lost.map(s=> s.kind === 'test' ? 'Friday test' : s.kind === 'board' ? 'board' : 'worksheet').join(' and ');
   const div = document.createElement('div');
   div.id = 'cameraLockOverlay';
   div.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(20,28,46,.92);display:flex;align-items:center;justify-content:center;padding:20px;';
@@ -7411,6 +7431,7 @@ function unlockWithStudent(studentId, first){
     }catch(e){}
   })();
   bootApp();
+  wsLiveStartSession(studentId, 'board', 'board');
 }
 function unlockAsParent(){
   try{ sessionStorage.setItem(LOCK_KEY,'1'); }catch(e){}
@@ -7426,6 +7447,9 @@ function unlockAsParent(){
 async function showNamePicker(){
   const overlay = document.getElementById('namePickerOverlay');
   const btns = document.getElementById('namePickerButtons');
+  document.body.classList.add('locked');
+  const boardEl = document.getElementById('board');
+  if(boardEl) boardEl.innerHTML = '<div class="weekend-card" style="text-align:center;max-width:440px;margin:10vh auto;"><h2>Pick your name to start</h2><p style="margin:0;">The board opens after a name is picked and monitoring starts.</p></div>';
   let students = [];
   try{
     const raw = await storageGet(STUDENTS_KEY);
@@ -7435,7 +7459,24 @@ async function showNamePicker(){
     + '<button type="button" class="btn btn-ghost" id="namePickParent">Parent</button>';
   overlay.classList.add('open');
   btns.querySelectorAll('[data-pick-student]').forEach(b=>{
-    b.addEventListener('click', ()=>{
+    b.addEventListener('click', async ()=>{
+      const msg = document.getElementById('namePickerMsg');
+      const setMsg = (t)=>{ if(msg) msg.textContent = t; };
+      const setDisabled = (d)=>{ btns.querySelectorAll('button').forEach(x=>{ x.disabled = d; }); };
+      setDisabled(true);
+      setMsg('Starting camera and screen sharing\u2026');
+      const camOk = await wsRequestCamera();
+      if(!camOk){
+        setMsg('Camera is blocked. Allow the camera for this site, then tap your name again.');
+        setDisabled(false);
+        return;
+      }
+      const screenOk = await wsRequestScreenShare();
+      if(!screenOk){
+        setMsg('Screen sharing is off. Tap your name again and choose Entire Screen.');
+        setDisabled(false);
+        return;
+      }
       overlay.classList.remove('open');
       const s = students.find(x=>x.id===b.dataset.pickStudent);
       unlockWithStudent(b.dataset.pickStudent, s ? firstName(s.name) : 'A student');
@@ -7879,7 +7920,7 @@ async function liveViewOnMessage(p){
     liveViewSessions[p.studentId] = { kind: p.kind, subject: p.subject, dateStr: p.dateStr, deviceId: p.from };
     liveViewEnsureCard(p.studentId);
     const subjLabel = (typeof materialSubjectLabel === 'function') ? materialSubjectLabel(p.subject) : p.subject;
-    liveViewSetStatus(p.studentId, 'Live: ' + (p.kind === 'test' ? 'Friday test' : p.kind === 'video' ? subjLabel + ' video' : subjLabel + ' worksheet'));
+    liveViewSetStatus(p.studentId, 'Live: ' + (p.kind === 'test' ? 'Friday test' : p.kind === 'board' ? 'board' : p.kind === 'video' ? subjLabel + ' video' : subjLabel + ' worksheet'));
     liveViewPollStudent(p.studentId, liveViewSessions[p.studentId]);
   } else if(p.type === 'session-end'){
     delete liveViewSessions[p.studentId];
@@ -7955,7 +7996,9 @@ async function liveViewPollStudent(studentId, sess){
   const prog = card.querySelector('.live-progress');
   if(!prog) return;
   try{
-    if(sess.kind === 'video'){
+    if(sess.kind === 'board'){
+      prog.textContent = 'Board \u00B7 monitoring on';
+    } else if(sess.kind === 'video'){
       const label = (typeof materialSubjectLabel === 'function') ? materialSubjectLabel(sess.subject) : sess.subject;
       prog.textContent = label + ' video · watching now';
     } else if(sess.kind === 'test'){
@@ -8919,7 +8962,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129a';
+const APP_VERSION = '20261129b';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
@@ -9116,7 +9159,7 @@ if(SUPABASE_CONFIGURED && typeof supabase !== 'undefined' && sb){
       return;
     }
     await loadPins();
-    if(isUnlocked()){ bootApp(); } else { showLockScreen(); }
+    if(isUnlocked()){ showNamePicker(); } else { showLockScreen(); }
   })();
 }
 </script>
