@@ -4512,52 +4512,78 @@ async function recordGrade(studentId, entry){
   } catch(e){ console.warn('recordGrade failed', e); }
 }
 
-/* Grade book backfill: record grades for past lessons whose worksheets were
-   fully checked but never landed in the grade book (for example work done
-   before grade recording existed). Runs once per session after sign-in. */
+/* Grade book backfill: find every saved worksheet and Friday test form
+   (all dates, including the pre-52-week legacy era) and grade what can be
+   graded. Auto-checkable answers are graded from the saved answers
+   themselves, so work that was answered but never checked still counts;
+   stored self-marks on writing sections are kept. Runs once per session
+   after sign-in. Parent overrides are never overwritten. */
 let __gbBackfillRan = false;
 async function backfillGradebookFromChecks(){
   if(__gbBackfillRan) return;
   __gbBackfillRan = true;
   try {
-    const start = new Date(2026, 9, 19);
-    const end = parseYMD(state.dateStr);
-    end.setDate(end.getDate() - 1);
     const jobs = [];
-    for(let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)){
-      const wd = d.getDay();
-      if(wd < 1 || wd > 5) continue;
-      const wk = (typeof mm52WeekForDate === 'function') ? mm52WeekForDate(d) : 0;
-      if(wk < 1) continue;
-      const subj = wd <= 2 ? 'history' : wd <= 4 ? 'science' : 'friday';
-      for(const s of state.students) jobs.push({ dstr: toDateStr(d), wd, wk, subj, s });
-    }
+    const ansKeys = await storageList('worksheet-answers:');
+    ansKeys.forEach(k=>{
+      const m = k.match(/^worksheet-answers:(\d{4}-\d{2}-\d{2}):(history|science|friday):(.+)$/);
+      if(!m) return;
+      const s = state.students.find(x=>x.id===m[3]);
+      if(s) jobs.push({ dstr: m[1], subj: m[2], s });
+    });
     for(let i = 0; i < jobs.length; i += 8){
       await Promise.all(jobs.slice(i, i + 8).map(async (j)=>{
-        const cRes = await storageGetStrict(wsCheckKey(j.dstr, j.s.id, j.subj));
-        if(!cRes.ok || !cRes.value || !Object.keys(cRes.value).length) return;
-        const checks = cRes.value;
         const aRes = await storageGetStrict(worksheetAnswersKey(j.dstr, j.s.id, j.subj));
+        const answers = (aRes.ok && aRes.value) || {};
+        if(!Object.values(answers).some(v=> (v || '').toString().trim() !== '')) return;
+        const dateObj = parseYMD(j.dstr);
+        const wd = dateObj.getDay();
+        const wk = (typeof mm52WeekForDate === 'function') ? mm52WeekForDate(dateObj) : 0;
         let lesson = null, topic = '';
         if(j.subj === 'friday'){
-          const wkObj = mm52GetWeek(j.wk, j.s.band || mm52BandForGrade(j.s.grade));
+          if(wk < 1) return;
+          const wkObj = mm52GetWeek(wk, j.s.band || mm52BandForGrade(j.s.grade));
           if(!wkObj || !wkObj.friday) return;
           lesson = { topic: wkObj.friday.title, day4: { title: wkObj.friday.title, reading: wkObj.friday.reading || '', worksheet: { groups: wkObj.friday.groups || [] } } };
           topic = wkObj.friday.title;
+        } else if(wk >= 1){
+          lesson = mm52LessonForStudent(j.s, wk, j.subj === 'history' ? 'History' : 'Science');
+          if(!lesson) return;
+          topic = lesson.topic || '';
         } else {
-          lesson = mm52LessonForStudent(j.s, j.wk, j.subj === 'history' ? 'History' : 'Science');
+          const aw = actualWeekForDate(dateObj);
+          lesson = j.subj === 'history' ? await getHistoryWeek(aw) : await getScienceWeek(aw);
           if(!lesson) return;
           topic = lesson.topic || '';
         }
-        const dp = getLessonDayPart(lesson, j.wd, j.dstr);
+        const dp = getLessonDayPart(lesson, wd, j.dstr);
         const ws = dp && dp.worksheet;
         if(!ws || !ws.groups) return;
-        const groups = JSON.parse(JSON.stringify(ws.groups));
+        // Answer order was shuffled starting Nov 30, 2026; grade matching
+        // letters against the order the student actually saw.
+        const gradedWs = (j.dstr >= '2026-11-30' && typeof wsShuffledWorksheet === 'function')
+          ? wsShuffledWorksheet(ws, j.dstr + '|' + j.subj + '|' + j.s.id)
+          : JSON.parse(JSON.stringify(ws));
+        const groups = gradedWs.groups || [];
         groups.forEach((g, gi)=>{ g._fieldPrefix = 'ws-g' + gi + '-'; });
         const isLight = j.s.lessonSize === 'light';
         const required = groups.filter(g=> (g.items || []).length && !(isLight && g.bonus));
-        const entry = { worksheet: { groups }, answers: (aRes.ok && aRes.value) || {}, studentId: j.s.id, _requiredGroups: required, _isLight: isLight };
-        if(!required.length || !required.every(g=> wsGroupDone(g, entry, checks))) return;
+        if(!required.length) return;
+        const checks = {};
+        required.forEach(g=>{
+          const items = (isLight && g.itemsLight) ? g.itemsLight : (g.items || []);
+          items.forEach(it=>{
+            const r = gradeWsItem(g, it, answers[g._fieldPrefix + it.id]);
+            if(r === 'ok' || r === 'bad') checks[it.id] = r;
+          });
+        });
+        const cRes = await storageGetStrict(wsCheckKey(j.dstr, j.s.id, j.subj));
+        if(cRes.ok && cRes.value){
+          Object.keys(cRes.value).forEach(id=>{
+            if(!checks[id] && (cRes.value[id] === 'ok' || cRes.value[id] === 'bad')) checks[id] = cRes.value[id];
+          });
+        }
+        const entry = { worksheet: { groups }, answers, studentId: j.s.id, _requiredGroups: required, _isLight: isLight };
         const sc = wsWorksheetScore(entry, checks);
         if(!sc) return;
         if(j.subj === 'friday'){
@@ -4566,6 +4592,24 @@ async function backfillGradebookFromChecks(){
         } else {
           await recordGrade(j.s.id, { date: j.dstr, subject: j.subj, label: topic, pct: sc.pct, source: 'worksheet' });
         }
+      }));
+    }
+    const testKeys = await storageList('test-answers:');
+    const testJobs = [];
+    testKeys.forEach(k=>{
+      const m = k.match(/^test-answers:(\d{4}-\d{2}-\d{2}):(.+)$/);
+      if(!m) return;
+      const s = state.students.find(x=>x.id===m[2]);
+      if(s) testJobs.push({ dstr: m[1], s });
+    });
+    for(let i = 0; i < testJobs.length; i += 8){
+      await Promise.all(testJobs.slice(i, i + 8).map(async (j)=>{
+        const aRes = await storageGetStrict(testAnswersKey(j.dstr, j.s.id));
+        const answers = (aRes.ok && aRes.value) || null;
+        if(!answers) return;
+        const test = await buildWeeklyTest(j.s.grade, mondayOfWeek(parseYMD(j.dstr)), j.s.id);
+        ['vocab','financialLit','statesCapitals'].forEach(k=>{ if(!Array.isArray(answers[k])) answers[k] = []; });
+        maybeRecordTestObjectiveScores(j.s.id, { test, answers }, j.dstr);
       }));
     }
   } catch(e){ console.warn('gradebook backfill failed', e); }
@@ -10482,7 +10526,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130q';
+const APP_VERSION = '20261130r';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
