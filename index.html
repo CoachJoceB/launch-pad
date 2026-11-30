@@ -6956,6 +6956,24 @@ async function wsRequestScreenShare(){
     return true;
   }catch(e){ return false; }
 }
+/* Share every detected screen in one flow: after one screen is granted,
+   the next screen picker opens right away so the student does not think
+   sign-in stalled. If the browser blocks a follow-up prompt, the caller
+   shows a clear tap-to-continue message. */
+async function wsRequestAllScreens(onProgress){
+  await wsDetectScreens();
+  while(!wsScreenActive()){
+    const next = wsLiveScreenCount() + 1;
+    if(onProgress) onProgress(next, wsDetectedScreens, 'prompt');
+    const ok = await wsRequestScreenShare();
+    if(!ok) return false;
+    if(!wsScreenActive()){
+      if(onProgress) onProgress(wsLiveScreenCount(), wsDetectedScreens, 'shared');
+      await new Promise(r=>setTimeout(r, 150));
+    }
+  }
+  return true;
+}
 function wsStopScreenShare(){
   const streams = wsScreenStreams;
   wsScreenStreams = [];
@@ -7036,16 +7054,10 @@ async function wsScreenLockRestore(lost){
   const msg = document.getElementById('screenLockMsg');
   if(btn){ btn.disabled = true; btn.textContent = 'Waiting for screen share…'; }
   if(msg) msg.textContent = '';
-  await wsDetectScreens();
-  const ok = await wsRequestScreenShare();
+  const ok = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
   if(!ok){
     if(btn){ btn.disabled = false; btn.textContent = 'Restore screen sharing'; }
-    if(msg) msg.textContent = 'Screen sharing is still off. Choose Entire Screen and try again.';
-    return;
-  }
-  if(!wsScreenActive()){
-    if(btn){ btn.disabled = false; btn.textContent = 'Restore screen sharing'; }
-    if(msg) msg.textContent = 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Restore again and share the other screen.';
+    if(msg) msg.textContent = wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Restore to share the next screen.' : 'Screen sharing is still off. Choose Entire Screen and try again.';
     return;
   }
   wsHideScreenLockOverlay();
@@ -7227,9 +7239,8 @@ async function wsCameraLockRestore(){
     return;
   }
   if(!wsScreenActive()){
-    await wsDetectScreens();
-    const screenOk = await wsRequestScreenShare();
-    if(!screenOk || !wsScreenActive()){
+    const screenOk = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
+    if(!screenOk){
       if(btn){ btn.disabled = false; btn.textContent = 'Restore camera'; }
       if(msg) msg.textContent = 'The camera is back. Now share every screen to keep working (' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared).';
       return;
@@ -7325,10 +7336,8 @@ function wsShowScreenLocked(studentId, subject, wd, forceDayNum){
   gateEl.style.display = 'block';
   gateEl.innerHTML = wsScreenLockedHTML('gateScreenRetryBtn', true);
   document.getElementById('gateScreenRetryBtn').addEventListener('click', async ()=>{
-    await wsDetectScreens();
-    const ok = await wsRequestScreenShare();
-    if(!ok){ showToast('Screen sharing is still off. Choose Entire Screen.'); return; }
-    if(!wsScreenActive()){ showToast('Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share entire screen again for the other screen.'); return; }
+    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(phase === 'shared') showToast('Screen ' + n + ' of ' + total + ' shared. Opening the next screen...'); });
+    if(!ok){ showToast(wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share entire screen to share the next screen.' : 'Screen sharing is still off. Choose Entire Screen.'); return; }
     applyWorksheetGate(studentId, subject, wd, forceDayNum);
   });
   document.getElementById('gateScreenCloseBtn').addEventListener('click', ()=>{ wsReturnToNamePicker(); });
@@ -7341,10 +7350,8 @@ async function wsGateTestScreen(formArea, studentId){
   if(wsScreenActive()){ wsShowMonitorBox('test', formArea); return true; }
   formArea.innerHTML = wsScreenLockedHTML('testScreenRetryBtn', false);
   document.getElementById('testScreenRetryBtn').addEventListener('click', async ()=>{
-    await wsDetectScreens();
-    const ok = await wsRequestScreenShare();
-    if(!ok){ showToast('Screen sharing is still off. Choose Entire Screen.'); return; }
-    if(!wsScreenActive()){ showToast('Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share entire screen again for the other screen.'); return; }
+    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(phase === 'shared') showToast('Screen ' + n + ' of ' + total + ' shared. Opening the next screen...'); });
+    if(!ok){ showToast(wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share entire screen to share the next screen.' : 'Screen sharing is still off. Choose Entire Screen.'); return; }
     const student = state.students.find(s=>s.id===studentId);
     const entry = testCache[studentId];
     if(!student || !entry) return;
@@ -7572,15 +7579,9 @@ async function startPickedStudent(student){
     setNamePickerDisabled(false);
     return;
   }
-  await wsDetectScreens();
-  const screenOk = await wsRequestScreenShare();
+  const screenOk = await wsRequestAllScreens((n, total, phase)=>{ setNamePickerMsg(phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'); });
   if(!screenOk){
-    setNamePickerMsg('Screen sharing is off. Choose Entire Screen and try again.');
-    setNamePickerDisabled(false);
-    return;
-  }
-  if(!wsScreenActive()){
-    setNamePickerMsg('Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Share the other screen to finish.');
+    setNamePickerMsg(wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Start to share the next screen.' : 'Screen sharing is off. Choose Entire Screen and try again.');
     setNamePickerDisabled(false);
     return;
   }
@@ -7919,16 +7920,10 @@ function wsShowScreenRequestPrompt(){
         return;
       }
     }
-    await wsDetectScreens();
-    const ok = await wsRequestScreenShare();
+    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
     if(!ok){
       if(btn) btn.disabled = false;
-      if(msg) msg.textContent = 'Screen sharing is still off. Choose Entire Screen and try again.';
-      return;
-    }
-    if(!wsScreenActive()){
-      if(btn) btn.disabled = false;
-      if(msg) msg.textContent = 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share screen again for the other screen.';
+      if(msg) msg.textContent = wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share screen to share the next screen.' : 'Screen sharing is still off. Choose Entire Screen and try again.';
       return;
     }
     div.remove();
@@ -9239,7 +9234,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129e';
+const APP_VERSION = '20261129f';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
