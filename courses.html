@@ -342,10 +342,273 @@ async function loadAll(){
   for(const c of courses){
     tasksByCourse[c.id] = (await S.get('tasks:'+c.id)) || [];
   }
+  await ensureMathPrepCourse();
   render();
 }
 async function saveCourses(){ await S.set('courses', courses); }
 async function saveTasks(courseId){ await S.set('tasks:'+courseId, tasksByCourse[courseId] || []); }
+
+/* MATH 2023 prep: Khan Statistics and Probability lessons mapped
+   Nov 30, 2026 to Jan 13, 2027. Required lessons finish Dec 22,
+   before the Christmas trip; preview lessons resume Dec 29. */
+const MATH_PREP_SEED = [
+  {
+    "date": "2026-11-30",
+    "kind": "Required",
+    "title": "Individuals, variables, and categorical & quantitative data",
+    "url": "https://www.khanacademy.org/math/statistics-probability/analyzing-categorical-data/one-categorical-variable/e/individuals-variables-categorical-quantitative-data"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "Required",
+    "title": "Two-way frequency tables and Venn diagrams",
+    "url": "https://www.khanacademy.org/math/statistics-probability/analyzing-categorical-data/two-way-tables-for-categorical-data/v/two-way-frequency-tables-and-venn-diagrams"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "Required",
+    "title": "Two-way relative frequency tables",
+    "url": "https://www.khanacademy.org/math/statistics-probability/analyzing-categorical-data/two-way-tables-for-categorical-data/v/two-way-relative-frequency-tables"
+  },
+  {
+    "date": "2026-12-02",
+    "kind": "Required",
+    "title": "Frequency tables & dot plots",
+    "url": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/quantitative-data-graphs/v/frequency-tables-and-dot-plots"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "Required",
+    "title": "Creating a histogram",
+    "url": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/quantitative-data-graphs/v/histograms-intro"
+  },
+  {
+    "date": "2026-12-03",
+    "kind": "Required",
+    "title": "Interpreting a histogram",
+    "url": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/quantitative-data-graphs/v/interpreting-histograms"
+  },
+  {
+    "date": "2026-12-04",
+    "kind": "Required",
+    "title": "Shapes of distributions",
+    "url": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/comparing-features-distributions/v/shapes-of-distributions"
+  },
+  {
+    "date": "2026-12-07",
+    "kind": "Required",
+    "title": "Comparing center and spread",
+    "url": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/comparing-features-distributions/e/comparing-distribution"
+  },
+  {
+    "date": "2026-12-08",
+    "kind": "Required",
+    "title": "Statistics intro: Mean, median, & mode",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/v/statistics-intro-mean-median-and-mode"
+  },
+  {
+    "date": "2026-12-08",
+    "kind": "Required",
+    "title": "Choosing the \"best\" measure of center",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/a/choosing-the-best-measure-of-center"
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "Required",
+    "title": "Measures of spread: range, variance & standard deviation",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/variance-standard-deviation-population/v/range-variance-and-standard-deviation-as-measures-of-dispersion"
+  },
+  {
+    "date": "2026-12-10",
+    "kind": "Required",
+    "title": "Calculating standard deviation step by step",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/variance-standard-deviation-population/a/calculating-standard-deviation-step-by-step"
+  },
+  {
+    "date": "2026-12-11",
+    "kind": "Required",
+    "title": "Mean and standard deviation versus median and IQR",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/variance-standard-deviation-population/v/mean-and-standard-deviation-versus-median-and-iqr"
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "Required",
+    "title": "Interpreting quartiles",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/box-whisker-plots/e/interpreting-quartiles-on-box-plots"
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "Required",
+    "title": "Identifying outliers with the 1.5xIQR rule",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/box-whisker-plots/a/identifying-outliers-iqr-rule"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "Required",
+    "title": "Qualitative sense of normal distributions",
+    "url": "https://www.khanacademy.org/math/statistics-probability/modeling-distributions-of-data/normal-distributions-library/v/ck12-org-normal-distribution-problems-qualitative-sense-of-normal-distributions"
+  },
+  {
+    "date": "2026-12-15",
+    "kind": "Required",
+    "title": "Normal distribution problems: Empirical rule",
+    "url": "https://www.khanacademy.org/math/statistics-probability/modeling-distributions-of-data/normal-distributions-library/v/ck12-org-normal-distribution-problems-empirical-rule"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "Required",
+    "title": "Normal distribution: Area above or below a point",
+    "url": "https://www.khanacademy.org/math/statistics-probability/modeling-distributions-of-data/normal-distribution-calculation/e/z_scores_2"
+  },
+  {
+    "date": "2026-12-16",
+    "kind": "Required",
+    "title": "Normal distribution: Area between two points",
+    "url": "https://www.khanacademy.org/math/statistics-probability/modeling-distributions-of-data/normal-distribution-calculation/e/z_scores_3"
+  },
+  {
+    "date": "2026-12-17",
+    "kind": "Required",
+    "title": "Finding z-score for a percentile",
+    "url": "https://www.khanacademy.org/math/statistics-probability/modeling-distributions-of-data/normal-distribution-calculation/v/finding-z-score-for-a-percentile"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "Required",
+    "title": "Identify the population and sample",
+    "url": "https://www.khanacademy.org/math/statistics-probability/designing-studies/sampling-and-surveys/e/identifying-population-sample"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "Required",
+    "title": "Identifying bias in samples and surveys",
+    "url": "https://www.khanacademy.org/math/statistics-probability/designing-studies/sampling-and-surveys/a/identifying-bias-in-samples-and-surveys"
+  },
+  {
+    "date": "2026-12-21",
+    "kind": "Required",
+    "title": "Compound probability of independent events",
+    "url": "https://www.khanacademy.org/math/statistics-probability/probability-library/multiplication-rule-independent/v/compound-probability-of-independent-events"
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Required",
+    "title": "Calculating conditional probability",
+    "url": "https://www.khanacademy.org/math/statistics-probability/probability-library/conditional-probability-independence/v/calculating-conditional-probability"
+  },
+  {
+    "date": "2026-12-22",
+    "kind": "Required",
+    "title": "Probability with general multiplication rule",
+    "url": "https://en.khanacademy.org/math/ap-statistics/probability-ap/probability-multiplication-rule/e/probability-general-multiplication"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "Preview",
+    "title": "Bivariate relationship linearity, strength and direction",
+    "url": "https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/introduction-to-scatterplots/v/bivariate-relationship-linearity-strength-and-direction"
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "Preview",
+    "title": "Interpreting slope of regression line",
+    "url": "https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/regression-library/v/interpreting-slope-of-regression-line"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "Preview",
+    "title": "The counting principle",
+    "url": "https://www.khanacademy.org/math/statistics-probability/counting-permutations-and-combinations/counting-principle-factorial/e/fundamental-counting-principle"
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "Preview",
+    "title": "Discrete and continuous random variables",
+    "url": "https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/random-variables-discrete/v/discrete-and-continuous-random-variables"
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "Preview",
+    "title": "Constructing a probability distribution for random variable",
+    "url": "https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/random-variables-discrete/v/discrete-probability-distribution"
+  },
+  {
+    "date": "2027-01-04",
+    "kind": "Preview",
+    "title": "Binomial variables",
+    "url": "https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/binomial-random-variables/v/binomial-variables"
+  },
+  {
+    "date": "2027-01-05",
+    "kind": "Preview",
+    "title": "Calculating binomial probability",
+    "url": "https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/binomial-random-variables/e/calculating-binomial-probability"
+  },
+  {
+    "date": "2027-01-06",
+    "kind": "Preview",
+    "title": "Central limit theorem",
+    "url": "https://www.khanacademy.org/math/statistics-probability/sampling-distributions-library/sample-means/v/central-limit-theorem"
+  },
+  {
+    "date": "2027-01-07",
+    "kind": "Preview",
+    "title": "Standard error of the mean",
+    "url": "https://www.khanacademy.org/math/statistics-probability/sampling-distributions-library/sample-means/v/standard-error-of-the-mean"
+  },
+  {
+    "date": "2027-01-08",
+    "kind": "Preview",
+    "title": "Confidence interval example",
+    "url": "https://www.khanacademy.org/math/statistics-probability/confidence-intervals-one-sample/estimating-population-proportion/v/confidence-interval-example"
+  },
+  {
+    "date": "2027-01-11",
+    "kind": "Preview",
+    "title": "Example constructing and interpreting a confidence interval for p",
+    "url": "https://www.khanacademy.org/math/statistics-probability/confidence-intervals-one-sample/estimating-population-proportion/v/example-calculating-confidence-interval"
+  },
+  {
+    "date": "2027-01-12",
+    "kind": "Preview",
+    "title": "Idea behind hypothesis testing",
+    "url": "https://www.khanacademy.org/math/statistics-probability/significance-tests-one-sample/idea-of-significance-tests/v/idea-behind-hypothesis-testing"
+  },
+  {
+    "date": "2027-01-12",
+    "kind": "Preview",
+    "title": "Writing null and alternative hypotheses",
+    "url": "https://www.khanacademy.org/math/statistics-probability/significance-tests-one-sample/idea-of-significance-tests/e/writing-null-and-alternative-hypotheses-informal"
+  },
+  {
+    "date": "2027-01-13",
+    "kind": "Preview",
+    "title": "P-values and significance tests",
+    "url": "https://www.khanacademy.org/math/statistics-probability/significance-tests-one-sample/idea-of-significance-tests/v/p-values-and-significance-tests"
+  }
+];
+async function ensureMathPrepCourse(){
+  if(courses.some(c=>c.id==='math2023prep' || c.code==='MATH 2023 Prep')) return;
+  const course = {id:'math2023prep', name:'MATH 2023 Statistics Prep', code:'MATH 2023 Prep', startDate:'2026-11-30'};
+  const startMs = new Date('2026-11-30T00:00:00').getTime();
+  courses.push(course);
+  tasksByCourse[course.id] = MATH_PREP_SEED.map((item, i)=>({
+    id: 'math2023prep-' + i,
+    courseId: course.id,
+    week: Math.min(7, Math.floor((new Date(item.date + 'T00:00:00').getTime() - startMs) / 604800000) + 1),
+    orderIndex: i,
+    title: item.title,
+    type: 'assignment',
+    dueDate: new Date(item.date + 'T12:00:00').toISOString(),
+    explicitDay: null,
+    done: false,
+    notes: item.kind + ' before Jan 13. Complete the Khan lesson, then write one plain-English sentence explaining the result.',
+    url: item.url
+  }));
+  await saveCourses();
+  await saveTasks(course.id);
+}
+
 
 /* =========================================================
    SCHEDULE COMPRESSION
@@ -433,13 +696,13 @@ function buildTasksFromExtraction(course, extractedRaw){
         id: baseId+'-init', courseId: course.id, week, orderIndex: item._orderIndex,
         title: item.title + ' — initial post', type: 'discussion',
         dueDate: dateForNamedDay(weekdays, initDay, 0).toISOString(),
-        explicitDay: initDay, done: false, notes: item.notes || ''
+        explicitDay: initDay, done: false, notes: item.notes || '', url: item.url || ''
       });
       tasks.push({
         id: baseId+'-reply', courseId: course.id, week, orderIndex: item._orderIndex,
         title: item.title + ' — replies', type: 'discussion',
         dueDate: dateForNamedDay(weekdays, replyDay, 0).toISOString(),
-        explicitDay: replyDay, done: false, notes: item.notes || ''
+        explicitDay: replyDay, done: false, notes: item.notes || '', url: item.url || ''
       });
     } else {
       const explicitDay = item.dueDayOfWeek || null;
@@ -450,7 +713,7 @@ function buildTasksFromExtraction(course, extractedRaw){
       tasks.push({
         id: baseId, courseId: course.id, week, orderIndex: item._orderIndex,
         title: item.title, type: item.type || 'assignment',
-        dueDate: d.toISOString(), explicitDay, done: false, notes: item.notes || ''
+        dueDate: d.toISOString(), explicitDay, done: false, notes: item.notes || '', url: item.url || ''
       });
     }
   }
@@ -609,7 +872,7 @@ function taskRow(t, overdue){
     <div class="task">
       <div class="check ${t.done?'done':''}" onclick="toggleDone('${t.courseId}','${t.id}')">${t.done?'✓':''}</div>
       <div class="task-body">
-        <div class="task-title ${t.done?'done':''}">${escapeHtml(t.title)}</div>
+        <div class="task-title ${t.done?'done':''}">${t.url ? `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" style="color:inherit;">${escapeHtml(t.title)}</a>` : escapeHtml(t.title)}</div>
         <div class="task-meta">
           <span class="badge ${t.type}">${typeLabel(t.type)}</span>
           ${statusBadge}
