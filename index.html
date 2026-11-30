@@ -2475,7 +2475,7 @@ async function renderBoardInner(){
         <div class="subj-top"><div class="subj-name">${esc(g.course.name)}</div></div>
         ${g.tasks.map(t=>`
           <div class="info-line" style="cursor:pointer;align-items:center;" data-seucourse="${escAttr(g.course.id)}" data-seutask="${escAttr(t.id)}">
-            <span style="${t.done?'text-decoration:line-through;color:var(--ink-soft);':''}">${t.url ? `<a href="${escAttr(t.url)}" target="_blank" rel="noopener" style="color:${t.done?'var(--ink-soft)':'var(--ink)'};text-decoration:none;" onclick="event.stopPropagation()">${esc(t.title)}</a>` : esc(t.title)}${t._overdue && !t.done ? ' <strong style="color:var(--red);font-size:11px;">OVERDUE</strong>' : ''}</span>
+            <span style="${t.done?'text-decoration:line-through;color:var(--ink-soft);':''}">${t.url ? `<a href="${escAttr(t.url)}" target="_blank" rel="noopener" style="color:${t.done?'var(--ink-soft)':'var(--ink)'};text-decoration:none;font-weight:600;" onclick="event.stopPropagation()">${esc(t.title)}</a>` : esc(t.title)}${t._overdue && !t.done ? ' <strong style="color:var(--red);font-size:11px;">OVERDUE</strong>' : ''}</span>
             <span class="check-mini ${t.done?'checked':''}">${t.done?'✓':''}</span>
           </div>
         `).join('')}
@@ -9559,7 +9559,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130i';
+const APP_VERSION = '20261130j';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
