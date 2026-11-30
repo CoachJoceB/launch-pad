@@ -3713,6 +3713,66 @@ async function recordGrade(studentId, entry){
     await storageSet(gradebookKey(studentId), gb);
   } catch(e){ console.warn('recordGrade failed', e); }
 }
+
+/* Grade book backfill: record grades for past lessons whose worksheets were
+   fully checked but never landed in the grade book (for example work done
+   before grade recording existed). Runs once per session after sign-in. */
+let __gbBackfillRan = false;
+async function backfillGradebookFromChecks(){
+  if(__gbBackfillRan) return;
+  __gbBackfillRan = true;
+  try {
+    const start = new Date(2026, 9, 19);
+    const end = parseYMD(state.dateStr);
+    end.setDate(end.getDate() - 1);
+    const jobs = [];
+    for(let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)){
+      const wd = d.getDay();
+      if(wd < 1 || wd > 5) continue;
+      const wk = (typeof mm52WeekForDate === 'function') ? mm52WeekForDate(d) : 0;
+      if(wk < 1) continue;
+      const subj = wd <= 2 ? 'history' : wd <= 4 ? 'science' : 'friday';
+      for(const s of state.students) jobs.push({ dstr: toDateStr(d), wd, wk, subj, s });
+    }
+    for(let i = 0; i < jobs.length; i += 8){
+      await Promise.all(jobs.slice(i, i + 8).map(async (j)=>{
+        const cRes = await storageGetStrict(wsCheckKey(j.dstr, j.s.id, j.subj));
+        if(!cRes.ok || !cRes.value || !Object.keys(cRes.value).length) return;
+        const checks = cRes.value;
+        const aRes = await storageGetStrict(worksheetAnswersKey(j.dstr, j.s.id, j.subj));
+        let lesson = null, topic = '';
+        if(j.subj === 'friday'){
+          const wkObj = mm52GetWeek(j.wk, j.s.band || mm52BandForGrade(j.s.grade));
+          if(!wkObj || !wkObj.friday) return;
+          lesson = { topic: wkObj.friday.title, day4: { title: wkObj.friday.title, reading: wkObj.friday.reading || '', worksheet: { groups: wkObj.friday.groups || [] } } };
+          topic = wkObj.friday.title;
+        } else {
+          lesson = mm52LessonForStudent(j.s, j.wk, j.subj === 'history' ? 'History' : 'Science');
+          if(!lesson) return;
+          topic = lesson.topic || '';
+        }
+        const dp = getLessonDayPart(lesson, j.wd, j.dstr);
+        const ws = dp && dp.worksheet;
+        if(!ws || !ws.groups) return;
+        const groups = JSON.parse(JSON.stringify(ws.groups));
+        groups.forEach((g, gi)=>{ g._fieldPrefix = 'ws-g' + gi + '-'; });
+        const isLight = j.s.lessonSize === 'light';
+        const required = groups.filter(g=> (g.items || []).length && !(isLight && g.bonus));
+        const entry = { worksheet: { groups }, answers: (aRes.ok && aRes.value) || {}, studentId: j.s.id, _requiredGroups: required, _isLight: isLight };
+        if(!required.length || !required.every(g=> wsGroupDone(g, entry, checks))) return;
+        const sc = wsWorksheetScore(entry, checks);
+        if(!sc) return;
+        if(j.subj === 'friday'){
+          await recordGrade(j.s.id, { date: j.dstr, subject: 'history', label: 'Friday review test', pct: sc.pct, source: 'friday-review' });
+          await recordGrade(j.s.id, { date: j.dstr, subject: 'science', label: 'Friday review test', pct: sc.pct, source: 'friday-review' });
+        } else {
+          await recordGrade(j.s.id, { date: j.dstr, subject: j.subj, label: topic, pct: sc.pct, source: 'worksheet' });
+        }
+      }));
+    }
+  } catch(e){ console.warn('gradebook backfill failed', e); }
+}
+
 function subjectAverages(studentId){
   const gb = (state.gradebook || {})[studentId];
   const bySubj = {};
@@ -9419,7 +9479,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130f';
+const APP_VERSION = '20261130g';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
@@ -9565,6 +9625,7 @@ function bootApp(){
     try{
       await Promise.race([loadAndRender(), timeout]);
       outboxSyncAll();
+      backfillGradebookFromChecks();
     }catch(e){
       console.error('initial load failed', e);
       const errMsg = e && e.message ? e.message : String(e);
