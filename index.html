@@ -1908,9 +1908,8 @@ function allSubjects(c, opts){
   if(mm52IsActive()){
     try {
       const weekNum = contentWeekForDate(effDate);
-      const st52 = mm52States(weekNum);
-      if(st52 && !st52.review) scNames = st52.state;
-      else if(st52 && st52.review) scNames = 'Review: ' + (st52.states||[]).join(', ');
+      const dailyStates = mm52DailyStates(effDate);
+      if(dailyStates.length) scNames = dailyStates.map(x=>x.state).join(' · ');
       const fin52 = mm52Financial(weekNum, effWd);
       if(fin52 && fin52.concept) finConcept = fin52.concept;
     } catch(e) {}
@@ -2114,6 +2113,44 @@ function mm52StateFact(weekNum, weekdayNum){
   const dayFact = (st.facts||[]).find(f => f.day === dayNames[weekdayNum]);
   return dayFact ? dayFact.fact : st.funFact;
 }
+/* 52-week states memory game: 4 states a day, typed capitals from a word bank */
+let statesGameCache = {};
+function mm52StatesPool(){
+  if(typeof MM_STATES_52 === 'undefined') return [];
+  return MM_STATES_52.filter(w => w.state && w.capital).map(w => ({ state: w.state, capital: w.capital, funFact: w.funFact || '' }));
+}
+function mm52DailyStates(dateObj){
+  const pool = mm52StatesPool();
+  if(!pool.length || !dateObj) return [];
+  const d = new Date(dateObj); d.setHours(12,0,0,0);
+  const start = new Date(MM52_START); start.setHours(12,0,0,0);
+  const dayOffset = Math.round((d - start) / 86400000);
+  const cycleLen = 13;
+  const cycle = Math.floor(dayOffset / cycleLen);
+  const order = wsShuffledCopy(pool, wsSeededRandom('states-cycle-' + cycle));
+  const startIdx = (((dayOffset % cycleLen) + cycleLen) % cycleLen) * 4;
+  const out = [];
+  for(let k=0;k<4;k++) out.push(order[(startIdx + k) % order.length]);
+  return out;
+}
+function statesGameKey(dateStr, studentId){ return 'states-game:' + dateStr + ':' + studentId; }
+function statesGameWordBank(dateStr, daily){
+  return wsShuffledCopy(daily.map(x => x.capital), wsSeededRandom('states-bank-' + dateStr));
+}
+async function loadStatesGame(dateStr, studentId){
+  const key = statesGameKey(dateStr, studentId);
+  const res = await storageGetStrict(key);
+  let val = null;
+  if(res.ok){ guardGoodLoad(key); val = res.value; } else guardFailedLoad(key);
+  const pend = outboxPending(key);
+  if(pend && pend.v) val = pend.v;
+  if(!val || typeof val !== 'object') val = {};
+  if(!Array.isArray(val.answers)) val.answers = ['','','',''];
+  if(typeof val.funFact !== 'string') val.funFact = '';
+  if(typeof val.attempts !== 'number') val.attempts = 0;
+  return val;
+}
+function statesGameCorrect(given, expected){ return normAnswer(given) === normAnswer(expected) && normAnswer(given) !== ''; }
 /* 52-week videos: get video for week/band/subject */
 function mm52Video(weekNum, band, subject){
   if(typeof MM_VIDEOS === 'undefined') return null;
@@ -2377,37 +2414,72 @@ async function renderBoardInner(){
     ${rwsDiscuss ? `<p style="font-size:13px;line-height:1.5;margin-top:8px;color:var(--ink-soft);"><em>Discuss:</em> ${esc(rwsDiscuss)}</p>` : '<p style="font-size:12px;color:var(--ink-soft);margin-top:8px;">Talk it through or write your answer — nothing to submit yet.</p>'}
   </div>` : (!isTestDay ? missingCard('Real World Scenario') : '');
 
-  // ---- States & Capitals (52-week when active) ----
-  let statesCapitalsData = c.statesCapitals;
-  let statesFunFact = '';
-  let statesNickname = '';
-  if(mm52IsActive()){
+  // ---- States & Capitals memory game (52-week) ----
+  let statesHTML = '';
+  if(!isTestDay && mm52IsActive()){
     try {
-      const weekNum = contentWeekForDate(state.schoolDate);
-      const st52 = mm52States(weekNum);
-      if(st52 && !st52.review){
-        statesCapitalsData = [{state: st52.state, capital: st52.capital}];
-        // Daily fact (Mon-Thu different each day)
-        statesFunFact = mm52StateFact(weekNum, wd) || st52.funFact || '';
-        statesNickname = st52.nickname || '';
-      } else if(st52 && st52.review){
-        statesCapitalsData = (st52.states||[]).map((s,i)=>({state: s, capital: (st52.capitals||[])[i] || ''}));
+      const daily = mm52DailyStates(state.schoolDate);
+      if(daily.length){
+        const bank = statesGameWordBank(state.dateStr, daily);
+        const blocks = [];
+        for(const s of state.students){
+          const g = await loadStatesGame(state.dateStr, s.id);
+          statesGameCache[s.id] = g;
+          const rows = daily.map((sc,i)=>{
+            const given = g.answers[i] || '';
+            const right = statesGameCorrect(given, sc.capital);
+            let mark = '';
+            if(g.attempts > 0 && given.trim()){
+              mark = right ? '<span style="color:var(--green);font-weight:700;">✓</span>'
+                : (g.attempts >= 2 ? '<span style="color:var(--orange-deep);font-weight:700;">Capital: ' + esc(sc.capital) + '</span>' : '<span style="color:var(--orange-deep);font-weight:700;">Not yet</span>');
+            }
+            return `<div class="info-line" style="align-items:center;gap:8px;">
+              <span style="font-weight:600;">${esc(sc.state)}</span>
+              <span style="display:flex;gap:6px;align-items:center;">
+                <input type="text" data-sg-input="${escAttr(s.id)}" data-sg-idx="${i}" value="${escAttr(given)}" placeholder="Type the capital" autocomplete="off" style="width:170px;padding:6px 8px;border:1.5px solid var(--line-light);border-radius:6px;font-family:'Oswald',sans-serif;">
+                ${mark}
+              </span>
+            </div>`;
+          }).join('');
+          const allRight = daily.every((sc,i)=>statesGameCorrect(g.answers[i], sc.capital));
+          const done = allRight && g.funFact.trim();
+          blocks.push(`<div style="margin-top:12px;">
+            <div style="font-weight:700;">${esc(firstName(s.name))}</div>
+            ${rows}
+            <div style="margin-top:8px;">
+              <div style="font-size:13px;font-weight:600;">Name one fun fact about one of today's states:</div>
+              <input type="text" data-sg-fact="${escAttr(s.id)}" value="${escAttr(g.funFact)}" placeholder="Type your fun fact" autocomplete="off" style="width:100%;max-width:460px;padding:6px 8px;border:1.5px solid var(--line-light);border-radius:6px;font-family:'Oswald',sans-serif;margin-top:4px;">
+            </div>
+            <div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary" data-sg-check="${escAttr(s.id)}" style="padding:7px 14px;">Check my matches</button>
+              <span style="font-size:13px;font-weight:700;color:${done ? 'var(--green)' : 'var(--ink-soft)'};">${done ? 'Memory game complete ✓' : (g.attempts ? 'Keep going. Fix the ones marked Not yet.' : '')}</span>
+            </div>
+            ${done && daily[0].funFact ? `<p style="font-size:13px;line-height:1.5;margin-top:8px;"><strong>One fun fact about ${esc(daily[0].state)}:</strong> ${esc(daily[0].funFact)}</p>` : ''}
+          </div>`);
+        }
+        statesHTML = `<div class="card">
+          <div class="word-badge">States & Capitals Memory Game</div>
+          <p style="font-size:14px;line-height:1.5;margin-top:8px;">Match each state to its capital. Type each capital from the word bank. Then name one fun fact about one of today's states.</p>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">${bank.map(c=>`<span style="background:var(--board);border:1.5px solid var(--line-light);border-radius:999px;padding:4px 12px;font-weight:600;font-size:13.5px;">${esc(c)}</span>`).join('')}</div>
+          ${blocks.join('')}
+        </div>`;
       }
-    } catch(e) { console.warn('52-week states:', e); }
+    } catch(e) { console.warn('states game:', e); }
   }
-  const statesHTML = (!isTestDay && statesCapitalsData && statesCapitalsData.length) ? `<div class="card">
+  if(!statesHTML && !isTestDay){
+    const legacyStates = c.statesCapitals;
+    statesHTML = (legacyStates && legacyStates.length) ? `<div class="card">
     <div class="word-badge">States & Capitals</div>
     <div style="display:flex;flex-direction:column;gap:8px;margin-top:8px;">
-      ${statesCapitalsData.map((sc,i)=>`
+      ${legacyStates.map((sc,i)=>`
         <div class="info-line" style="cursor:pointer;" data-staterev="${i}">
-          <span>${esc(sc.state)}${sc.capital ? '' : ''}</span>
+          <span>${esc(sc.state)}</span>
           <span data-staterev-answer="${i}" data-capital="${escAttr(sc.capital||'')}" style="font-weight:700;">Tap to reveal</span>
         </div>
       `).join('')}
     </div>
-    ${statesFunFact ? `<p style="font-size:13.5px;line-height:1.5;margin-top:10px;"><strong>Fun fact:</strong> ${esc(statesFunFact)}</p>` : ''}
-    ${statesNickname ? `<p style="font-size:12.5px;color:var(--ink-soft);margin-top:4px;"><em>${esc(statesNickname)}</em></p>` : ''}
-  </div>` : (!isTestDay ? missingCard('States & Capitals') : '');
+  </div>` : missingCard('States & Capitals');
+  }
 
   const testSectionHTML = isTestDay ? await renderTestSection() : '';
 
@@ -2761,6 +2833,44 @@ async function renderBoardInner(){
     row.addEventListener('click', reveal);
     row.addEventListener('keydown', (e)=>{
       if(e.key===' '||e.key==='Enter'){ e.preventDefault(); reveal(); }
+    });
+  });
+  // States memory game wiring
+  const sgGather = (sid)=>{
+    const answers = ['','','',''];
+    board.querySelectorAll(`[data-sg-input="${sid}"]`).forEach(inp=>{ answers[+inp.dataset.sgIdx] = inp.value; });
+    const factEl = board.querySelector(`[data-sg-fact="${sid}"]`);
+    return { answers, funFact: factEl ? factEl.value : '' };
+  };
+  const sgSave = async (sid, extra)=>{
+    const cur = statesGameCache[sid] || { answers:['','','',''], funFact:'', attempts:0 };
+    const next = Object.assign({}, cur, sgGather(sid), extra || {});
+    statesGameCache[sid] = next;
+    await wsGuardedSet(statesGameKey(state.dateStr, sid), next);
+    return next;
+  };
+  board.querySelectorAll('[data-sg-input],[data-sg-fact]').forEach(inp=>{
+    inp.addEventListener('paste', e=>e.preventDefault());
+    inp.addEventListener('input', ()=>{ const sid = inp.dataset.sgInput || inp.dataset.sgFact; sgSave(sid); });
+  });
+  board.querySelectorAll('[data-sg-check]').forEach(btn=>{
+    btn.addEventListener('click', async ()=>{
+      const sid = btn.dataset.sgCheck;
+      const cur = statesGameCache[sid] || { attempts:0 };
+      const g = await sgSave(sid, { attempts: (cur.attempts || 0) + 1 });
+      const daily = mm52DailyStates(state.schoolDate);
+      const allRight = daily.every((sc,i)=>statesGameCorrect(g.answers[i], sc.capital));
+      if(allRight && g.funFact.trim()){
+        if(!state.checks[sid]) state.checks[sid] = {};
+        if(!state.checks[sid]['states']){
+          state.checks[sid]['states'] = true;
+          await wsGuardedSet(checksKey(state.dateStr), state.checks);
+          wsScheduleWidgetPublish();
+          playChaChing();
+          recordCheckDone(sid, 'states', 'State & Capital');
+        }
+      }
+      await renderBoard();
     });
   });
   board.querySelectorAll('[data-openlessonpdf]').forEach(btn=>{
@@ -3184,10 +3294,16 @@ async function buildWeeklyTest(studentGrade, mon, studentId){
     const vocab = (devoWk && devoWk.words) ? devoWk.words.map(x=>({ word: x.word })) : [];
     const fin52 = (typeof mm52Financial === 'function') ? mm52Financial(eraW, 1) : null;
     const financialLit = (fin52 && fin52.concept) ? [{ concept: fin52.concept, blank: fin52.explanation, question: finQuestionFor(fin52.concept), answer: '' }] : [];
-    const st52 = (typeof mm52States === 'function') ? mm52States(eraW) : null;
     let statesCapitals = [];
-    if(st52 && !st52.review) statesCapitals = [{ state: st52.state, answer: st52.capital }];
-    else if(st52 && st52.review) statesCapitals = (st52.states||[]).map((sn,i)=>({ state: sn, answer: (st52.capitals||[])[i] || '' }));
+    if(typeof mm52DailyStates === 'function'){
+      const seenStates = {};
+      const weekStates = [];
+      for(let d=0; d<4; d++){
+        const dt = new Date(mon); dt.setDate(dt.getDate()+d);
+        mm52DailyStates(dt).forEach(sc=>{ if(!seenStates[sc.state]){ seenStates[sc.state] = 1; weekStates.push(sc); } });
+      }
+      statesCapitals = wsShuffledCopy(weekStates, wsSeededRandom('states-test-' + eraW)).slice(0,4).map(sc=>({ state: sc.state, answer: sc.capital }));
+    }
     const sc52 = (typeof mm52Scenario === 'function') ? mm52Scenario(eraW, 1) : null;
     const scenario = sc52 ? ((sc52.title ? sc52.title + ' \u2014 ' : '') + sc52.scenario) : '';
     const currentEventLogs = [];
@@ -9559,7 +9675,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130k';
+const APP_VERSION = '20261130l';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
