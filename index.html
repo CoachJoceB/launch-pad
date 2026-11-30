@@ -6962,7 +6962,8 @@ async function wsScreenFrameFingerprint(stream){
     video.playsInline = true;
     video.srcObject = stream;
     await video.play();
-    await new Promise(r=>setTimeout(r, 300));
+    for(let i = 0; i < 10 && (!video.videoWidth || !video.videoHeight || video.currentTime === 0); i++) await new Promise(r=>setTimeout(r, 100));
+    await new Promise(r=>setTimeout(r, 500));
     if(!video.videoWidth || !video.videoHeight) return null;
     const canvas = document.createElement('canvas');
     canvas.width = 32; canvas.height = 18;
@@ -6988,7 +6989,9 @@ async function wsIsDuplicateScreen(stream){
   const identity = wsScreenIdentity(stream);
   const existingIds = existing.map(wsScreenIdentity);
   if(identity.strong && existingIds.some(x=> x.strong && x.key === identity.key)) return true;
-  if(identity.strong && existingIds.every(x=> x.strong && x.key !== identity.key)) return false;
+  /* Browser screen ids can differ between two shares of the same screen,
+     so differing ids do not prove a different screen. The frame match
+     below decides when the ids do not match. */
   if(wsDetectedScreenDetails.length > 1 && identity.width && identity.height){
     const detectedMatching = wsDetectedScreenDetails.filter(sc=> wsScreenSizeMatches(identity.width, identity.height, sc)).length;
     const existingMatching = existingIds.filter(x=> x.width === identity.width && x.height === identity.height).length;
@@ -6996,9 +6999,11 @@ async function wsIsDuplicateScreen(stream){
   }
   const fp = await wsScreenFrameFingerprint(stream);
   if(fp){
-    for(const st of existing){
-      const other = await wsScreenFrameFingerprint(st);
-      if(other && wsFingerprintDiff(fp, other) < 6) return true;
+    for(let i = 0; i < existing.length; i++){
+      const otherId = existingIds[i];
+      if(identity.width && identity.height && otherId.width && otherId.height && (otherId.width !== identity.width || otherId.height !== identity.height)) continue;
+      const other = await wsScreenFrameFingerprint(existing[i]);
+      if(other && wsFingerprintDiff(fp, other) < 8) return true;
     }
   }
   return false;
@@ -9311,7 +9316,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129g';
+const APP_VERSION = '20261129h';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
