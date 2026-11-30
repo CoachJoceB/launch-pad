@@ -6834,7 +6834,9 @@ function loadYouTubeAPI(){
    camera is blocked. Nothing is recorded or uploaded: the preview is live
    only, and the camera stops the moment the worksheet closes. */
 let wsCameraStream = null;
-let wsScreenStream = null;
+let wsScreenStreams = [];
+let wsDetectedScreens = 1;
+let wsScreenDetectionDone = false;
 let wsScreenLostAt = 0;
 async function wsRequestCamera(){
   if(wsParentSession) return false;
@@ -6867,15 +6869,26 @@ function wsStopCamera(){
    student to approve the share and pick Entire Screen each session;
    stopping the share pauses the sheet, the same as losing the camera.
    Nothing is recorded: the feed is live only and stops with the session. */
+function wsLiveScreenCount(){
+  return wsScreenStreams.filter(st=>{ const t = st.getVideoTracks()[0]; return t && t.readyState === 'live'; }).length;
+}
 function wsScreenActive(){
-  if(!wsScreenStream) return false;
-  const t = wsScreenStream.getVideoTracks()[0];
-  return !!(t && t.readyState === 'live');
+  return wsLiveScreenCount() >= Math.max(1, wsDetectedScreens);
+}
+async function wsDetectScreens(){
+  if(wsScreenDetectionDone) return wsDetectedScreens;
+  try{
+    if(window.getScreenDetails){
+      const details = await window.getScreenDetails();
+      if(details && details.screens && details.screens.length) wsDetectedScreens = details.screens.length;
+    }
+  }catch(e){}
+  wsScreenDetectionDone = true;
+  return wsDetectedScreens;
 }
 async function wsRequestScreenShare(){
   if(wsParentSession) return false;
   if(wsScreenActive()) return true;
-  wsStopScreenShare();
   try{
     if(!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) return false;
     const stream = await navigator.mediaDevices.getDisplayMedia({ video: { displaySurface: 'monitor' }, audio: false });
@@ -6887,16 +6900,31 @@ async function wsRequestScreenShare(){
       showToast('Choose Entire Screen so the whole screen is monitored.');
       return false;
     }
-    wsScreenStream = stream;
+    wsScreenStreams.push(stream);
     wsScreenLostAt = 0;
-    track.addEventListener('ended', ()=>{ if(wsScreenStream === stream) wsScreenLost(); });
+    track.addEventListener('ended', ()=>{ if(wsScreenStreams.includes(stream)) wsScreenLost(); });
     return true;
-  }catch(e){ wsScreenStream = null; return false; }
+  }catch(e){ return false; }
 }
 function wsStopScreenShare(){
-  const stream = wsScreenStream;
-  wsScreenStream = null;
-  if(stream){ try{ stream.getTracks().forEach(t=>t.stop()); }catch(e){} }
+  const streams = wsScreenStreams;
+  wsScreenStreams = [];
+  streams.forEach(stream=>{ try{ stream.getTracks().forEach(t=>t.stop()); }catch(e){} });
+}
+/* Choosing Close on a monitoring lock never returns to an unmonitored
+   board: work flushes to the save outbox, monitoring stops, and the
+   student lands back on the name selector to start again. */
+async function wsReturnToNamePicker(){
+  try{ await wsFlushAllWork(); }catch(e){}
+  try{ closeAllModals(true); }catch(e){}
+  wsHideScreenLockOverlay();
+  wsHideCameraLockOverlay();
+  wsLiveEndSession();
+  wsStopCamera();
+  sessionStudentId = null;
+  wsParentSession = false;
+  try{ sessionStorage.removeItem(LOCK_KEY); }catch(e){}
+  showNamePicker();
 }
 function wsScreenLost(){
   if(wsScreenLostAt) return;
@@ -6934,10 +6962,7 @@ function wsShowScreenLockOverlay(lost){
     + '</div>';
   document.body.appendChild(div);
   document.getElementById('screenLockRestoreBtn').addEventListener('click', ()=> wsScreenLockRestore(lost));
-  document.getElementById('screenLockCloseBtn').addEventListener('click', ()=>{
-    wsHideScreenLockOverlay();
-    try{ closeAllModals(true); }catch(e){}
-  });
+  document.getElementById('screenLockCloseBtn').addEventListener('click', ()=>{ wsReturnToNamePicker(); });
 }
 function wsHideScreenLockOverlay(){
   const d = document.getElementById('screenLockOverlay');
@@ -6949,10 +6974,16 @@ async function wsScreenLockRestore(lost){
   const msg = document.getElementById('screenLockMsg');
   if(btn){ btn.disabled = true; btn.textContent = 'Waiting for screen share…'; }
   if(msg) msg.textContent = '';
+  await wsDetectScreens();
   const ok = await wsRequestScreenShare();
   if(!ok){
     if(btn){ btn.disabled = false; btn.textContent = 'Restore screen sharing'; }
     if(msg) msg.textContent = 'Screen sharing is still off. Choose Entire Screen and try again.';
+    return;
+  }
+  if(!wsScreenActive()){
+    if(btn){ btn.disabled = false; btn.textContent = 'Restore screen sharing'; }
+    if(msg) msg.textContent = 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Restore again and share the other screen.';
     return;
   }
   wsHideScreenLockOverlay();
@@ -7099,10 +7130,7 @@ function wsShowCameraLockOverlay(){
     + '</div>';
   document.body.appendChild(div);
   document.getElementById('cameraLockRestoreBtn').addEventListener('click', wsCameraLockRestore);
-  document.getElementById('cameraLockCloseBtn').addEventListener('click', ()=>{
-    wsHideCameraLockOverlay();
-    try{ closeAllModals(true); }catch(e){}
-  });
+  document.getElementById('cameraLockCloseBtn').addEventListener('click', ()=>{ wsReturnToNamePicker(); });
 }
 function wsHideCameraLockOverlay(){
   const d = document.getElementById('cameraLockOverlay');
@@ -7135,10 +7163,11 @@ async function wsCameraLockRestore(){
     return;
   }
   if(!wsScreenActive()){
+    await wsDetectScreens();
     const screenOk = await wsRequestScreenShare();
-    if(!screenOk){
+    if(!screenOk || !wsScreenActive()){
       if(btn){ btn.disabled = false; btn.textContent = 'Restore camera'; }
-      if(msg) msg.textContent = 'The camera is back. Now choose Entire Screen to keep working.';
+      if(msg) msg.textContent = 'The camera is back. Now share every screen to keep working (' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared).';
       return;
     }
   }
@@ -7206,7 +7235,7 @@ function wsShowCameraLocked(studentId, subject, wd, forceDayNum){
     if(!ok){ showToast('Camera is still blocked.'); return; }
     applyWorksheetGate(studentId, subject, wd, forceDayNum);
   });
-  document.getElementById('gateCameraCloseBtn').addEventListener('click', ()=>{ closeAllModals(); });
+  document.getElementById('gateCameraCloseBtn').addEventListener('click', ()=>{ wsReturnToNamePicker(); });
 }
 function wsScreenLockedHTML(retryId, withClose){
   return `<div class="card" style="max-width:560px;margin:8px auto;padding:20px;text-align:center;">
@@ -7214,7 +7243,7 @@ function wsScreenLockedHTML(retryId, withClose){
     <h3 style="margin:6px 0 10px;">Entire screen sharing is required</h3>
     <div style="font-size:14.5px;line-height:1.6;">
       <p style="margin:0 0 8px;">This stays locked until the entire screen is shared for monitoring, with the camera on.</p>
-      <p style="margin:0;">Tap Share entire screen, then choose <strong>Entire Screen</strong> in the browser picker. Sharing one window or one tab will not unlock this.</p>
+      <p style="margin:0;">Tap Share entire screen, then choose <strong>Entire Screen</strong> in the browser picker. If more than one screen is detected, share each screen. Sharing one window or one tab will not unlock this.</p>
     </div>
     <div style="margin-top:16px;display:flex;gap:10px;justify-content:center;">
       <button type="button" class="btn-warmup" id="${retryId}">Share entire screen</button>
@@ -7232,11 +7261,13 @@ function wsShowScreenLocked(studentId, subject, wd, forceDayNum){
   gateEl.style.display = 'block';
   gateEl.innerHTML = wsScreenLockedHTML('gateScreenRetryBtn', true);
   document.getElementById('gateScreenRetryBtn').addEventListener('click', async ()=>{
+    await wsDetectScreens();
     const ok = await wsRequestScreenShare();
     if(!ok){ showToast('Screen sharing is still off. Choose Entire Screen.'); return; }
+    if(!wsScreenActive()){ showToast('Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share entire screen again for the other screen.'); return; }
     applyWorksheetGate(studentId, subject, wd, forceDayNum);
   });
-  document.getElementById('gateScreenCloseBtn').addEventListener('click', ()=>{ closeAllModals(); });
+  document.getElementById('gateScreenCloseBtn').addEventListener('click', ()=>{ wsReturnToNamePicker(); });
 }
 // Friday test form camera gate: the student board form only unlocks with the
 // camera on. The parent Grade Tests screen never calls this, so grading is
@@ -7246,8 +7277,10 @@ async function wsGateTestScreen(formArea, studentId){
   if(wsScreenActive()){ wsShowMonitorBox('test', formArea); return true; }
   formArea.innerHTML = wsScreenLockedHTML('testScreenRetryBtn', false);
   document.getElementById('testScreenRetryBtn').addEventListener('click', async ()=>{
+    await wsDetectScreens();
     const ok = await wsRequestScreenShare();
     if(!ok){ showToast('Screen sharing is still off. Choose Entire Screen.'); return; }
+    if(!wsScreenActive()){ showToast('Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share entire screen again for the other screen.'); return; }
     const student = state.students.find(s=>s.id===studentId);
     const entry = testCache[studentId];
     if(!student || !entry) return;
@@ -7471,9 +7504,15 @@ async function showNamePicker(){
         setDisabled(false);
         return;
       }
+      await wsDetectScreens();
       const screenOk = await wsRequestScreenShare();
       if(!screenOk){
         setMsg('Screen sharing is off. Tap your name again and choose Entire Screen.');
+        setDisabled(false);
+        return;
+      }
+      if(!wsScreenActive()){
+        setMsg('Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap your name again and share the other screen.');
         setDisabled(false);
         return;
       }
@@ -7711,7 +7750,7 @@ async function wsLiveOfferTo(parentId){
     const pc = new RTCPeerConnection({ iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] });
     wsLivePCs[parentId] = pc;
     wsCameraStream.getVideoTracks().forEach(t=>{ try{ pc.addTrack(t, wsCameraStream); }catch(e){} });
-    if(wsScreenStream) wsScreenStream.getVideoTracks().forEach(t=>{ try{ pc.addTrack(t, wsScreenStream); }catch(e){} });
+    wsScreenStreams.forEach(st=>{ st.getVideoTracks().forEach(t=>{ try{ pc.addTrack(t, st); }catch(e){} }); });
     pc.onicecandidate = (e)=>{ if(e.candidate) wsLiveSend({ type: 'ice', to: parentId, from: wsLiveDeviceId, candidate: e.candidate.toJSON() }); };
     pc.onconnectionstatechange = ()=>{ if(pc.connectionState === 'failed' || pc.connectionState === 'closed'){ try{ pc.close(); }catch(e){} if(wsLivePCs[parentId] === pc) delete wsLivePCs[parentId]; } };
     const offer = await pc.createOffer();
@@ -7865,7 +7904,7 @@ function liveViewSkeletonHTML(s){
 function liveViewFullCardHTML(s){
   return '<div class="live-card" data-live-student="' + s.id + '">'
     + '<div class="live-card-head"><strong>' + esc(liveStudentName(s.id)) + '</strong> <span class="live-status">Live</span></div>'
-    + '<div class="live-stage" style="position:relative;background:#000;border-radius:8px;overflow:hidden;"><video class="live-screen-video" autoplay muted playsinline style="width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#000;"></video><video class="live-video" autoplay muted playsinline style="position:absolute;right:8px;bottom:8px;width:28%;max-width:180px;border:2px solid #fff;border-radius:8px;object-fit:cover;background:#000;"></video></div>'
+    + '<div class="live-stage" style="position:relative;background:#000;border-radius:8px;overflow:hidden;"><div class="live-screens" style="display:grid;gap:6px;"><video class="live-screen-video" data-screen-idx="1" autoplay muted playsinline style="width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#000;"></video></div><video class="live-video" autoplay muted playsinline style="position:absolute;right:8px;bottom:8px;width:28%;max-width:180px;border:2px solid #fff;border-radius:8px;object-fit:cover;background:#000;"></video></div>'
     + '<img class="live-img" style="display:none;">'
     + '<div class="live-shot-time"></div>'
     + '<div class="live-progress"></div>'
@@ -7928,8 +7967,7 @@ async function liveViewOnMessage(p){
     if(card){
       const v = card.querySelector('.live-video');
       if(v){ try{ v.srcObject = null; }catch(e){} }
-      const sv = card.querySelector('.live-screen-video');
-      if(sv){ try{ sv.srcObject = null; }catch(e){} }
+      card.querySelectorAll('.live-screen-video').forEach(sv=>{ try{ sv.srcObject = null; }catch(e){} });
       liveViewSetStatus(p.studentId, p.reason === 'camera-lost' ? 'Camera blocked — sheet paused' : p.reason === 'screen-lost' ? 'Screen sharing stopped — sheet paused' : 'Session ended');
       const prog = card.querySelector('.live-progress');
       if(prog) prog.textContent = '';
@@ -7973,9 +8011,24 @@ async function liveViewOnOffer(p){
       rec.videoCount = (rec.videoCount || 0) + 1;
       liveViewPCs[p.from] = rec;
       const isScreen = rec.videoCount > 1;
-      const v = card2.querySelector(isScreen ? '.live-screen-video' : '.live-video');
+      let v = null;
+      if(isScreen){
+        const idx = rec.videoCount - 1;
+        v = card2.querySelector('.live-screen-video[data-screen-idx="' + idx + '"]');
+        if(!v){
+          v = document.createElement('video');
+          v.className = 'live-screen-video';
+          v.dataset.screenIdx = idx;
+          v.autoplay = true; v.muted = true; v.playsInline = true;
+          v.style.cssText = 'width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#000;';
+          const wrap = card2.querySelector('.live-screens');
+          if(wrap) wrap.appendChild(v);
+        }
+      } else {
+        v = card2.querySelector('.live-video');
+      }
       if(v){ try{ v.srcObject = new MediaStream([e.track]); v.play().catch(()=>{}); }catch(err){} }
-      liveViewSetStatus(p.studentId, isScreen ? 'Screen + camera live' : 'Camera live');
+      liveViewSetStatus(p.studentId, isScreen ? (rec.videoCount > 2 ? 'Screens + camera live' : 'Screen + camera live') : 'Camera live');
     };
     await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
     const answer = await pc.createAnswer();
@@ -8962,7 +9015,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129b';
+const APP_VERSION = '20261129c';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
