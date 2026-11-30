@@ -2248,12 +2248,6 @@ async function saveSpanish(studentId){
 }
 async function uploadSpanishRecording(studentId, part, blob, secs){
   const path = studentId + '/' + state.dateStr + '/' + part + '.webm';
-  try {
-    if(sb && sb.storage){
-      const up = await sb.storage.from('spanish-recordings').upload(path, blob, { upsert:true, contentType: blob.type || 'audio/webm' });
-      if(!up.error) return { kind:'bucket', path:path, secs:secs, ts:Date.now() };
-    }
-  } catch(e) {}
   const b64 = await new Promise((resolve)=>{
     const r = new FileReader();
     r.onload = ()=>resolve(String(r.result).split(',')[1] || '');
@@ -2262,7 +2256,13 @@ async function uploadSpanishRecording(studentId, part, blob, secs){
   });
   const key = 'spanish-rec:' + state.dateStr + ':' + studentId + ':' + part;
   await storageSet(key, { b64:b64, mime: blob.type || 'audio/webm', secs:secs, ts:Date.now() });
-  return { kind:'inline', key:key, secs:secs, ts:Date.now() };
+  try {
+    if(sb && sb.storage){
+      const up = await sb.storage.from('spanish-recordings').upload(path, blob, { upsert:true, contentType: blob.type || 'audio/webm' });
+      if(!up.error) return { kind:'bucket', path:path, key:key, inlineKey:key, secs:secs, ts:Date.now() };
+    }
+  } catch(e) {}
+  return { kind:'inline', key:key, inlineKey:key, secs:secs, ts:Date.now() };
 }
 function spRecorderHTML(key, label, saved){
   return '<div style="display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap;"><button type="button" class="btn btn-primary" id="sp-recbtn-' + key + '" data-sp-rec="' + key + '" style="padding:7px 14px;">● ' + label + '</button><span id="sp-recstatus-' + key + '" style="font-size:13px;font-weight:600;color:var(--ink-soft);">' + (saved ? 'Saved recording · ' + saved.secs + ' seconds' : '') + '</span></div><div id="sp-recaudio-' + key + '"></div>';
@@ -4263,7 +4263,7 @@ async function promptReadingLog(studentId){
    external site). Subject averages and the GPA are computed from the
    entries, never stored, so corrections just work. */
 function gradebookKey(studentId){ return 'gradebook:' + studentId; }
-const GRADE_SUBJECT_LABELS = { math:'Math', history:'History', science:'Science', states:'States & Capitals', financiallit:'Financial Lit', vocabulary:'Vocabulary', reading:'Reading' };
+const GRADE_SUBJECT_LABELS = { math:'Math', history:'History', science:'Science', states:'States & Capitals', financiallit:'Financial Lit', vocabulary:'Vocabulary', reading:'Reading', spanish:'Spanish' };
 function gradeLetter(pct){ return pct>=90?'A':pct>=80?'B':pct>=70?'C':pct>=60?'D':'F'; }
 function gradePoints(pct){ return pct>=90?4:pct>=80?3:pct>=70?2:pct>=60?1:0; }
 async function loadGradebook(studentId){
@@ -4379,7 +4379,7 @@ function gradesSectionHTML(s){
   if(!sum){
     return '<p style="font-size:12.5px;color:var(--ink-soft);margin:2px 0;">No grades recorded yet. Finish a worksheet or a Friday test and your scores will show up here.</p>';
   }
-  const order = ['math','history','science','vocabulary','financiallit','states','reading'];
+  const order = ['math','history','science','vocabulary','financiallit','states','reading','spanish'];
   const keys = Object.keys(avgs).sort((a,b)=>{
     const ia = order.indexOf(a), ib = order.indexOf(b);
     return (ia<0?99:ia) - (ib<0?99:ib);
@@ -10134,7 +10134,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130n';
+const APP_VERSION = '20261130o';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
