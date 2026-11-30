@@ -144,7 +144,7 @@
   .task-body{flex:1; min-width:0;}
   .task-title{font-size:14.5px; font-weight:600; line-height:1.3;}
   .task-title a{color:var(--ink); text-decoration:none;}
-  .task-title a:hover{text-decoration:underline;}
+  .task-title a:hover{color:#1d4ed8 !important;text-decoration:underline;cursor:pointer;}
   .task-title.done{text-decoration:line-through; color:var(--ink-soft);}
   .task-meta{font-size:12px; color:var(--ink-soft); margin-top:3px; display:flex; flex-wrap:wrap; gap:6px; align-items:center;}
   .badge{
@@ -942,7 +942,7 @@ function taskRow(t, overdue){
     <div class="task">
       <div class="check ${t.done?'done':''}" onclick="toggleDone('${t.courseId}','${t.id}')">${t.done?'✓':''}</div>
       <div class="task-body">
-        <div class="task-title ${t.done?'done':''}">${t.url ? `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" style="color:inherit;">${escapeHtml(t.title)}</a>` : escapeHtml(t.title)}</div>
+        <div class="task-title ${t.done?'done':''}">${t.url ? `<a href="${escapeHtml(t.url)}" target="_blank" rel="noopener" title="Click to start" style="color:inherit;">${escapeHtml(t.title)}</a>` : escapeHtml(t.title)}</div>
         <div class="task-meta">
           <span class="badge ${t.type}">${typeLabel(t.type)}</span>
           ${statusBadge}
