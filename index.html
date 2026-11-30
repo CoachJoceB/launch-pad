@@ -6885,6 +6885,7 @@ function loadYouTubeAPI(){
 let wsCameraStream = null;
 let wsScreenStreams = [];
 let wsDetectedScreens = 1;
+let wsDetectedScreenDetails = [];
 let wsScreenDetectionDone = false;
 let wsScreenLostAt = 0;
 let wsScreenLostSessions = null;
@@ -6930,11 +6931,77 @@ async function wsDetectScreens(){
   try{
     if(window.getScreenDetails){
       const details = await window.getScreenDetails();
-      if(details && details.screens && details.screens.length) wsDetectedScreens = details.screens.length;
+      if(details && details.screens && details.screens.length){
+        wsDetectedScreens = details.screens.length;
+        wsDetectedScreenDetails = details.screens.map(sc=>({ width: sc.width || 0, height: sc.height || 0, availWidth: sc.availWidth || 0, availHeight: sc.availHeight || 0, left: sc.left || 0, top: sc.top || 0, label: sc.label || '', isPrimary: !!sc.isPrimary, devicePixelRatio: sc.devicePixelRatio || 1 }));
+      }
     }
   }catch(e){}
   wsScreenDetectionDone = true;
   return wsDetectedScreens;
+}
+function wsScreenIdentity(stream){
+  const track = stream ? stream.getVideoTracks()[0] : null;
+  const settings = (track && track.getSettings ? track.getSettings() : {}) || {};
+  const label = (track && track.label) || '';
+  const screenMatch = label.match(/^screen:([^:]+):/i);
+  let key = '';
+  let strong = false;
+  if(screenMatch){ key = 'screen:' + screenMatch[1]; strong = true; }
+  else if(settings.deviceId){ key = 'device:' + settings.deviceId; strong = true; }
+  return { key, strong, width: settings.width || 0, height: settings.height || 0 };
+}
+function wsScreenSizeMatches(trackW, trackH, sc){
+  const ratios = [1, sc.devicePixelRatio || 1, window.devicePixelRatio || 1];
+  return ratios.some(r=> Math.abs(trackW - (sc.width || 0) * r) <= 2 && Math.abs(trackH - (sc.height || 0) * r) <= 2);
+}
+async function wsScreenFrameFingerprint(stream){
+  try{
+    const video = document.createElement('video');
+    video.muted = true;
+    video.playsInline = true;
+    video.srcObject = stream;
+    await video.play();
+    await new Promise(r=>setTimeout(r, 300));
+    if(!video.videoWidth || !video.videoHeight) return null;
+    const canvas = document.createElement('canvas');
+    canvas.width = 32; canvas.height = 18;
+    const ctx = canvas.getContext('2d', { willReadFrequently: true });
+    ctx.drawImage(video, 0, 0, 32, 18);
+    const data = ctx.getImageData(0, 0, 32, 18).data;
+    const fp = [];
+    for(let i = 0; i < data.length; i += 4) fp.push(Math.round((data[i] + data[i+1] + data[i+2]) / 3));
+    video.pause();
+    video.srcObject = null;
+    return fp;
+  }catch(e){ return null; }
+}
+function wsFingerprintDiff(a, b){
+  if(!a || !b || a.length !== b.length) return 999;
+  let total = 0;
+  for(let i = 0; i < a.length; i++) total += Math.abs(a[i] - b[i]);
+  return total / a.length;
+}
+async function wsIsDuplicateScreen(stream){
+  const existing = wsScreenStreams.filter(st=>{ const t = st.getVideoTracks()[0]; return t && t.readyState === 'live'; });
+  if(!existing.length) return false;
+  const identity = wsScreenIdentity(stream);
+  const existingIds = existing.map(wsScreenIdentity);
+  if(identity.strong && existingIds.some(x=> x.strong && x.key === identity.key)) return true;
+  if(identity.strong && existingIds.every(x=> x.strong && x.key !== identity.key)) return false;
+  if(wsDetectedScreenDetails.length > 1 && identity.width && identity.height){
+    const detectedMatching = wsDetectedScreenDetails.filter(sc=> wsScreenSizeMatches(identity.width, identity.height, sc)).length;
+    const existingMatching = existingIds.filter(x=> x.width === identity.width && x.height === identity.height).length;
+    if(detectedMatching > 0 && existingMatching >= detectedMatching) return true;
+  }
+  const fp = await wsScreenFrameFingerprint(stream);
+  if(fp){
+    for(const st of existing){
+      const other = await wsScreenFrameFingerprint(st);
+      if(other && wsFingerprintDiff(fp, other) < 6) return true;
+    }
+  }
+  return false;
 }
 async function wsRequestScreenShare(){
   if(wsParentSession) return false;
@@ -6949,6 +7016,11 @@ async function wsRequestScreenShare(){
       stream.getTracks().forEach(t=>t.stop());
       showToast('Choose Entire Screen so the whole screen is monitored.');
       return false;
+    }
+    if(await wsIsDuplicateScreen(stream)){
+      stream.getTracks().forEach(t=>t.stop());
+      showToast('That screen is already shared. Choose a different screen.');
+      return 'duplicate';
     }
     wsScreenStreams.push(stream);
     wsScreenLostAt = 0;
@@ -6966,6 +7038,11 @@ async function wsRequestAllScreens(onProgress){
     const next = wsLiveScreenCount() + 1;
     if(onProgress) onProgress(next, wsDetectedScreens, 'prompt');
     const ok = await wsRequestScreenShare();
+    if(ok === 'duplicate'){
+      if(onProgress) onProgress(wsLiveScreenCount(), wsDetectedScreens, 'duplicate');
+      await new Promise(r=>setTimeout(r, 150));
+      continue;
+    }
     if(!ok) return false;
     if(!wsScreenActive()){
       if(onProgress) onProgress(wsLiveScreenCount(), wsDetectedScreens, 'shared');
@@ -7054,7 +7131,7 @@ async function wsScreenLockRestore(lost){
   const msg = document.getElementById('screenLockMsg');
   if(btn){ btn.disabled = true; btn.textContent = 'Waiting for screen share…'; }
   if(msg) msg.textContent = '';
-  const ok = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
+  const ok = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'duplicate' ? 'That screen is already shared. Choose a different screen.' : phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
   if(!ok){
     if(btn){ btn.disabled = false; btn.textContent = 'Restore screen sharing'; }
     if(msg) msg.textContent = wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Restore to share the next screen.' : 'Screen sharing is still off. Choose Entire Screen and try again.';
@@ -7239,7 +7316,7 @@ async function wsCameraLockRestore(){
     return;
   }
   if(!wsScreenActive()){
-    const screenOk = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
+    const screenOk = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'duplicate' ? 'That screen is already shared. Choose a different screen.' : phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
     if(!screenOk){
       if(btn){ btn.disabled = false; btn.textContent = 'Restore camera'; }
       if(msg) msg.textContent = 'The camera is back. Now share every screen to keep working (' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared).';
@@ -7336,7 +7413,7 @@ function wsShowScreenLocked(studentId, subject, wd, forceDayNum){
   gateEl.style.display = 'block';
   gateEl.innerHTML = wsScreenLockedHTML('gateScreenRetryBtn', true);
   document.getElementById('gateScreenRetryBtn').addEventListener('click', async ()=>{
-    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(phase === 'shared') showToast('Screen ' + n + ' of ' + total + ' shared. Opening the next screen...'); });
+    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(phase === 'duplicate') showToast('That screen is already shared. Choose a different screen.'); else if(phase === 'shared') showToast('Screen ' + n + ' of ' + total + ' shared. Opening the next screen...'); });
     if(!ok){ showToast(wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share entire screen to share the next screen.' : 'Screen sharing is still off. Choose Entire Screen.'); return; }
     applyWorksheetGate(studentId, subject, wd, forceDayNum);
   });
@@ -7350,7 +7427,7 @@ async function wsGateTestScreen(formArea, studentId){
   if(wsScreenActive()){ wsShowMonitorBox('test', formArea); return true; }
   formArea.innerHTML = wsScreenLockedHTML('testScreenRetryBtn', false);
   document.getElementById('testScreenRetryBtn').addEventListener('click', async ()=>{
-    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(phase === 'shared') showToast('Screen ' + n + ' of ' + total + ' shared. Opening the next screen...'); });
+    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(phase === 'duplicate') showToast('That screen is already shared. Choose a different screen.'); else if(phase === 'shared') showToast('Screen ' + n + ' of ' + total + ' shared. Opening the next screen...'); });
     if(!ok){ showToast(wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share entire screen to share the next screen.' : 'Screen sharing is still off. Choose Entire Screen.'); return; }
     const student = state.students.find(s=>s.id===studentId);
     const entry = testCache[studentId];
@@ -7579,7 +7656,7 @@ async function startPickedStudent(student){
     setNamePickerDisabled(false);
     return;
   }
-  const screenOk = await wsRequestAllScreens((n, total, phase)=>{ setNamePickerMsg(phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'); });
+  const screenOk = await wsRequestAllScreens((n, total, phase)=>{ setNamePickerMsg(phase === 'duplicate' ? 'That screen is already shared. Choose a different screen.' : phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'); });
   if(!screenOk){
     setNamePickerMsg(wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Start to share the next screen.' : 'Screen sharing is off. Choose Entire Screen and try again.');
     setNamePickerDisabled(false);
@@ -7920,7 +7997,7 @@ function wsShowScreenRequestPrompt(){
         return;
       }
     }
-    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
+    const ok = await wsRequestAllScreens((n, total, phase)=>{ if(msg) msg.textContent = phase === 'duplicate' ? 'That screen is already shared. Choose a different screen.' : phase === 'shared' ? 'Screen ' + n + ' of ' + total + ' shared. Opening the next screen...' : 'Share screen ' + n + ' of ' + total + '...'; });
     if(!ok){
       if(btn) btn.disabled = false;
       if(msg) msg.textContent = wsLiveScreenCount() > 0 ? 'Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap Share screen to share the next screen.' : 'Screen sharing is still off. Choose Entire Screen and try again.';
@@ -9234,7 +9311,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129f';
+const APP_VERSION = '20261129g';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
