@@ -717,9 +717,28 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
 <div class="modal-overlay" id="namePickerOverlay">
   <div class="modal" style="max-width:420px;text-align:center;">
     <h3 style="margin-top:0;">Who's starting today?</h3>
-    <p style="font-size:14.5px;line-height:1.6;">Pick a name to start the day. This stamps the start time for that student, and starts the camera and entire screen sharing for monitoring.</p>
+    <p style="font-size:14.5px;line-height:1.6;">Pick a name, enter that student's birth year, and monitoring starts. This stamps the start time for that student, and starts the camera and entire screen sharing.</p>
     <div id="namePickerButtons" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;"></div>
+    <div id="birthYearPanel" style="display:none;margin-top:16px;">
+      <label for="birthYearInput" style="display:block;font-size:13px;font-weight:600;margin-bottom:8px;">Enter your birth year</label>
+      <div style="display:flex;gap:8px;justify-content:center;align-items:center;">
+        <input id="birthYearInput" type="text" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="YYYY" style="width:120px;padding:11px 12px;border:1.5px solid #E2E8F0;border-radius:8px;font-size:16px;text-align:center;box-sizing:border-box;">
+        <button type="button" class="btn btn-primary" id="birthYearStartBtn">Start</button>
+      </div>
+    </div>
     <p id="namePickerMsg" style="font-size:13.5px;color:var(--ink-soft);min-height:20px;margin:12px 0 0;"></p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="signOutOverlay" style="z-index:10002;">
+  <div class="modal" style="max-width:420px;text-align:center;">
+    <h3 style="margin-top:0;">Sign out?</h3>
+    <p style="font-size:14.5px;line-height:1.6;">Switch to another user on this device, or sign out completely and return to the family sign-in screen.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
+      <button type="button" class="btn btn-primary" id="signOutSwitchBtn">Switch user</button>
+      <button type="button" class="btn btn-ghost" id="signOutFullBtn">Sign out completely</button>
+      <button type="button" class="btn btn-ghost" id="signOutCancelBtn">Cancel</button>
+    </div>
   </div>
 </div>
 
@@ -809,7 +828,8 @@ function normalizeStudent(s){
     phone:{ p1: s.phones?.pooh||'', p2: s.phones?.mom||'', p3: s.phones?.dad||'', p4: s.phones?.own||'' },
     excludedSubjects: s.excludedSubjects || [],
     showSeu: s.showSeu || false,
-    lessonSize: s.lessonSize === 'light' ? 'light' : 'full'
+    lessonSize: s.lessonSize === 'light' ? 'light' : 'full',
+    birthYear: s.birthYear || ''
   };
 }
 
@@ -1334,21 +1354,50 @@ function friendlyAuthError(error){
   if(/password/i.test(m) && /short|weak|length/i.test(m)) return 'Use a longer password (at least 6 characters).';
   return m;
 }
+function showSignOutChoices(){
+  const ov = document.getElementById('signOutOverlay');
+  if(ov) ov.classList.add('open');
+}
+function hideSignOutChoices(){
+  const ov = document.getElementById('signOutOverlay');
+  if(ov) ov.classList.remove('open');
+}
+async function switchLaunchPadUser(){
+  hideSignOutChoices();
+  await wsReturnToNamePicker();
+}
+async function signOutCompletely(){
+  hideSignOutChoices();
+  try{ await wsFlushAllWork(); }catch(e){}
+  try{ closeAllModals(true); }catch(e){}
+  try{ destroyBoardPlayers(); }catch(e){}
+  try{ wsStopCamera(); }catch(e){}
+  try{ wsLiveEndSession(); }catch(e){}
+  try{ idleClear(); }catch(e){}
+  sessionStudentId = null;
+  wsParentSession = false;
+  try{ sessionStorage.removeItem(LOCK_KEY); }catch(e){}
+  try{ await sb.auth.signOut(); }catch(e){}
+  showLoginScreen();
+}
+function wireSignOutChoices(){
+  const wire = (id, fn)=>{
+    const el = document.getElementById(id);
+    if(el && !el.dataset.wired){ el.dataset.wired = '1'; el.addEventListener('click', fn); }
+  };
+  wire('signOutSwitchBtn', switchLaunchPadUser);
+  wire('signOutFullBtn', signOutCompletely);
+  wire('signOutCancelBtn', hideSignOutChoices);
+}
 function addSignOutButton(){
+  wireSignOutChoices();
   if(document.getElementById('signOutBtn')) return;
   const b = document.createElement('button');
   b.id = 'signOutBtn'; b.type = 'button';
   b.className = 'icon-btn labeled';
   b.title = 'Sign out'; b.setAttribute('aria-label', 'Sign out');
   b.innerHTML = '🚪 <span class="lbl">Sign out</span>';
-  b.addEventListener('click', async ()=>{
-    try{ wsStopCamera(); }catch(e){}
-    try{ wsLiveEndSession(); }catch(e){}
-    sessionStudentId = null;
-    try{ sessionStorage.removeItem(LOCK_KEY); }catch(e){}
-    try{ await sb.auth.signOut(); }catch(e){}
-    showLoginScreen();
-  });
+  b.addEventListener('click', showSignOutChoices);
   const settingsBtn = document.getElementById('openSettings');
   if(settingsBtn && settingsBtn.parentNode){
     settingsBtn.parentNode.insertBefore(b, settingsBtn.nextSibling);
@@ -7480,6 +7529,75 @@ function unlockAsParent(){
   // Close on that view returns to the board.
   setTimeout(()=>{ try{ const ov = document.getElementById('liveViewOverlay'); if(ov && !ov.classList.contains('open')) openLiveViewModal(); }catch(e){} }, 1200);
 }
+/* Birth-year check at the name pick: tapping a student name asks for
+   that student's birth year before the camera and screen sharing start,
+   so one student cannot casually start under another name. A profile
+   birthYear wins; otherwise the family defaults below apply. */
+const STUDENT_BIRTH_YEARS = { david: '2016', dillon: '2012', daniel: '2011' };
+let namePickerPendingStudent = null;
+function studentBirthYear(student){
+  if(!student) return '';
+  if(student.birthYear) return String(student.birthYear).trim();
+  const byId = STUDENT_BIRTH_YEARS[String(student.id || '').toLowerCase()];
+  if(byId) return byId;
+  return STUDENT_BIRTH_YEARS[firstName(student.name || '').toLowerCase()] || '';
+}
+function setNamePickerMsg(text){
+  const msg = document.getElementById('namePickerMsg');
+  if(msg) msg.textContent = text;
+}
+function setNamePickerDisabled(disabled){
+  document.querySelectorAll('#namePickerButtons button, #birthYearStartBtn, #birthYearInput').forEach(x=>{ x.disabled = disabled; });
+}
+async function startPickedStudent(student){
+  if(!student) return;
+  const overlay = document.getElementById('namePickerOverlay');
+  setNamePickerDisabled(true);
+  setNamePickerMsg('Starting camera and screen sharing\u2026');
+  const camOk = await wsRequestCamera();
+  if(!camOk){
+    setNamePickerMsg('Camera is blocked. Allow the camera for this site, then try again.');
+    setNamePickerDisabled(false);
+    return;
+  }
+  await wsDetectScreens();
+  const screenOk = await wsRequestScreenShare();
+  if(!screenOk){
+    setNamePickerMsg('Screen sharing is off. Choose Entire Screen and try again.');
+    setNamePickerDisabled(false);
+    return;
+  }
+  if(!wsScreenActive()){
+    setNamePickerMsg('Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Share the other screen to finish.');
+    setNamePickerDisabled(false);
+    return;
+  }
+  if(overlay) overlay.classList.remove('open');
+  unlockWithStudent(student.id, firstName(student.name || '') || 'A student');
+}
+function wireBirthYearPanel(){
+  const startBtn = document.getElementById('birthYearStartBtn');
+  const input = document.getElementById('birthYearInput');
+  if(startBtn && !startBtn.dataset.wired){
+    startBtn.dataset.wired = '1';
+    startBtn.addEventListener('click', async ()=>{
+      if(!namePickerPendingStudent){ setNamePickerMsg('Pick your name first.'); return; }
+      const entered = input ? input.value.trim() : '';
+      if(entered !== studentBirthYear(namePickerPendingStudent)){
+        setNamePickerMsg('That birth year does not match. Try again.');
+        if(input) input.select();
+        return;
+      }
+      await startPickedStudent(namePickerPendingStudent);
+    });
+  }
+  if(input && !input.dataset.wired){
+    input.dataset.wired = '1';
+    input.addEventListener('keydown', (e)=>{
+      if(e.key === 'Enter'){ const b = document.getElementById('birthYearStartBtn'); if(b) b.click(); }
+    });
+  }
+}
 async function showNamePicker(){
   const overlay = document.getElementById('namePickerOverlay');
   const btns = document.getElementById('namePickerButtons');
@@ -7493,35 +7611,24 @@ async function showNamePicker(){
   }catch(e){ students = defaultStudents().map(normalizeStudent); }
   btns.innerHTML = students.map(s=> '<button type="button" class="btn btn-primary" data-pick-student="'+s.id+'">'+esc(firstName(s.name))+'</button>').join('')
     + '<button type="button" class="btn btn-ghost" id="namePickParent">Parent</button>';
+  namePickerPendingStudent = null;
+  const birthPanel = document.getElementById('birthYearPanel');
+  const birthInput = document.getElementById('birthYearInput');
+  if(birthPanel) birthPanel.style.display = 'none';
+  if(birthInput) birthInput.value = '';
+  setNamePickerDisabled(false);
+  setNamePickerMsg('');
+  wireBirthYearPanel();
   overlay.classList.add('open');
   btns.querySelectorAll('[data-pick-student]').forEach(b=>{
     b.addEventListener('click', async ()=>{
-      const msg = document.getElementById('namePickerMsg');
-      const setMsg = (t)=>{ if(msg) msg.textContent = t; };
-      const setDisabled = (d)=>{ btns.querySelectorAll('button').forEach(x=>{ x.disabled = d; }); };
-      setDisabled(true);
-      setMsg('Starting camera and screen sharing\u2026');
-      const camOk = await wsRequestCamera();
-      if(!camOk){
-        setMsg('Camera is blocked. Allow the camera for this site, then tap your name again.');
-        setDisabled(false);
-        return;
-      }
-      await wsDetectScreens();
-      const screenOk = await wsRequestScreenShare();
-      if(!screenOk){
-        setMsg('Screen sharing is off. Tap your name again and choose Entire Screen.');
-        setDisabled(false);
-        return;
-      }
-      if(!wsScreenActive()){
-        setMsg('Screen ' + wsLiveScreenCount() + ' of ' + wsDetectedScreens + ' shared. Tap your name again and share the other screen.');
-        setDisabled(false);
-        return;
-      }
-      overlay.classList.remove('open');
-      const s = students.find(x=>x.id===b.dataset.pickStudent);
-      unlockWithStudent(b.dataset.pickStudent, s ? firstName(s.name) : 'A student');
+      const student = students.find(x=>x.id===b.dataset.pickStudent);
+      if(!student) return;
+      if(!studentBirthYear(student)){ await startPickedStudent(student); return; }
+      namePickerPendingStudent = student;
+      if(birthPanel) birthPanel.style.display = 'block';
+      if(birthInput){ birthInput.value = ''; birthInput.focus(); }
+      setNamePickerMsg('Enter your birth year to start.');
     });
   });
   document.getElementById('namePickParent').addEventListener('click', ()=>{
@@ -9098,7 +9205,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129c';
+const APP_VERSION = '20261129d';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
