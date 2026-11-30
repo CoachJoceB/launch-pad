@@ -2063,6 +2063,9 @@ function mm52LessonForStudent(student, weekNum, subject){
     const dayKey = days[idx % 4];
     if(!dayParts[dayKey]){
       dayParts[dayKey] = { title: sec.title, reading: sec.reading||'', vocab: week.vocab||[], worksheet: { groups: sec.groups||[] } };
+      // Second lesson day: carry the first day's reading as a review so
+      // questions that build on it can be answered from the sheet.
+      if(idx === 1 && sections[0]){ dayParts[dayKey].recapTitle = sections[0].title || ''; dayParts[dayKey].recapReading = sections[0].reading || ''; }
     } else {
       dayParts[dayKey].worksheet.groups = (dayParts[dayKey].worksheet.groups||[]).concat(sec.groups||[]);
     }
@@ -5219,9 +5222,18 @@ function worksheetReadingHTML(dayPart, useLight, forceDayNum){
     return `<p data-wspar="${i}" style="margin:0 0 10px;white-space:pre-wrap;">${highlighted}</p>`;
   }).join('');
   const readBtnId = 'wsReadAloud';
+  let recapHTML = '';
+  if(dayPart.recapReading){
+    const rp = parseReadingVocab(dayPart.recapReading);
+    const rparas = String(rp.text).split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean);
+    recapHTML = `<details style="margin-top:14px;border-top:2px dashed var(--line-light);padding-top:10px;">
+      <summary style="cursor:pointer;font-size:13px;font-weight:700;">Yesterday's reading (review)${dayPart.recapTitle ? ' — ' + esc(dayPart.recapTitle) : ''}</summary>
+      <div style="font-size:13.5px;line-height:1.6;margin-top:8px;">${rparas.map(x=>`<p style="margin:0 0 10px;white-space:pre-wrap;">${highlightKeyInfo(highlightKeyTerms(esc(x), terms))}</p>`).join('')}</div>
+    </details>`;
+  }
   let html = `<div class="word-badge">${forceDayNum ? 'Before you start' : "Today's Reading"}</div>
       <div style="margin-top:8px;"><button type="button" class="btn btn-ghost" id="${readBtnId}" style="font-size:12.5px;padding:6px 14px;">&#128266; Read to me</button></div>
-      <div style="font-size:13.5px;line-height:1.6;margin-top:8px;">${paraHTML}</div>`;
+      <div style="font-size:13.5px;line-height:1.6;margin-top:8px;">${paraHTML}</div>${recapHTML}`;
   // Wire the read-aloud button after insert (plain text, vocab included).
   setTimeout(()=>{
     const btn = document.getElementById(readBtnId);
@@ -6961,6 +6973,7 @@ function saveGateProgress(){
   return saveWsGate(gateCtx.studentId, gateCtx.subject);
 }
 function stopGateTracking(){
+  wsDestroyRewatch();
   // Persist watch progress before tearing down, so it follows the student
   // to any device (the gate record lives in the cloud plan).
   if(gateCtx && !gateDone && gateAcc > 0) saveGateProgress();
@@ -8535,6 +8548,72 @@ async function liveViewPollStudent(studentId, sess){
   }catch(e){}
   if(card) liveViewRenderTypingLine(card, studentId);
 }
+/* Rewatch: after the gate is satisfied the lesson video stays available
+   inside the worksheet so students can use it for their assignments.
+   Same containment as the gate player: no YouTube controls or links,
+   tap to play or pause, plus restart and 10-second skip buttons. */
+let wsRewatchPlayer = null;
+function wsDestroyRewatch(){
+  try { if(wsRewatchPlayer && wsRewatchPlayer.destroy) wsRewatchPlayer.destroy(); } catch(e){}
+  wsRewatchPlayer = null;
+}
+function wsShowRewatchVideo(video){
+  if(!video) return;
+  const formArea = document.getElementById('worksheetFormArea');
+  if(!formArea) return;
+  const oldCard = document.getElementById('wsRewatchCard');
+  if(oldCard) oldCard.remove();
+  wsDestroyRewatch();
+  const card = document.createElement('div');
+  card.id = 'wsRewatchCard';
+  card.className = 'card';
+  card.style.cssText = 'margin-bottom:12px;padding:12px;';
+  card.innerHTML = `<div style="font-size:13.5px;font-weight:700;margin-bottom:6px;">🎬 Lesson video — watch again anytime</div>
+    <div style="font-size:13px;font-weight:600;margin-bottom:6px;">${esc(video.title)}</div>
+    <div style="position:relative;max-width:430px;margin:0 auto;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000;">
+      <div id="wsRewatchFacade" role="button" tabindex="0" aria-label="Play video" style="position:absolute;inset:0;cursor:pointer;z-index:1;">
+        <img src="https://i.ytimg.com/vi/${escAttr(video.youtubeId)}/hqdefault.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+          <div style="width:56px;height:56px;border-radius:50%;background:rgba(200,40,30,.92);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.35);"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" style="display:block;margin-left:3px;"><path d="M8 5v14l11-7z"/></svg></div>
+        </div>
+      </div>
+      <div id="wsRewatchEl" style="position:absolute;inset:0;display:none;"></div>
+      <div id="wsRewatchShield" style="display:none;position:absolute;inset:0;z-index:2;cursor:pointer;"></div>
+    </div>
+    <div style="display:flex;gap:8px;justify-content:center;margin-top:8px;flex-wrap:wrap;">
+      <button type="button" class="btn btn-ghost" id="wsRewatchBack" style="font-size:12.5px;padding:6px 12px;">⏪ Back 10s</button>
+      <button type="button" class="btn btn-ghost" id="wsRewatchRestart" style="font-size:12.5px;padding:6px 12px;">↺ Restart</button>
+      <button type="button" class="btn btn-ghost" id="wsRewatchFwd" style="font-size:12.5px;padding:6px 12px;">Forward 10s ⏩</button>
+    </div>`;
+  formArea.insertBefore(card, formArea.firstChild);
+  const facade = card.querySelector('#wsRewatchFacade');
+  const start = ()=>{
+    facade.style.display = 'none';
+    const el = card.querySelector('#wsRewatchEl');
+    const shield = card.querySelector('#wsRewatchShield');
+    if(el) el.style.display = 'block';
+    if(shield) shield.style.display = 'block';
+    loadYouTubeAPI().then(()=>{
+      if(!document.getElementById('wsRewatchEl')) return;
+      wsDestroyRewatch();
+      wsRewatchPlayer = new YT.Player('wsRewatchEl', {
+        videoId: video.youtubeId,
+        playerVars: { autoplay: 1, controls: 0, rel: 0, modestbranding: 1, playsinline: 1, fs: 0, disablekb: 1 },
+        events: { onReady: (ev)=>{ try { ev.target.playVideo(); } catch(e){} } }
+      });
+      if(shield) shield.addEventListener('click', ()=>{
+        try { if(wsRewatchPlayer && wsRewatchPlayer.getPlayerState() === 1) wsRewatchPlayer.pauseVideo(); else if(wsRewatchPlayer) wsRewatchPlayer.playVideo(); } catch(e){}
+      });
+    });
+  };
+  facade.addEventListener('click', start);
+  facade.addEventListener('keydown', (e)=>{ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); start(); } });
+  const seekBy = (delta)=>{ try { if(wsRewatchPlayer && wsRewatchPlayer.getCurrentTime){ const t = Math.max(0, wsRewatchPlayer.getCurrentTime() + delta); wsRewatchPlayer.seekTo(t, true); wsRewatchPlayer.playVideo(); } } catch(e){} };
+  card.querySelector('#wsRewatchBack').addEventListener('click', ()=> seekBy(-10));
+  card.querySelector('#wsRewatchFwd').addEventListener('click', ()=> seekBy(10));
+  card.querySelector('#wsRewatchRestart').addEventListener('click', ()=>{ try { if(wsRewatchPlayer){ wsRewatchPlayer.seekTo(0, true); wsRewatchPlayer.playVideo(); } } catch(e){} });
+}
+
 async function applyWorksheetGate(studentId, subject, wd, forceDayNum){
   const gateEl = document.getElementById('worksheetGate');
   const cols = document.querySelector('#worksheetOverlay .ws-cols');
@@ -8585,6 +8664,7 @@ async function applyWorksheetGate(studentId, subject, wd, forceDayNum){
     if(util) util.style.display = 'block';
     wsShowMonitorBox('worksheet', util);
     wsLiveStartSession(studentId, 'worksheet', subject);
+    if(video && gate.watched) wsShowRewatchVideo(video);
     return;
   }
   if(cols) cols.style.display = 'none';
@@ -9479,7 +9559,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130g';
+const APP_VERSION = '20261130h';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
