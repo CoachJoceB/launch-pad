@@ -3907,6 +3907,48 @@ function wsUpdateProgress(container, worksheet, entry, checks){
   }
 }
 
+/* Shuffle worksheet answer order so correct answers are not always first
+   (choice), A-B-C-D (matching), or 1-2-3-4 (order). The shuffle is seeded
+   by date + subject + student, so reopening the same worksheet shows the
+   same order and saved answers still line up. */
+function wsSeededRandom(seedStr){
+  let h = 2166136261;
+  for(let i=0;i<seedStr.length;i++){ h ^= seedStr.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return function(){
+    h = Math.imul(h ^ (h >>> 15), 2246822519);
+    h = Math.imul(h ^ (h >>> 13), 3266489917);
+    return ((h ^= h >>> 16) >>> 0) / 4294967296;
+  };
+}
+function wsShuffledCopy(arr, rand){
+  const out = (arr||[]).slice();
+  for(let i=out.length-1;i>0;i--){ const j = Math.floor(rand()*(i+1)); const t = out[i]; out[i] = out[j]; out[j] = t; }
+  return out;
+}
+function wsShuffledWorksheet(worksheet, seedKey){
+  if(!worksheet || !Array.isArray(worksheet.groups)) return worksheet;
+  const groups = JSON.parse(JSON.stringify(worksheet.groups));
+  for(const g of groups){
+    if(g.type === 'choice'){
+      for(const it of (g.items||[])){
+        if(Array.isArray(it.options) && it.options.length > 1) it.options = wsShuffledCopy(it.options, wsSeededRandom(seedKey + '|' + it.id));
+      }
+    } else if(g.type === 'matching' && Array.isArray(g.options) && g.options.length > 1){
+      const shuffled = wsShuffledCopy(g.options, wsSeededRandom(seedKey + '|matching'));
+      const remap = {};
+      shuffled.forEach((o, i)=>{ const nk = String.fromCharCode(97 + i); remap[String(o.key).toLowerCase()] = nk; o.key = nk; });
+      g.options = shuffled;
+      for(const it of (g.items||[])){
+        const old = String(it.answer || '').toLowerCase();
+        if(remap[old]) it.answer = remap[old];
+      }
+    } else if(g.type === 'order' && Array.isArray(g.items) && g.items.length > 1){
+      g.items = wsShuffledCopy(g.items, wsSeededRandom(seedKey + '|order'));
+    }
+  }
+  return { groups };
+}
+
 function renderWorksheetFormHTML(entry, checks){
   const { worksheet, answers, bhm } = entry;
   worksheet.groups.forEach((g,gi)=>{ g._fieldPrefix = 'ws-g'+gi+'-'; });
@@ -5233,7 +5275,7 @@ async function openWorksheetModal(subject, lesson, preferredStudentId, weekdayNu
     const savedBase = (aRes.ok && aRes.value) ? aRes.value : (sameSheet && wsPrevCache[s.id] ? wsPrevCache[s.id].answers : defaultWorksheetAnswers(worksheet));
     const aPend = outboxPending(aKey);
     const saved = aPend ? outboxMerge(aKey, aPend, savedBase) : savedBase;
-    worksheetCache[s.id] = { worksheet: worksheet, answers: saved, bhm: wsBhm, studentId: s.id };
+    worksheetCache[s.id] = { worksheet: wsShuffledWorksheet(worksheet, effDateStr + '|' + subject + '|' + s.id), answers: saved, bhm: wsBhm, studentId: s.id };
     const checksBase = (cRes.ok && cRes.value) || (sameSheet && wsPrevChecks[s.id] ? wsPrevChecks[s.id] : {});
     const cPend = outboxPending(cKey);
     wsChecksCache[s.id] = cPend ? outboxMerge(cKey, cPend, checksBase) : checksBase;
@@ -6097,7 +6139,7 @@ async function openArchivedDay(dstr){
           }
         });
         const wsChecks = (await storageGet(wsCheckKey(dstr, s.id, subj))) || {};
-        (wsResponses[s.id] = wsResponses[s.id] || {})[subj] = { worksheet: ws, answers, checks: wsChecks };
+        (wsResponses[s.id] = wsResponses[s.id] || {})[subj] = { worksheet: wsShuffledWorksheet(ws, dstr + '|' + subj + '|' + s.id), answers, checks: wsChecks };
       }
     }
   } catch(e) {}
@@ -9375,7 +9417,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130d';
+const APP_VERSION = '20261130e';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
