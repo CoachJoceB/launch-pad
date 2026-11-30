@@ -6955,13 +6955,68 @@ function wsScreenSizeMatches(trackW, trackH, sc){
   const ratios = [1, sc.devicePixelRatio || 1, window.devicePixelRatio || 1];
   return ratios.some(r=> Math.abs(trackW - (sc.width || 0) * r) <= 2 && Math.abs(trackH - (sc.height || 0) * r) <= 2);
 }
+async function wsSampleVideoFrame(frame){
+  const w = frame.codedWidth || frame.displayWidth, h = frame.codedHeight || frame.displayHeight;
+  if(!w || !h) return null;
+  const buf = new ArrayBuffer(frame.allocationSize());
+  const layouts = await frame.copyTo(buf);
+  const data = new Uint8Array(buf);
+  const fmt = frame.format || '';
+  const stride = (layouts && layouts[0] && layouts[0].stride) || w;
+  const offset = (layouts && layouts[0] && layouts[0].offset) || 0;
+  const grid = [];
+  for(let gy = 0; gy < 27; gy++){
+    const y = Math.min(h - 1, Math.floor((gy + 0.5) * h / 27));
+    for(let gx = 0; gx < 48; gx++){
+      const x = Math.min(w - 1, Math.floor((gx + 0.5) * w / 48));
+      let gray;
+      if(fmt === 'BGRA' || fmt === 'BGRX' || fmt === 'RGBA' || fmt === 'RGBX'){
+        const o = offset + y * stride + x * 4;
+        gray = (data[o] + data[o+1] + data[o+2]) / 3;
+      } else {
+        gray = data[offset + y * stride + x];
+      }
+      grid.push(gray);
+    }
+  }
+  return grid;
+}
 async function wsScreenPairDiff(streamA, streamB){
+  if(window.MediaStreamTrackProcessor){
+    try{
+      const ta = streamA.getVideoTracks()[0], tb = streamB.getVideoTracks()[0];
+      if(ta && tb){
+        const ra = new MediaStreamTrackProcessor({ track: ta }).readable.getReader();
+        const rb = new MediaStreamTrackProcessor({ track: tb }).readable.getReader();
+        let bestMean = 999, bestClose = 0, got = false;
+        const readFrame = (reader)=> Promise.race([reader.read(), new Promise(r=>setTimeout(()=>r({ done: true, timeout: true }), 700))]);
+        try{
+          for(let k = 0; k < 4; k++){
+            const pair = await Promise.all([readFrame(ra), readFrame(rb)]);
+            if(pair[0].done || pair[1].done) break;
+            const ga = await wsSampleVideoFrame(pair[0].value);
+            const gb = await wsSampleVideoFrame(pair[1].value);
+            pair[0].value.close(); pair[1].value.close();
+            if(!ga || !gb) continue;
+            got = true;
+            let total = 0, close = 0;
+            for(let i = 0; i < ga.length; i++){ const d = Math.abs(ga[i] - gb[i]); total += d; if(d <= 12) close++; }
+            const mean = total / ga.length, closeRatio = close / ga.length;
+            if(mean < bestMean) bestMean = mean;
+            if(closeRatio > bestClose) bestClose = closeRatio;
+            if(bestClose > 0.92) break;
+          }
+        } finally { try{ await ra.cancel(); }catch(e){} try{ await rb.cancel(); }catch(e){} }
+        if(got) return { mean: bestMean, close: bestClose };
+      }
+    }catch(e){}
+  }
   const mk = (stream)=>{ const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.srcObject = stream; return v; };
   const va = mk(streamA), vb = mk(streamB);
   try{
     await Promise.all([va.play(), vb.play()]);
     for(let i = 0; i < 20 && (!va.videoWidth || !vb.videoWidth || va.currentTime === 0 || vb.currentTime === 0); i++) await new Promise(r=>setTimeout(r, 100));
-    if(!va.videoWidth || !vb.videoWidth) return { mean: 999, close: 0 };
+    if(!va.videoWidth || !vb.videoWidth) return null;
     await new Promise(r=>setTimeout(r, 300));
     const ca = document.createElement('canvas'); ca.width = 48; ca.height = 27;
     const cb = document.createElement('canvas'); cb.width = 48; cb.height = 27;
@@ -6983,7 +7038,7 @@ async function wsScreenPairDiff(streamA, streamB){
       await new Promise(r=>setTimeout(r, 250));
     }
     return { mean: bestMean, close: bestClose };
-  }catch(e){ return { mean: 999, close: 0 }; }
+  }catch(e){ return null; }
   finally{ try{ va.pause(); vb.pause(); }catch(e){} va.srcObject = null; vb.srcObject = null; }
 }
 async function wsIsDuplicateScreen(stream){
@@ -7004,6 +7059,10 @@ async function wsIsDuplicateScreen(stream){
     const otherId = existingIds[i];
     if(identity.width && identity.height && otherId.width && otherId.height && (otherId.width !== identity.width || otherId.height !== identity.height)) continue;
     const diff = await wsScreenPairDiff(stream, existing[i]);
+    /* A same-size share that cannot be proven different is treated as a
+       duplicate, so a failed frame read cannot let the same screen count
+       twice. */
+    if(!diff) return true;
     if(diff.close > 0.90 || diff.mean < 10) return true;
   }
   return false;
@@ -9316,7 +9375,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129i';
+const APP_VERSION = '20261129j';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
