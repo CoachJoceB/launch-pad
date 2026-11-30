@@ -173,7 +173,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   .subj-name{font-family:'Oswald',sans-serif;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);}
   .subj-topic{font-size:13.5px;font-weight:600;line-height:1.3;}
   .subj-topic a,.info-line a{color:var(--ink);text-decoration:none;}
-  .subj-topic a:hover,.info-line a:hover{text-decoration:underline;}
+  .subj-topic a:hover,.info-line a:hover{color:#1d4ed8 !important;text-decoration:underline;cursor:pointer;}
   .check{
     width:19px;height:19px;border-radius:5px;border:2px solid var(--ink-soft);display:flex;align-items:center;
     justify-content:center;cursor:pointer;flex-shrink:0;font-size:12px;color:var(--chalk);
@@ -2468,14 +2468,14 @@ async function renderBoardInner(){
             <div class="subj-name">${esc(g.course.name)}${od}</div>
             <div class="check ${checked?'checked':''}" data-seucourse="${escAttr(g.course.id)}" data-seutask="${escAttr(t.id)}">${checked?'✓':''}</div>
           </div>
-          <div class="subj-topic">${t.url ? `<a href="${escAttr(t.url)}" target="_blank" rel="noopener" style="color:var(--ink);text-decoration:none;">${esc(t.title)}</a>` : esc(t.title)}</div>
+          <div class="subj-topic">${t.url ? `<a href="${escAttr(t.url)}" target="_blank" rel="noopener" title="Click to start" style="color:var(--ink);text-decoration:none;">${esc(t.title)}</a>` : esc(t.title)}</div>
         </div>`;
       }
       return `<div class="subj-card">
         <div class="subj-top"><div class="subj-name">${esc(g.course.name)}</div></div>
         ${g.tasks.map(t=>`
           <div class="info-line" style="cursor:pointer;align-items:center;" data-seucourse="${escAttr(g.course.id)}" data-seutask="${escAttr(t.id)}">
-            <span style="${t.done?'text-decoration:line-through;color:var(--ink-soft);':''}">${t.url ? `<a href="${escAttr(t.url)}" target="_blank" rel="noopener" style="color:${t.done?'var(--ink-soft)':'var(--ink)'};text-decoration:none;font-weight:600;" onclick="event.stopPropagation()">${esc(t.title)}</a>` : esc(t.title)}${t._overdue && !t.done ? ' <strong style="color:var(--red);font-size:11px;">OVERDUE</strong>' : ''}</span>
+            <span style="${t.done?'text-decoration:line-through;color:var(--ink-soft);':''}">${t.url ? `<a href="${escAttr(t.url)}" target="_blank" rel="noopener" title="Click to start" style="color:${t.done?'var(--ink-soft)':'var(--ink)'};text-decoration:none;font-weight:600;" onclick="event.stopPropagation()">${esc(t.title)}</a>` : esc(t.title)}${t._overdue && !t.done ? ' <strong style="color:var(--red);font-size:11px;">OVERDUE</strong>' : ''}</span>
             <span class="check-mini ${t.done?'checked':''}">${t.done?'✓':''}</span>
           </div>
         `).join('')}
@@ -9559,7 +9559,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130j';
+const APP_VERSION = '20261130k';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
