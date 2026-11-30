@@ -354,6 +354,12 @@ async function saveTasks(courseId){ await S.set('tasks:'+courseId, tasksByCourse
 const MATH_PREP_SEED = [
   {
     "date": "2026-11-30",
+    "kind": "Video",
+    "title": "Identifying individuals, variables and categorical variables in a data set",
+    "url": "https://www.khanacademy.org/math/statistics-probability/analyzing-categorical-data/one-categorical-variable/v/identifying-individuals-variables-and-categorical-variables-in-a-data-set"
+  },
+  {
+    "date": "2026-11-30",
     "kind": "Required",
     "title": "Individuals, variables, and categorical & quantitative data",
     "url": "https://www.khanacademy.org/math/statistics-probability/analyzing-categorical-data/one-categorical-variable/e/individuals-variables-categorical-quantitative-data"
@@ -396,6 +402,12 @@ const MATH_PREP_SEED = [
   },
   {
     "date": "2026-12-07",
+    "kind": "Video",
+    "title": "Comparing distributions with dot plots (example problem)",
+    "url": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/comparing-features-distributions/v/comparing-swim-times-at-the-olympics"
+  },
+  {
+    "date": "2026-12-07",
     "kind": "Required",
     "title": "Comparing center and spread",
     "url": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/comparing-features-distributions/e/comparing-distribution"
@@ -432,9 +444,21 @@ const MATH_PREP_SEED = [
   },
   {
     "date": "2026-12-14",
+    "kind": "Video",
+    "title": "Interpreting box plots",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/box-whisker-plots/v/interpreting-box-plots"
+  },
+  {
+    "date": "2026-12-14",
     "kind": "Required",
     "title": "Interpreting quartiles",
     "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/box-whisker-plots/e/interpreting-quartiles-on-box-plots"
+  },
+  {
+    "date": "2026-12-14",
+    "kind": "Video",
+    "title": "Judging outliers in a dataset",
+    "url": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/box-whisker-plots/v/judging-outliers-in-a-dataset"
   },
   {
     "date": "2026-12-14",
@@ -474,9 +498,21 @@ const MATH_PREP_SEED = [
   },
   {
     "date": "2026-12-18",
+    "kind": "Video",
+    "title": "Identifying a sample and population",
+    "url": "https://www.khanacademy.org/math/statistics-probability/designing-studies/sampling-and-surveys/v/identifying-a-sample-and-population"
+  },
+  {
+    "date": "2026-12-18",
     "kind": "Required",
     "title": "Identify the population and sample",
     "url": "https://www.khanacademy.org/math/statistics-probability/designing-studies/sampling-and-surveys/e/identifying-population-sample"
+  },
+  {
+    "date": "2026-12-18",
+    "kind": "Video",
+    "title": "Examples of bias in surveys",
+    "url": "https://www.khanacademy.org/math/statistics-probability/designing-studies/sampling-and-surveys/v/examples-of-bias-in-surveys"
   },
   {
     "date": "2026-12-18",
@@ -498,6 +534,12 @@ const MATH_PREP_SEED = [
   },
   {
     "date": "2026-12-22",
+    "kind": "Video",
+    "title": "Interpreting general multiplication rule",
+    "url": "https://en.khanacademy.org/math/precalculus/x9e81a4f98389efdf:prob-comb/x9e81a4f98389efdf:compound-probability-of-ind-events-using-mult-rule/v/interpreting-general-multiplication-rule"
+  },
+  {
+    "date": "2026-12-22",
     "kind": "Required",
     "title": "Probability with general multiplication rule",
     "url": "https://en.khanacademy.org/math/ap-statistics/probability-ap/probability-multiplication-rule/e/probability-general-multiplication"
@@ -513,6 +555,12 @@ const MATH_PREP_SEED = [
     "kind": "Preview",
     "title": "Interpreting slope of regression line",
     "url": "https://www.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data/regression-library/v/interpreting-slope-of-regression-line"
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "Video",
+    "title": "Count outcomes using tree diagram",
+    "url": "https://www.khanacademy.org/math/statistics-probability/counting-permutations-and-combinations/counting-principle-factorial/v/tree-diagram-to-count-outcomes"
   },
   {
     "date": "2026-12-30",
@@ -537,6 +585,12 @@ const MATH_PREP_SEED = [
     "kind": "Preview",
     "title": "Binomial variables",
     "url": "https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/binomial-random-variables/v/binomial-variables"
+  },
+  {
+    "date": "2027-01-05",
+    "kind": "Video",
+    "title": "Binomial probability example",
+    "url": "https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/binomial-random-variables/v/probability-of-making-2-shots-in-6-attempts"
   },
   {
     "date": "2027-01-05",
@@ -576,6 +630,12 @@ const MATH_PREP_SEED = [
   },
   {
     "date": "2027-01-12",
+    "kind": "Video",
+    "title": "Examples of null and alternative hypotheses",
+    "url": "https://www.khanacademy.org/math/statistics-probability/significance-tests-one-sample/idea-of-significance-tests/v/examples-of-null-and-alternative-hypotheses"
+  },
+  {
+    "date": "2027-01-12",
     "kind": "Preview",
     "title": "Writing null and alternative hypotheses",
     "url": "https://www.khanacademy.org/math/statistics-probability/significance-tests-one-sample/idea-of-significance-tests/e/writing-null-and-alternative-hypotheses-informal"
@@ -588,25 +648,33 @@ const MATH_PREP_SEED = [
   }
 ];
 async function ensureMathPrepCourse(){
-  if(courses.some(c=>c.id==='math2023prep' || c.code==='MATH 2023 Prep')) return;
-  const course = {id:'math2023prep', name:'MATH 2023 Statistics Prep', code:'MATH 2023 Prep', startDate:'2026-11-30'};
+  let course = courses.find(c=>c.id==='math2023prep' || c.code==='MATH 2023 Prep');
+  const isNew = !course;
+  if(isNew){
+    course = {id:'math2023prep', name:'MATH 2023 Statistics Prep', code:'MATH 2023 Prep', startDate:'2026-11-30'};
+    courses.push(course);
+  }
   const startMs = new Date('2026-11-30T00:00:00').getTime();
-  courses.push(course);
-  tasksByCourse[course.id] = MATH_PREP_SEED.map((item, i)=>({
+  const existing = tasksByCourse[course.id] || [];
+  const doneByTitle = {};
+  for(const t of existing) doneByTitle[t.title] = !!t.done;
+  const rebuilt = MATH_PREP_SEED.map((item, i)=>({
     id: 'math2023prep-' + i,
     courseId: course.id,
     week: Math.min(7, Math.floor((new Date(item.date + 'T00:00:00').getTime() - startMs) / 604800000) + 1),
     orderIndex: i,
     title: item.title,
-    type: 'assignment',
+    type: item.kind === 'Video' ? 'video' : 'assignment',
     dueDate: new Date(item.date + 'T12:00:00').toISOString(),
     explicitDay: null,
-    done: false,
-    notes: item.kind + ' before Jan 13. Complete the Khan lesson, then write one plain-English sentence explaining the result.',
+    done: !!doneByTitle[item.title],
+    notes: item.kind === 'Video' ? 'Watch this video first, then complete the lesson below it.' : item.kind + ' before Jan 13. Complete the Khan lesson, then write one plain-English sentence explaining the result.',
     url: item.url
   }));
-  await saveCourses();
-  await saveTasks(course.id);
+  const sig = (list)=> JSON.stringify(list.map(t=>[t.title, t.url || '', t.dueDate]));
+  tasksByCourse[course.id] = rebuilt;
+  if(isNew) await saveCourses();
+  if(isNew || sig(existing) !== sig(rebuilt)) await saveTasks(course.id);
 }
 
 
@@ -858,7 +926,7 @@ function allTasksFlat(){
 }
 
 function typeLabel(type){
-  const map = {discussion:'Discussion', assignment:'Assignment', quiz:'Quiz', exam:'Exam', reading:'Reading', other:'Task'};
+  const map = {discussion:'Discussion', assignment:'Assignment', quiz:'Quiz', exam:'Exam', reading:'Reading', video:'Video', other:'Task'};
   return map[type] || 'Task';
 }
 
