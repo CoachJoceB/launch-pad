@@ -1065,6 +1065,109 @@ async function storageSet(key,value){
     catch(e2){ console.error('storage set failed', e2); return false; }
   } finally { window.__writesInFlight--; }
 }
+/* ===================== LOCAL-FIRST SAVE OUTBOX =====================
+   Every student-work save is written to this device FIRST (localStorage,
+   synchronous), then synced to the cloud. If the connection is down, the
+   browser closes, or the session times out, the work is still here and
+   syncs on the next boot, reconnect, or sheet open. The cloud record is
+   only overwritten after a merge against a fresh cloud read whenever
+   this session never got a good load of that record (base=false), so the
+   overwrite guard still holds. */
+const OUTBOX_KEY = 'll_save_outbox_v1';
+function outboxLoad(){
+  try{
+    const raw = localStorage.getItem(OUTBOX_KEY);
+    const map = raw ? JSON.parse(raw) : {};
+    return (map && typeof map === 'object') ? map : {};
+  }catch(e){ return {}; }
+}
+function outboxSave(map){
+  try{ localStorage.setItem(OUTBOX_KEY, JSON.stringify(map)); return true; }
+  catch(e){ return false; }
+}
+function outboxQueue(key, value){
+  try{
+    const map = outboxLoad();
+    map[key] = { v: JSON.parse(JSON.stringify(value)), ts: Date.now(), base: keysLoadedOkOnce.has(key) };
+    return outboxSave(map) ? map[key].ts : 0;
+  }catch(e){ return 0; }
+}
+function outboxPending(key){
+  const map = outboxLoad();
+  return map[key] || null;
+}
+function outboxClear(key, ts){
+  const map = outboxLoad();
+  if(map[key] && (!ts || map[key].ts === ts)){ delete map[key]; outboxSave(map); }
+}
+function outboxMerge(key, entry, cloud){
+  const local = entry ? entry.v : null;
+  if(!local || typeof local !== 'object') return local;
+  const c = (cloud && typeof cloud === 'object') ? cloud : {};
+  if(key.indexOf('day-checks:') === 0){
+    const out = {};
+    const sids = new Set([...Object.keys(c), ...Object.keys(local)]);
+    sids.forEach(sid=>{
+      const cm = (c[sid] && typeof c[sid] === 'object') ? c[sid] : {};
+      const lm = (local[sid] && typeof local[sid] === 'object') ? local[sid] : {};
+      if(entry.base){ out[sid] = { ...cm, ...lm }; }
+      else {
+        out[sid] = { ...cm };
+        Object.keys(lm).forEach(k=>{ if(lm[k] === true) out[sid][k] = true; });
+      }
+    });
+    return out;
+  }
+  if(key.indexOf('worksheet-checks:') === 0 && entry.base) return { ...local };
+  if(entry.base) return { ...c, ...local };
+  return mergeAnswersUnder(local, c);
+}
+async function outboxSync(key){
+  const entry = outboxPending(key);
+  if(!entry) return { ok: true, merged: null };
+  if(!isUnlocked()) return { ok: false, merged: null };
+  let merged;
+  if(!isSaveProtected(key) && entry.base){
+    merged = entry.v;
+  } else {
+    const heal = await storageGetStrict(key);
+    if(!heal.ok) return { ok: false, merged: null };
+    guardGoodLoad(key);
+    merged = outboxMerge(key, entry, heal.value || {});
+  }
+  const ok = await storageSet(key, merged);
+  if(ok) outboxClear(key, entry.ts);
+  return { ok, merged };
+}
+async function outboxSyncAll(){
+  if(!isUnlocked()) return false;
+  const map = outboxLoad();
+  let ok = true;
+  for(const key of Object.keys(map)){
+    const r = await outboxSync(key);
+    ok = r.ok && ok;
+  }
+  wsRefreshSaveButtons();
+  return ok;
+}
+function wsRefreshSaveButtons(){
+  try{
+    const wbtn = document.getElementById('wsSaveNowBtn');
+    const ctx = (typeof currentWorksheetCtx !== 'undefined') ? currentWorksheetCtx : null;
+    const sid = (typeof wsActiveStudent !== 'undefined') ? wsActiveStudent : null;
+    if(wbtn && ctx && sid && !wbtn.disabled){
+      const pend = outboxPending(worksheetAnswersKey(ctx.dateStr, sid, ctx.subject)) || outboxPending(wsCheckKey(ctx.dateStr, sid, ctx.subject));
+      if(pend){ wbtn.textContent = '\uD83D\uDCBE Saved on device'; wbtn.style.background = '#b7791f'; }
+    }
+    const tbtn = document.getElementById('testSaveNowBtn');
+    const tsid = (typeof activeTestStudentId !== 'undefined') ? activeTestStudentId : null;
+    if(tbtn && tsid && !tbtn.disabled && outboxPending(testAnswersKey(state.dateStr, tsid))){
+      tbtn.textContent = '\uD83D\uDCBE Saved on device'; tbtn.style.background = '#b7791f';
+    }
+  }catch(e){}
+}
+window.addEventListener('online', ()=>{ try{ outboxSyncAll(); }catch(e){} });
+document.addEventListener('visibilitychange', ()=>{ if(!document.hidden){ try{ outboxSyncAll(); }catch(e){} } });
 async function storageDelete(key){
   if(!isUnlocked()){ console.warn('storage delete blocked: board is locked'); return; }
   if(isSaveProtected(key)){ console.warn('storage delete blocked: overwrite guard (this record failed to load)', key); return; }
@@ -1612,6 +1715,9 @@ async function loadAll(){
   }
   // checks is keyed by studentId -> {subjectId: bool}, so each kid has
   // independent completion tracking for their own academics.
+  state.students.forEach(s=>{ if(!state.checks[s.id]) state.checks[s.id] = {}; });
+  const dcPend = outboxPending(checksKey(dstr));
+  if(dcPend) state.checks = outboxMerge(checksKey(dstr), dcPend, state.checks || {});
   state.students.forEach(s=>{ if(!state.checks[s.id]) state.checks[s.id] = {}; });
 
   // AUTO-SAVE: the first time a school day is viewed, snapshot the ENTIRE
@@ -2326,6 +2432,8 @@ async function renderBoardInner(){
       state.ceCache = state.ceCache || {};
       if(ceRes.ok){ guardGoodLoad(currentEventResponseKey(state.dateStr, s.id)); state.ceCache[s.id] = ceRes.value || {headline:'', summary:''}; }
       else guardFailedLoad(currentEventResponseKey(state.dateStr, s.id));
+      const cePend = outboxPending(currentEventResponseKey(state.dateStr, s.id));
+      if(cePend) state.ceCache[s.id] = outboxMerge(currentEventResponseKey(state.dateStr, s.id), cePend, state.ceCache[s.id] || {headline:'', summary:''});
       currentEventResponses[s.id] = state.ceCache[s.id] || {headline:'', summary:''};
     }
   }
@@ -2559,7 +2667,7 @@ async function renderBoardInner(){
       const current = currentEventResponses[studentId] || {headline:'', summary:''};
       current[field] = el.value;
       currentEventResponses[studentId] = current;
-      await storageSet(currentEventResponseKey(dateAtRender, studentId), current);
+      await wsGuardedSet(currentEventResponseKey(dateAtRender, studentId), current);
     };
     let t = null;
     el.addEventListener('input', ()=>{ clearTimeout(t); t = setTimeout(saveNow, 500); });
@@ -3094,7 +3202,7 @@ async function loadTestForStudent(student){
   if(tRes.ok) guardGoodLoad(tKey);
   else {
     guardFailedLoad(tKey);
-    showToast('Could not reach the cloud for saved test answers. Your saved work is protected and will reappear when the connection is back. Anything typed now will not be saved.');
+    showToast('Could not reach the cloud for saved test answers. Your saved work is protected and will reappear when the connection is back. Anything typed now stays on this device and will save when the connection returns.');
   }
   const saved = (tRes.ok && tRes.value) ? tRes.value : defaultTestAnswers();
   while(saved.vocab.length < test.vocab.length) saved.vocab.push('');
@@ -3108,7 +3216,16 @@ async function loadTestForStudent(student){
     ['vocab','financialLit','statesCapitals'].forEach(k=>{ (prev.answers[k]||[]).forEach((v,i)=>{ if(v) saved[k][i] = v; }); });
     ['funFact','currentEvent','history','science','scenario'].forEach(k=>{ if(prev.answers[k]) saved[k] = prev.answers[k]; });
   }
-  testCache[student.id] = { test, answers: saved, dateStr: state.dateStr };
+  const tPend = outboxPending(tKey);
+  let finalAnswers = saved;
+  if(tPend){
+    finalAnswers = outboxMerge(tKey, tPend, saved);
+    ['vocab','financialLit','statesCapitals'].forEach(k=>{
+      if(!Array.isArray(finalAnswers[k])) finalAnswers[k] = [];
+      while(finalAnswers[k].length < test[k].length) finalAnswers[k].push('');
+    });
+  }
+  testCache[student.id] = { test, answers: finalAnswers, dateStr: state.dateStr };
   return testCache[student.id];
 }
 
@@ -3316,7 +3433,7 @@ function afterTestSectionRender(){
     // auto-grow measurements above still work.)
     formArea.style.visibility = 'hidden';
     await wsGateTestCamera(formArea, id);
-    if(wsCameraStream) wsLiveStartSession(id, 'test', 'test');
+    if(wsCameraStream && wsScreenActive()) wsLiveStartSession(id, 'test', 'test');
   }
   tabsWrap.querySelectorAll('.modal-tab').forEach(t=>{
     t.addEventListener('click', ()=> showStudent(t.dataset.testtab));
@@ -4597,33 +4714,17 @@ async function wsFlushWorksheetSaves(){
       if(el.type === 'checkbox') entry.answers[el.dataset.wsfield] = el.checked ? 'x' : '';
       else entry.answers[el.dataset.wsfield] = el.value;
     });
-    // Overwrite guard heal: if this entry's load failed when the sheet
-    // opened, its cloud record is locked. Re-read the record NOW: when
-    // the connection is back, merge the cloud copy under what was typed
-    // this session and unlock, so the save the student is waiting on
-    // can actually land. The old flow retried the same refused write
-    // forever, which read as a dead "Try saving again" button. Still
-    // unreachable: stay locked and count as handled rather than write.
+    // Local-first: wsGuardedSet writes the device outbox before any cloud
+    // attempt, so a confirmed local save counts as saved here. The cloud
+    // sync continues in the background and on the next boot or reconnect.
     const aKey = worksheetAnswersKey(ctx.dateStr, sid, ctx.subject);
     const cKey = wsCheckKey(ctx.dateStr, sid, ctx.subject);
-    if(isSaveProtected(aKey)){
-      const heal = await storageGetStrict(aKey);
-      if(heal.ok){ entry.answers = mergeAnswersUnder(entry.answers, heal.value || {}); guardGoodLoad(aKey); }
-    }
-    if(isSaveProtected(cKey)){
-      const healC = await storageGetStrict(cKey);
-      if(healC.ok && typeof wsChecksCache !== 'undefined' && wsChecksCache[sid]){
-        wsChecksCache[sid] = mergeAnswersUnder(wsChecksCache[sid], healC.value || {});
-        guardGoodLoad(cKey);
-      }
-    }
-    let ok = true;
-    const jobs = [];
-    if(!isSaveProtected(aKey)) jobs.push(storageSet(aKey, entry.answers).then(r => { if(!r) ok = false; }));
+    const aSync = await wsGuardedSet(aKey, entry.answers);
     const checks = (typeof wsChecksCache !== 'undefined') ? wsChecksCache[sid] : null;
-    if(checks && !isSaveProtected(cKey)) jobs.push(storageSet(cKey, checks).then(r => { if(!r) ok = false; }));
-    await Promise.all(jobs);
-    return ok;
+    const cSync = checks ? await wsGuardedSet(cKey, checks) : true;
+    const aOk = aSync || !!outboxPending(aKey);
+    const cOk = !checks || cSync || !!outboxPending(cKey);
+    return aOk && cOk;
   }catch(e){ return false; }
 }
 async function wsFlushTestSaves(){
@@ -4633,15 +4734,9 @@ async function wsFlushTestSaves(){
     for(const sid of sids){
       if(testInputSaveTimers[sid]){ clearTimeout(testInputSaveTimers[sid]); delete testInputSaveTimers[sid]; }
       if(testCache[sid]){
-        // Same heal as the worksheet flush: a protected test record
-        // re-reads and merges before saving, instead of the session's
-        // typing being silently dropped.
         const tKey = testAnswersKey(state.dateStr, sid);
-        if(isSaveProtected(tKey)){
-          const heal = await storageGetStrict(tKey);
-          if(heal.ok){ testCache[sid].answers = mergeAnswersUnder(testCache[sid].answers, heal.value || {}); guardGoodLoad(tKey); }
-        }
-        ok = (await saveTestAnswers(sid)) && ok;
+        const synced = await saveTestAnswers(sid);
+        ok = (synced || !!outboxPending(tKey)) && ok;
       }
     }
     return ok;
@@ -4660,7 +4755,9 @@ async function wsFlushBoardSaves(){
       current[field] = el.value;
     });
     for(const sid of Object.keys(byStudent)){
-      ok = (await storageSet(currentEventResponseKey(state.dateStr, sid), byStudent[sid])) && ok;
+      const ceKey = currentEventResponseKey(state.dateStr, sid);
+      const synced = await wsGuardedSet(ceKey, byStudent[sid]);
+      ok = (synced || !!outboxPending(ceKey)) && ok;
     }
     return ok;
   }catch(e){ return false; }
@@ -4678,34 +4775,36 @@ async function wsRunManualSave(btn, kind){
   const idleLabel = '\uD83D\uDCBE Save now';
   btn.textContent = 'Saving\u2026';
   btn.style.background = '';
-  let ok = false, locked = false;
+  let ok = false, pending = false;
   try{
     if(kind === 'test'){
       ok = await wsFlushTestSaves();
       const sid = (typeof activeTestStudentId !== 'undefined') ? activeTestStudentId : null;
-      if(sid) locked = isSaveProtected(testAnswersKey(state.dateStr, sid));
+      if(sid) pending = !!outboxPending(testAnswersKey(state.dateStr, sid));
     } else {
       ok = await wsFlushWorksheetSaves();
       const ctx = (typeof currentWorksheetCtx !== 'undefined') ? currentWorksheetCtx : null;
       const sid = (typeof wsActiveStudent !== 'undefined') ? wsActiveStudent : null;
       if(ctx && sid){
-        locked = isSaveProtected(worksheetAnswersKey(ctx.dateStr, sid, ctx.subject))
-              || isSaveProtected(wsCheckKey(ctx.dateStr, sid, ctx.subject));
+        pending = !!outboxPending(worksheetAnswersKey(ctx.dateStr, sid, ctx.subject))
+              || !!outboxPending(wsCheckKey(ctx.dateStr, sid, ctx.subject));
       }
     }
   }catch(e){ ok = false; }
   const time = new Date().toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
-  if(ok && !locked){
+  if(ok && !pending){
     btn.textContent = '\u2713 Saved ' + time;
     btn.style.background = 'var(--green)';
     if(btn._resetTimer) clearTimeout(btn._resetTimer);
     btn._resetTimer = setTimeout(()=>{ if(btn.isConnected){ btn.textContent = idleLabel; btn.style.background = ''; } }, 5000);
+  } else if(ok && pending){
+    btn.textContent = '\uD83D\uDCBE Saved on device \u2014 tap to sync';
+    btn.style.background = '#b7791f';
+    showToast('Saved on this device. It will sync to the cloud when the connection returns.');
   } else {
     btn.textContent = '\u26A0\uFE0F Not saved \u2014 tap to try again';
     btn.style.background = '#b3261e';
-    showToast(locked
-      ? 'Could not reach the cloud. Your work is still on this device and is protected. Tap Save again when the connection is back.'
-      : 'Save did not go through. Your work is still on this device. Tap Save again to retry.');
+    showToast('Save did not go through. Your work is still on this screen. Tap Save again to retry.');
   }
   btn.disabled = false;
 }
@@ -4718,17 +4817,25 @@ async function wsRunManualSave(btn, kind){
    unreachable: the write is skipped and the work stays in memory for
    the next keystroke's autosave, the Save button, or the close gate. */
 async function wsGuardedSet(key, value){
-  if(isSaveProtected(key)){
-    const heal = await storageGetStrict(key);
-    if(heal.ok){
-      const merged = mergeAnswersUnder(value, heal.value || {});
-      if(value && typeof value === 'object') Object.assign(value, merged);
-      guardGoodLoad(key);
-    } else {
-      return false;
+  const ts = outboxQueue(key, value);
+  if(!ts){
+    // Local storage unavailable: fall back to the direct heal-and-save.
+    if(isSaveProtected(key)){
+      const heal = await storageGetStrict(key);
+      if(heal.ok){
+        const merged = mergeAnswersUnder(value, heal.value || {});
+        if(value && typeof value === 'object') Object.assign(value, merged);
+        guardGoodLoad(key);
+      } else {
+        return false;
+      }
     }
+    return storageSet(key, value);
   }
-  return storageSet(key, value);
+  const res = await outboxSync(key);
+  if(res.ok && res.merged && value && typeof value === 'object') Object.assign(value, res.merged);
+  wsRefreshSaveButtons();
+  return res.ok;
 }
 /* The save gate for updates and the idle lock: true only when the open
    worksheet, the Friday test, and the board current-event fields are all
@@ -5066,9 +5173,13 @@ async function openWorksheetModal(subject, lesson, preferredStudentId, weekdayNu
     if(cRes.ok) guardGoodLoad(cKey); else { guardFailedLoad(cKey); wsLoadFailed = true; }
     if(gRes.ok) guardGoodLoad(gKey); else { guardFailedLoad(gKey); wsLoadFailed = true; }
     const sameSheet = wsPrevCtx && wsPrevCtx.subject === subject && wsPrevCtx.dateStr === effDateStr;
-    const saved = (aRes.ok && aRes.value) ? aRes.value : (sameSheet && wsPrevCache[s.id] ? wsPrevCache[s.id].answers : defaultWorksheetAnswers(worksheet));
+    const savedBase = (aRes.ok && aRes.value) ? aRes.value : (sameSheet && wsPrevCache[s.id] ? wsPrevCache[s.id].answers : defaultWorksheetAnswers(worksheet));
+    const aPend = outboxPending(aKey);
+    const saved = aPend ? outboxMerge(aKey, aPend, savedBase) : savedBase;
     worksheetCache[s.id] = { worksheet: worksheet, answers: saved, bhm: wsBhm, studentId: s.id };
-    wsChecksCache[s.id] = (cRes.ok && cRes.value) || (sameSheet && wsPrevChecks[s.id] ? wsPrevChecks[s.id] : {});
+    const checksBase = (cRes.ok && cRes.value) || (sameSheet && wsPrevChecks[s.id] ? wsPrevChecks[s.id] : {});
+    const cPend = outboxPending(cKey);
+    wsChecksCache[s.id] = cPend ? outboxMerge(cKey, cPend, checksBase) : checksBase;
     // Union-merge, never replace: an unlock or progress earned this
     // session must survive a stale cloud copy or a failed load, or the
     // video gate resurrects a video the student already finished.
@@ -5077,6 +5188,7 @@ async function openWorksheetModal(subject, lesson, preferredStudentId, weekdayNu
   if(wsLoadFailed){
     showToast('Could not reach the cloud for saved answers. Your saved work is protected and will reappear when the connection is back. Anything typed now stays on this device and will save when the connection returns.');
   }
+  outboxSyncAll();
 
   function showStudent(id){
     // Same stay-on-your-name rule as the Friday test: on a student
@@ -6249,6 +6361,11 @@ async function wsCloseWithSaveGate(){
   wsSaveGateRunning = false;
   if(ok){
     overlay.remove();
+    const gateCtx2 = (typeof currentWorksheetCtx !== 'undefined') ? currentWorksheetCtx : null;
+    const gateSid = (typeof wsActiveStudent !== 'undefined') ? wsActiveStudent : null;
+    if(gateCtx2 && gateSid && (outboxPending(worksheetAnswersKey(gateCtx2.dateStr, gateSid, gateCtx2.subject)) || outboxPending(wsCheckKey(gateCtx2.dateStr, gateSid, gateCtx2.subject)))){
+      showToast('Saved on this device. It will sync when the connection returns.');
+    }
     wsStopWorksheetCamera();
     _origCloseAllModals();
     return;
@@ -6709,6 +6826,8 @@ function loadYouTubeAPI(){
    camera is blocked. Nothing is recorded or uploaded: the preview is live
    only, and the camera stops the moment the worksheet closes. */
 let wsCameraStream = null;
+let wsScreenStream = null;
+let wsScreenLostAt = 0;
 async function wsRequestCamera(){
   if(wsParentSession) return false;
   if(wsCameraStream){
@@ -6728,9 +6847,105 @@ function wsStopCamera(){
   wsCameraStream = null;
   wsCameraWatchStop();
   wsHideCameraLockOverlay();
+  wsStopScreenShare();
+  wsHideScreenLockOverlay();
   if(s){ try{ s.getTracks().forEach(t=>t.stop()); }catch(e){} }
   document.querySelectorAll('.ws-monitor-box').forEach(b=>b.remove());
   wsRestoreUtilProgress();
+}
+/* ================= ENTIRE-SCREEN MONITORING =================
+   Monitored worksheets and tests also share the ENTIRE screen into the
+   parent Live view, beside the camera feed. The browser requires the
+   student to approve the share and pick Entire Screen each session;
+   stopping the share pauses the sheet, the same as losing the camera.
+   Nothing is recorded: the feed is live only and stops with the session. */
+function wsScreenActive(){
+  if(!wsScreenStream) return false;
+  const t = wsScreenStream.getVideoTracks()[0];
+  return !!(t && t.readyState === 'live');
+}
+async function wsRequestScreenShare(){
+  if(wsParentSession) return false;
+  if(wsScreenActive()) return true;
+  wsStopScreenShare();
+  try{
+    if(!navigator.mediaDevices || !navigator.mediaDevices.getDisplayMedia) return false;
+    const stream = await navigator.mediaDevices.getDisplayMedia({ video: { displaySurface: 'monitor' }, audio: false });
+    const track = stream.getVideoTracks()[0];
+    if(!track){ stream.getTracks().forEach(t=>t.stop()); return false; }
+    const settings = (track.getSettings ? track.getSettings() : {}) || {};
+    if(settings.displaySurface && settings.displaySurface !== 'monitor'){
+      stream.getTracks().forEach(t=>t.stop());
+      showToast('Choose Entire Screen so the whole screen is monitored.');
+      return false;
+    }
+    wsScreenStream = stream;
+    wsScreenLostAt = 0;
+    track.addEventListener('ended', ()=>{ if(wsScreenStream === stream) wsScreenLost(); });
+    return true;
+  }catch(e){ wsScreenStream = null; return false; }
+}
+function wsStopScreenShare(){
+  const stream = wsScreenStream;
+  wsScreenStream = null;
+  if(stream){ try{ stream.getTracks().forEach(t=>t.stop()); }catch(e){} }
+}
+function wsScreenLost(){
+  if(wsScreenLostAt) return;
+  const lost = [];
+  const ov = document.getElementById('worksheetOverlay');
+  if(ov && ov.classList.contains('open') && wsActiveStudent && worksheetCache[wsActiveStudent]){
+    lost.push({ kind: 'worksheet', subject: (typeof currentWorksheetCtx !== 'undefined' && currentWorksheetCtx) ? currentWorksheetCtx.subject : '', studentId: wsActiveStudent });
+  }
+  if(typeof activeTestStudentId !== 'undefined' && activeTestStudentId && testCache[activeTestStudentId]){
+    lost.push({ kind: 'test', subject: 'test', studentId: activeTestStudentId });
+  }
+  wsLiveEndSession('screen-lost');
+  wsStopScreenShare();
+  if(!lost.length) return;
+  wsScreenLostAt = Date.now();
+  wsShowScreenLockOverlay(lost);
+}
+function wsShowScreenLockOverlay(lost){
+  const old = document.getElementById('screenLockOverlay');
+  if(old) old.remove();
+  const names = lost.map(x=> x.kind === 'test' ? 'Friday test' : 'worksheet').join(' and ');
+  const div = document.createElement('div');
+  div.id = 'screenLockOverlay';
+  div.style.cssText = 'position:fixed;inset:0;z-index:9999;background:rgba(20,28,46,.92);display:flex;align-items:center;justify-content:center;padding:20px;';
+  div.innerHTML = '<div style="max-width:420px;background:#fff;border-radius:12px;padding:24px;text-align:center;">'
+    + '<div style="font-size:40px;">\uD83D\uDDA5\uFE0F</div>'
+    + '<h3 style="margin:8px 0;">Screen sharing stopped</h3>'
+    + '<p style="font-size:14.5px;line-height:1.6;">Your ' + esc(names) + ' is paused because the entire screen is no longer shared. Tap Restore screen sharing and choose Entire Screen to keep working. Nothing you already did is lost.</p>'
+    + '<button type="button" class="btn-warmup" id="screenLockRestoreBtn" style="margin-top:8px;">Restore screen sharing</button>'
+    + '<div style="margin-top:10px;"><button type="button" class="btn btn-ghost" id="screenLockCloseBtn">Close sheet</button></div>'
+    + '<p id="screenLockMsg" style="font-size:13px;color:var(--ink-soft);min-height:18px;margin:12px 0 0;"></p>'
+    + '</div>';
+  document.body.appendChild(div);
+  document.getElementById('screenLockRestoreBtn').addEventListener('click', ()=> wsScreenLockRestore(lost));
+  document.getElementById('screenLockCloseBtn').addEventListener('click', ()=>{
+    wsHideScreenLockOverlay();
+    try{ closeAllModals(true); }catch(e){}
+  });
+}
+function wsHideScreenLockOverlay(){
+  const d = document.getElementById('screenLockOverlay');
+  if(d) d.remove();
+  wsScreenLostAt = 0;
+}
+async function wsScreenLockRestore(lost){
+  const btn = document.getElementById('screenLockRestoreBtn');
+  const msg = document.getElementById('screenLockMsg');
+  if(btn){ btn.disabled = true; btn.textContent = 'Waiting for screen share…'; }
+  if(msg) msg.textContent = '';
+  const ok = await wsRequestScreenShare();
+  if(!ok){
+    if(btn){ btn.disabled = false; btn.textContent = 'Restore screen sharing'; }
+    if(msg) msg.textContent = 'Screen sharing is still off. Choose Entire Screen and try again.';
+    return;
+  }
+  wsHideScreenLockOverlay();
+  lost.forEach(x=>{ wsLiveStartSession(x.studentId, x.kind, x.subject); });
 }
 // Closing a worksheet must not kill a Friday test session that is still on
 // the board: if the test monitor box is live, the camera keeps running and
@@ -6899,6 +7114,14 @@ async function wsCameraLockRestore(){
     if(msg) msg.textContent = 'The camera is on but the picture is still black. Uncover the lens and try again.';
     return;
   }
+  if(!wsScreenActive()){
+    const screenOk = await wsRequestScreenShare();
+    if(!screenOk){
+      if(btn){ btn.disabled = false; btn.textContent = 'Restore camera'; }
+      if(msg) msg.textContent = 'The camera is back. Now choose Entire Screen to keep working.';
+      return;
+    }
+  }
   wsHideCameraLockOverlay();
   lost.forEach(s=>{ wsLiveStartSession(s.studentId, s.kind, s.subject); });
   wsCameraWatchStart();
@@ -6965,16 +7188,63 @@ function wsShowCameraLocked(studentId, subject, wd, forceDayNum){
   });
   document.getElementById('gateCameraCloseBtn').addEventListener('click', ()=>{ closeAllModals(); });
 }
+function wsScreenLockedHTML(retryId, withClose){
+  return `<div class="card" style="max-width:560px;margin:8px auto;padding:20px;text-align:center;">
+    <div style="font-size:26px;" aria-hidden="true">\uD83D\uDDA5\uFE0F</div>
+    <h3 style="margin:6px 0 10px;">Entire screen sharing is required</h3>
+    <div style="font-size:14.5px;line-height:1.6;">
+      <p style="margin:0 0 8px;">This stays locked until the entire screen is shared for monitoring, with the camera on.</p>
+      <p style="margin:0;">Tap Share entire screen, then choose <strong>Entire Screen</strong> in the browser picker. Sharing one window or one tab will not unlock this.</p>
+    </div>
+    <div style="margin-top:16px;display:flex;gap:10px;justify-content:center;">
+      <button type="button" class="btn-warmup" id="${retryId}">Share entire screen</button>
+      ${withClose ? '<button type="button" class="btn btn-ghost" id="gateScreenCloseBtn">Close</button>' : ''}
+    </div>
+  </div>`;
+}
+function wsShowScreenLocked(studentId, subject, wd, forceDayNum){
+  const gateEl = document.getElementById('worksheetGate');
+  const cols = document.querySelector('#worksheetOverlay .ws-cols');
+  const util = document.getElementById('wsUtilBar');
+  if(!gateEl) return;
+  if(cols) cols.style.display = 'none';
+  if(util) util.style.display = 'none';
+  gateEl.style.display = 'block';
+  gateEl.innerHTML = wsScreenLockedHTML('gateScreenRetryBtn', true);
+  document.getElementById('gateScreenRetryBtn').addEventListener('click', async ()=>{
+    const ok = await wsRequestScreenShare();
+    if(!ok){ showToast('Screen sharing is still off. Choose Entire Screen.'); return; }
+    applyWorksheetGate(studentId, subject, wd, forceDayNum);
+  });
+  document.getElementById('gateScreenCloseBtn').addEventListener('click', ()=>{ closeAllModals(); });
+}
 // Friday test form camera gate: the student board form only unlocks with the
 // camera on. The parent Grade Tests screen never calls this, so grading is
 // untouched. On denial the form is replaced by the locked card; Try again
 // re-renders the form from the saved test entry.
+async function wsGateTestScreen(formArea, studentId){
+  if(wsScreenActive()){ wsShowMonitorBox('test', formArea); return true; }
+  formArea.innerHTML = wsScreenLockedHTML('testScreenRetryBtn', false);
+  document.getElementById('testScreenRetryBtn').addEventListener('click', async ()=>{
+    const ok = await wsRequestScreenShare();
+    if(!ok){ showToast('Screen sharing is still off. Choose Entire Screen.'); return; }
+    const student = state.students.find(s=>s.id===studentId);
+    const entry = testCache[studentId];
+    if(!student || !entry) return;
+    formArea.innerHTML = renderTestFormHTML(student, entry);
+    wireTestFormInputs(formArea, studentId);
+    wireAutoGrow(formArea);
+    wsShowMonitorBox('test', formArea);
+    wsLiveStartSession(studentId, 'test', 'test');
+  });
+  return false;
+}
 async function wsGateTestCamera(formArea, studentId){
   try{
     if(wsParentSession) return;
-    if(wsCameraStream){ wsShowMonitorBox('test', formArea); return; }
+    if(wsCameraStream){ await wsGateTestScreen(formArea, studentId); return; }
     const ok = await wsRequestCamera();
-    if(ok){ wsShowMonitorBox('test', formArea); return; }
+    if(ok){ await wsGateTestScreen(formArea, studentId); return; }
     formArea.innerHTML = wsCameraLockedHTML('testCameraRetryBtn', false);
     document.getElementById('testCameraRetryBtn').addEventListener('click', async ()=>{
       const ok2 = await wsRequestCamera();
@@ -6985,8 +7255,8 @@ async function wsGateTestCamera(formArea, studentId){
       formArea.innerHTML = renderTestFormHTML(student, entry);
       wireTestFormInputs(formArea, studentId);
       wireAutoGrow(formArea);
-      wsShowMonitorBox('test', formArea);
-      wsLiveStartSession(studentId, 'test', 'test');
+      const screenOk = await wsGateTestScreen(formArea, studentId);
+      if(screenOk) wsLiveStartSession(studentId, 'test', 'test');
     });
   } finally {
     formArea.style.visibility = '';
@@ -7400,6 +7670,7 @@ async function wsLiveOfferTo(parentId){
     const pc = new RTCPeerConnection({ iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] });
     wsLivePCs[parentId] = pc;
     wsCameraStream.getVideoTracks().forEach(t=>{ try{ pc.addTrack(t, wsCameraStream); }catch(e){} });
+    if(wsScreenStream) wsScreenStream.getVideoTracks().forEach(t=>{ try{ pc.addTrack(t, wsScreenStream); }catch(e){} });
     pc.onicecandidate = (e)=>{ if(e.candidate) wsLiveSend({ type: 'ice', to: parentId, from: wsLiveDeviceId, candidate: e.candidate.toJSON() }); };
     pc.onconnectionstatechange = ()=>{ if(pc.connectionState === 'failed' || pc.connectionState === 'closed'){ try{ pc.close(); }catch(e){} if(wsLivePCs[parentId] === pc) delete wsLivePCs[parentId]; } };
     const offer = await pc.createOffer();
@@ -7553,7 +7824,7 @@ function liveViewSkeletonHTML(s){
 function liveViewFullCardHTML(s){
   return '<div class="live-card" data-live-student="' + s.id + '">'
     + '<div class="live-card-head"><strong>' + esc(liveStudentName(s.id)) + '</strong> <span class="live-status">Live</span></div>'
-    + '<video class="live-video" autoplay muted playsinline></video>'
+    + '<div class="live-stage" style="position:relative;background:#000;border-radius:8px;overflow:hidden;"><video class="live-screen-video" autoplay muted playsinline style="width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#000;"></video><video class="live-video" autoplay muted playsinline style="position:absolute;right:8px;bottom:8px;width:28%;max-width:180px;border:2px solid #fff;border-radius:8px;object-fit:cover;background:#000;"></video></div>'
     + '<img class="live-img" style="display:none;">'
     + '<div class="live-shot-time"></div>'
     + '<div class="live-progress"></div>'
@@ -7616,7 +7887,9 @@ async function liveViewOnMessage(p){
     if(card){
       const v = card.querySelector('.live-video');
       if(v){ try{ v.srcObject = null; }catch(e){} }
-      liveViewSetStatus(p.studentId, p.reason === 'camera-lost' ? 'Camera blocked — sheet paused' : 'Session ended');
+      const sv = card.querySelector('.live-screen-video');
+      if(sv){ try{ sv.srcObject = null; }catch(e){} }
+      liveViewSetStatus(p.studentId, p.reason === 'camera-lost' ? 'Camera blocked — sheet paused' : p.reason === 'screen-lost' ? 'Screen sharing stopped — sheet paused' : 'Session ended');
       const prog = card.querySelector('.live-progress');
       if(prog) prog.textContent = '';
       const tl = card.querySelector('.live-typing');
@@ -7653,9 +7926,15 @@ async function liveViewOnOffer(p){
       }
     };
     pc.ontrack = (e)=>{
-      const v = document.querySelector('[data-live-student="' + p.studentId + '"] .live-video');
-      if(v && e.streams[0]){ try{ v.srcObject = e.streams[0]; v.play().catch(()=>{}); }catch(err){} }
-      liveViewSetStatus(p.studentId, 'Camera live');
+      const card2 = document.querySelector('[data-live-student="' + p.studentId + '"]');
+      if(!card2 || !e.track) return;
+      const rec = liveViewPCs[p.from] || {};
+      rec.videoCount = (rec.videoCount || 0) + 1;
+      liveViewPCs[p.from] = rec;
+      const isScreen = rec.videoCount > 1;
+      const v = card2.querySelector(isScreen ? '.live-screen-video' : '.live-video');
+      if(v){ try{ v.srcObject = new MediaStream([e.track]); v.play().catch(()=>{}); }catch(err){} }
+      liveViewSetStatus(p.studentId, isScreen ? 'Screen + camera live' : 'Camera live');
     };
     await pc.setRemoteDescription(new RTCSessionDescription(p.sdp));
     const answer = await pc.createAnswer();
@@ -7720,6 +7999,7 @@ async function applyWorksheetGate(studentId, subject, wd, forceDayNum){
       const ok = await wsRequestCamera();
       if(!ok){ wsShowCameraLocked(studentId, subject, wd, forceDayNum); return; }
     }
+    if(!wsScreenActive()){ wsShowScreenLocked(studentId, subject, wd, forceDayNum); return; }
     gateEl.style.display = 'none'; gateEl.innerHTML = '';
     if(cols) cols.style.display = '';
     if(util) util.style.display = 'block';
@@ -7739,6 +8019,7 @@ async function applyWorksheetGate(studentId, subject, wd, forceDayNum){
       const ok = await wsRequestCamera();
       if(!ok){ wsShowCameraLocked(studentId, subject, wd, forceDayNum); return; }
     }
+    if(!wsScreenActive()){ wsShowScreenLocked(studentId, subject, wd, forceDayNum); return; }
     gateEl.style.display = 'none'; gateEl.innerHTML = '';
     if(cols) cols.style.display = '';
     if(util) util.style.display = 'block';
@@ -7757,7 +8038,7 @@ async function applyWorksheetGate(studentId, subject, wd, forceDayNum){
         <p style="margin:0 0 8px;">Cut, copy, and paste are <strong>turned off</strong> in this worksheet.</p>
         <p style="margin:0 0 8px;">Anything you type <strong>cannot be copy and pasted</strong> from the reading, a website, or anywhere else. If words did not come from your own typing, you will have to delete them and <strong>retype them in your own words</strong>.</p>
         <p style="margin:0 0 8px;">Your answers must be your own original work.</p>
-        <p style="margin:0;">This session is <strong>monitored</strong>: your camera must stay <strong>on</strong> for the whole worksheet. If the camera is blocked or turns off, the worksheet stays locked.</p>
+        <p style="margin:0;">This session is <strong>monitored</strong>: your camera must stay <strong>on</strong> and your entire screen must stay <strong>shared</strong> for the whole worksheet. If the camera is blocked or screen sharing stops, the worksheet stays locked.</p>
       </div>
       <div style="text-align:center;margin-top:16px;">
         <button type="button" class="btn-warmup" id="gateUnderstandBtn">I understand</button>
@@ -8638,7 +8919,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261116b';
+const APP_VERSION = '20261129a';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
@@ -8783,6 +9064,7 @@ function bootApp(){
     const timeout = new Promise((_, reject)=> setTimeout(()=>reject(new Error('load timeout')), 45000));
     try{
       await Promise.race([loadAndRender(), timeout]);
+      outboxSyncAll();
     }catch(e){
       console.error('initial load failed', e);
       const errMsg = e && e.message ? e.message : String(e);
