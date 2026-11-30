@@ -2894,6 +2894,48 @@ async function renderBoardInner(){
     spanishTestCardHTML = '<div class="card" style="margin-bottom:16px;"><div class="word-badge">Spanish · Week 1 Speaking Test</div><p style="font-size:14px;line-height:1.5;margin-top:8px;">Recorded introduction, four surprise questions heard in English and answered in Spanish, and a numbers listening check. Submitted tests are graded automatically.</p>' + spRows.join('') + '</div>';
   }
 
+  let fridayTodoHTML = '';
+  if(isTestDay){
+    const readingTopic = (c.subjects && c.subjects.reading) || '30 mins';
+    const fridayTestStatus = (s)=>{
+      const gb = (state.gradebook || {})[s.id];
+      const entries = gb && gb.entries ? Object.values(gb.entries) : [];
+      if(entries.some(e=>e.date===state.dateStr && e.source==='friday-review')) return { label:'Done', done:true };
+      const entry = testCache[s.id];
+      if(entry && entry.test && entry.answers){
+        const a = entry.answers, t = entry.test;
+        const filled = (v)=>(v || '').toString().trim() !== '';
+        const arrDone = (arr,total)=> total===0 || (arr || []).slice(0,total).every(filled);
+        const done = arrDone(a.vocab,(t.vocab || []).length)
+          && arrDone(a.financialLit,(t.financialLit || []).length)
+          && arrDone(a.statesCapitals,(t.statesCapitals || []).length)
+          && ['currentEvent','history','science','scenario'].every(k=>filled(a[k]));
+        if(done) return { label:'Done', done:true };
+        const any = [].concat(a.vocab || [], a.financialLit || [], a.statesCapitals || [], [a.currentEvent,a.history,a.science,a.scenario]).some(filled);
+        if(any) return { label:'In progress', done:false };
+      }
+      return { label:'To do', done:false };
+    };
+    const todoRows = boardStudents.map(s=>{
+      const checks = state.checks[s.id] || {};
+      const readingChecked = !!checks.reading;
+      const readingExcluded = (s.excludedSubjects || []).includes('Reading');
+      const testStatus = fridayTestStatus(s);
+      return `<div style="border:1.5px solid var(--line-light);border-radius:10px;padding:10px 12px;margin-top:8px;">
+        <div style="font-family:'Oswald',sans-serif;font-weight:700;font-size:15px;margin-bottom:4px;">${esc(firstName(s.name))}</div>
+        <div class="info-line" style="align-items:center;">
+          <span>Complete Friday test</span>
+          <span style="font-weight:700;color:${testStatus.done ? 'var(--green)' : 'var(--ink-soft)'};">${testStatus.done ? '✓ Done' : esc(testStatus.label)}</span>
+        </div>
+        ${readingExcluded ? '' : `<div class="info-line" style="align-items:center;">
+          <span>Reading <span style="color:var(--ink-soft);font-size:12.5px;">${esc(readingTopic)}</span></span>
+          <div class="check ${readingChecked?'checked':''}" data-student="${s.id}" data-subj="reading">${readingChecked?'✓':''}</div>
+        </div>`}
+      </div>`;
+    }).join('');
+    fridayTodoHTML = `<div class="card" style="margin-bottom:16px;"><div class="word-badge">Friday Todo List</div><p style="font-size:14px;line-height:1.5;margin-top:8px;">Finish your Friday test, then read for 30 minutes.</p>${todoRows}</div>`;
+  }
+
   // Friday self-test card: when the week's unit started mid-week (fewer than
   // 4 lesson days before Friday), its day4 self test hasn't had a day yet —
   // offer it here so the unit still closes out properly.
@@ -3167,7 +3209,7 @@ async function renderBoardInner(){
 
     <section class="qtr">
       <div class="qtr-head"><div class="qtr-tag">Q2</div><h2 class="qtr-title">${isTestDay ? 'Weekly Test' + (unitTest ? ' · Unit Test' : '') : 'Life Skills & Drills'}</h2><div class="qtr-hint">${isTestDay ? 'Answers autosave as you go' : `Subjects & lessons below<button type="button" class="collapse-all-btn" id="collapseAllBtn" aria-expanded="false">Collapse all</button>`}</div></div>
-      ${isTestDay ? (selfTestCardHTML + testSectionHTML + spanishTestCardHTML) : `
+      ${isTestDay ? (fridayTodoHTML + selfTestCardHTML + testSectionHTML + spanishTestCardHTML) : `
       ${(currentEventHTML && financialLitHTML) ? `<div class="devo-grid" style="margin-bottom:16px;">${currentEventHTML}${financialLitHTML}</div>`
         : (currentEventHTML || financialLitHTML) ? `<div style="margin-bottom:16px;">${currentEventHTML || financialLitHTML}</div>` : ''}
       ${rwsHTML ? `<div style="margin-bottom:16px;">${rwsHTML}</div>` : ''}
@@ -10092,7 +10134,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130m';
+const APP_VERSION = '20261130n';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
