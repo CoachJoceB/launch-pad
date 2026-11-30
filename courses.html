@@ -668,10 +668,10 @@ async function ensureMathPrepCourse(){
     dueDate: new Date(item.date + 'T12:00:00').toISOString(),
     explicitDay: null,
     done: !!doneByTitle[item.title],
-    notes: item.kind === 'Video' ? 'Watch this video first, then complete the lesson below it.' : item.kind + ' before Jan 13. Complete the Khan lesson, then write one plain-English sentence explaining the result.',
+    notes: item.kind === 'Video' ? 'Watch this video first, then complete the lesson below it.' : '',
     url: item.url
   }));
-  const sig = (list)=> JSON.stringify(list.map(t=>[t.title, t.url || '', t.dueDate]));
+  const sig = (list)=> JSON.stringify(list.map(t=>[t.title, t.url || '', t.dueDate, t.notes || '']));
   tasksByCourse[course.id] = rebuilt;
   if(isNew) await saveCourses();
   if(isNew || sig(existing) !== sig(rebuilt)) await saveTasks(course.id);
