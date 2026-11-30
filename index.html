@@ -6996,6 +6996,14 @@ function wsScreenLost(){
   wsScreenLostSessions = lost;
   wsShowScreenLockOverlay(lost);
 }
+function wsMonitoringLockOpen(){
+  return !!(document.getElementById('screenLockOverlay') || document.getElementById('cameraLockOverlay') || document.getElementById('screenRequestOverlay'));
+}
+function wsPauseIdleForMonitoringLock(){
+  try{ idleClear(); }catch(e){}
+  const io = document.getElementById('idleOverlay');
+  if(io) io.classList.remove('open');
+}
 function wsShowScreenLockOverlay(lost){
   const old = document.getElementById('screenLockOverlay');
   if(old) old.remove();
@@ -7012,6 +7020,7 @@ function wsShowScreenLockOverlay(lost){
     + '<p id="screenLockMsg" style="font-size:13px;color:var(--ink-soft);min-height:18px;margin:12px 0 0;"></p>'
     + '</div>';
   document.body.appendChild(div);
+  wsPauseIdleForMonitoringLock();
   document.getElementById('screenLockRestoreBtn').addEventListener('click', ()=> wsScreenLockRestore(lost));
   document.getElementById('screenLockCloseBtn').addEventListener('click', ()=>{ wsReturnToNamePicker(); });
 }
@@ -7020,6 +7029,7 @@ function wsHideScreenLockOverlay(){
   if(d) d.remove();
   wsScreenLostAt = 0;
   wsScreenLostSessions = null;
+  if(!wsMonitoringLockOpen()){ try{ idleReset(); }catch(e){} }
 }
 async function wsScreenLockRestore(lost){
   const btn = document.getElementById('screenLockRestoreBtn');
@@ -7181,6 +7191,7 @@ function wsShowCameraLockOverlay(){
     + '<p id="cameraLockMsg" style="font-size:13px;color:var(--ink-soft);min-height:18px;margin:12px 0 0;"></p>'
     + '</div>';
   document.body.appendChild(div);
+  wsPauseIdleForMonitoringLock();
   document.getElementById('cameraLockRestoreBtn').addEventListener('click', wsCameraLockRestore);
   document.getElementById('cameraLockCloseBtn').addEventListener('click', ()=>{ wsReturnToNamePicker(); });
 }
@@ -7189,6 +7200,7 @@ function wsHideCameraLockOverlay(){
   if(d) d.remove();
   wsCameraLostSessions = null;
   wsCameraLostAt = 0;
+  if(!wsMonitoringLockOpen()){ try{ idleReset(); }catch(e){} }
 }
 async function wsCameraLockRestore(){
   const btn = document.getElementById('cameraLockRestoreBtn');
@@ -7647,6 +7659,7 @@ function idleClear(){
 function idleReset(){
   idleClear();
   try{ if(!isUnlocked()) return; }catch(e){ return; }
+  if(wsMonitoringLockOpen()) return;
   const lv = document.getElementById('liveViewOverlay');
   if(lv && lv.classList.contains('open')) return;
   idleTimer = setTimeout(idleWarn, idleMs);
@@ -7655,6 +7668,7 @@ function idleWarn(){
   const overlay = document.getElementById('idleOverlay');
   const cd = document.getElementById('idleCountdown');
   if(!overlay) return;
+  if(wsMonitoringLockOpen()){ idleClear(); overlay.classList.remove('open'); return; }
   overlay.classList.add('open');
   idleDeadline = Date.now() + idleWarnMs;
   const tick = ()=>{
@@ -7675,6 +7689,7 @@ async function idleLock(){
   const overlay = document.getElementById('idleOverlay');
   if(overlay) overlay.classList.remove('open');
   idleClear();
+  if(wsMonitoringLockOpen()) return;
   await wsFlushAllWork();
   destroyBoardPlayers();
   try{ closeAllModals(true); }catch(e){}
@@ -7865,7 +7880,7 @@ async function wsLiveOfferTo(parentId){
     pc.onconnectionstatechange = ()=>{ if(pc.connectionState === 'failed' || pc.connectionState === 'closed'){ try{ pc.close(); }catch(e){} if(wsLivePCs[parentId] === pc) delete wsLivePCs[parentId]; } };
     const offer = await pc.createOffer();
     await pc.setLocalDescription(offer);
-    wsLiveSend({ type: 'offer', to: parentId, from: wsLiveDeviceId, studentId: wsLiveSession.studentId, sdp: pc.localDescription });
+    wsLiveSend({ type: 'offer', to: parentId, from: wsLiveDeviceId, studentId: wsLiveSession.studentId, kind: wsLiveSession.kind, subject: wsLiveSession.subject, dateStr: wsLiveSession.dateStr, sdp: pc.localDescription });
   }catch(e){}
 }
 /* A parent can request screen sharing from the Live view. The browser
@@ -7891,6 +7906,7 @@ function wsShowScreenRequestPrompt(){
     + '<p id="screenRequestMsg" style="font-size:13px;color:var(--ink-soft);min-height:18px;margin:12px 0 0;"></p>'
     + '</div>';
   document.body.appendChild(div);
+  wsPauseIdleForMonitoringLock();
   document.getElementById('screenRequestShareBtn').addEventListener('click', async ()=>{
     const btn = document.getElementById('screenRequestShareBtn');
     const msg = document.getElementById('screenRequestMsg');
@@ -7916,6 +7932,7 @@ function wsShowScreenRequestPrompt(){
       return;
     }
     div.remove();
+    if(!wsMonitoringLockOpen()){ try{ idleReset(); }catch(e){} }
     const lost = wsScreenLostSessions;
     if(lost && lost.length){
       wsHideScreenLockOverlay();
@@ -7930,8 +7947,15 @@ function wsShowScreenRequestPrompt(){
 function wsLiveOnMessage(p){
   if(!p || p.from === wsLiveDeviceId) return;
   if(p.type === 'parent-alive' && p.parentId){
+    const wasKnown = !!wsLiveParents[p.parentId];
     wsLiveParents[p.parentId] = Date.now();
-    if(wsLiveSession && wsCameraStream) wsLiveOfferTo(p.parentId);
+    if(sessionStudentId && !wsParentSession){
+      wsLiveSend({ type: 'device', from: wsLiveDeviceId, studentId: sessionStudentId, monitoring: !!(wsCameraStream && wsScreenActive()), locked: wsMonitoringLockOpen() });
+    }
+    if(wsLiveSession && wsCameraStream){
+      if(!wasKnown || !wsLivePCs[p.parentId]) wsLiveSend({ type: 'session', from: wsLiveDeviceId, studentId: wsLiveSession.studentId, kind: wsLiveSession.kind, subject: wsLiveSession.subject, dateStr: wsLiveSession.dateStr });
+      wsLiveOfferTo(p.parentId);
+    }
   } else if(p.type === 'parent-bye' && p.parentId){
     delete wsLiveParents[p.parentId];
     const pc = wsLivePCs[p.parentId];
@@ -8084,7 +8108,8 @@ function liveViewFullCardHTML(s){
 }
 function liveViewRequestScreen(studentId){
   const sess = liveViewSessions[studentId];
-  const deviceId = (sess && sess.deviceId) || liveViewLastDevice[studentId];
+  const pcDeviceId = Object.keys(liveViewPCs).find(id=> liveViewPCs[id] && liveViewPCs[id].studentId === studentId);
+  const deviceId = (sess && sess.deviceId) || liveViewLastDevice[studentId] || pcDeviceId;
   if(!deviceId){ liveViewSetStatus(studentId, 'No student device yet'); return; }
   liveViewSend({ type: 'request-screen', to: deviceId, from: liveViewParentId, studentId });
   liveViewSetStatus(studentId, 'Screen share requested\u2026');
@@ -8165,6 +8190,10 @@ async function liveViewOnMessage(p){
       if(tl) tl.remove();
     }
     delete liveViewTyping[p.studentId];
+  } else if(p.type === 'device' && p.studentId && p.from){
+    liveViewLastDevice[p.studentId] = p.from;
+    liveViewEnsureCard(p.studentId);
+    if(!liveViewSessions[p.studentId]) liveViewSetStatus(p.studentId, p.locked ? 'Screen sharing stopped. Sheet paused' : p.monitoring ? 'Live' : 'No session');
   } else if(p.type === 'snapshot'){
     const card = liveViewEnsureCard(p.studentId);
     if(!card) return;
@@ -8173,6 +8202,11 @@ async function liveViewOnMessage(p){
     const t = card.querySelector('.live-shot-time');
     if(t) t.textContent = 'Worksheet snapshot ' + new Date(p.ts).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', second: '2-digit' });
   } else if(p.type === 'offer' && p.to === liveViewParentId){
+    if(p.studentId && p.from){
+      liveViewLastDevice[p.studentId] = p.from;
+      const prev = liveViewSessions[p.studentId] || {};
+      liveViewSessions[p.studentId] = { kind: p.kind || prev.kind || 'board', subject: p.subject || prev.subject || 'board', dateStr: p.dateStr || prev.dateStr || state.dateStr, deviceId: p.from };
+    }
     liveViewOnOffer(p);
   } else if(p.type === 'ice' && p.to === liveViewParentId){
     const rec = liveViewPCs[p.from];
@@ -9205,7 +9239,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129d';
+const APP_VERSION = '20261129e';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
