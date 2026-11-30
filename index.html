@@ -4516,6 +4516,14 @@ async function recordGrade(studentId, entry){
     if(prev && prev.pct === pct && !!prev.override === !!entry.override) return; // unchanged: skip the write
     gb.entries[key] = { date: entry.date, subject: entry.subject, label: entry.label || '', pct: pct, source: entry.source, ts: Date.now() };
     if(entry.override) gb.entries[key].override = true;
+    if(isSaveProtected(gradebookKey(studentId))){
+      const heal = await storageGetStrict(gradebookKey(studentId));
+      if(heal.ok){
+        guardGoodLoad(gradebookKey(studentId));
+        const cloudEntries = (heal.value && heal.value.entries) || {};
+        gb.entries = Object.assign({}, cloudEntries, gb.entries);
+      }
+    }
     await storageSet(gradebookKey(studentId), gb);
   } catch(e){ console.warn('recordGrade failed', e); }
 }
@@ -6933,9 +6941,28 @@ function buildFullDayHTML(dateObj, content, checks, weekWords, wsResponses, ceRe
 
 // Gradebook tab in the Planner: every student's subject averages, GPA,
 // and most recent grades, all computed live from the gradebook records.
-function renderGradebookTab(){
+async function renderGradebookTab(){
   const host = document.getElementById('gradebookDays');
   if(!host) return;
+  // Math is graded from the score typed at check-off. Days where Math was
+  // checked with no score entered have no grade; surface them for entry.
+  const missingMath = {};
+  try {
+    const checkKeys = await storageList('day-checks:');
+    for(const k of checkKeys){
+      const m = k.match(/^day-checks:(\d{4}-\d{2}-\d{2})$/);
+      if(!m) continue;
+      const cRes = await storageGetStrict(k);
+      const checks = (cRes.ok && cRes.value) || {};
+      for(const s of (state.students || [])){
+        if(checks[s.id] && checks[s.id].math){
+          const gb = (state.gradebook || {})[s.id];
+          const has = gb && gb.entries && Object.values(gb.entries).some(en=> en.date === m[1] && en.subject === 'math');
+          if(!has) (missingMath[s.id] = missingMath[s.id] || []).push(m[1]);
+        }
+      }
+    }
+  } catch(e) {}
   const fmtDate = (dstr)=>{
     const parts = (dstr || '').split('-').map(Number);
     if(parts.length !== 3) return dstr || '';
@@ -6945,18 +6972,21 @@ function renderGradebookTab(){
     const gb = (state.gradebook || {})[s.id];
     const entries = gb && gb.entries ? Object.values(gb.entries).sort((a,b)=> (b.date||'').localeCompare(a.date||'') || ((b.ts||0)-(a.ts||0))) : [];
     const recent = entries.slice(0, 8).map(en=>'<div class="info-line"><span>' + fmtDate(en.date) + ' \u00B7 ' + esc(GRADE_SUBJECT_LABELS[en.subject]||en.subject) + (en.label ? ' \u00B7 ' + esc(en.label) : '') + (en.override ? ' \u00B7 Parent override' : '') + '</span><span><strong>' + en.pct + '%</strong> <button type="button" class="btn btn-ghost" data-gb-edit="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;margin-left:6px;">Edit</button></span></div>').join('');
+    const missing = (missingMath[s.id] || []).sort().reverse().map(dstr=>'<div class="info-line"><span>' + fmtDate(dstr) + ' \u00B7 Math checked, no score entered</span><span><button type="button" class="btn btn-ghost" data-math-add="' + s.id + '" data-math-date="' + dstr + '" style="font-size:11.5px;padding:3px 9px;">Add score</button></span></div>').join('');
     const below80 = entries.filter(en=> en.pct < 80).sort((a,b)=> a.pct - b.pct || (b.date||'').localeCompare(a.date||'')).map(en=>'<div class="info-line"><span>' + fmtDate(en.date) + ' \u00B7 ' + esc(GRADE_SUBJECT_LABELS[en.subject]||en.subject) + (en.label ? ' \u00B7 ' + esc(en.label) : '') + '</span><span><strong style="color:var(--orange);">' + en.pct + '%</strong> <button type="button" class="btn btn-ghost" data-gb-view="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;margin-left:6px;">View lesson</button> <button type="button" class="btn btn-ghost" data-gb-edit="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;">Edit</button></span></div>').join('');
     return '<div class="card" style="margin-bottom:12px;">'
       + '<div style="display:flex;justify-content:space-between;align-items:center;">'
       + '<div style="font-family:\'Oswald\',sans-serif;font-size:17px;font-weight:700;">' + esc(firstName(s.name)) + '</div>'
       + '<div class="grade-badge">' + esc(s.grade) + ' GRADE</div></div>'
       + '<div style="margin-top:8px;">' + gradesSectionHTML(s) + '</div>'
+      + (missing ? '<div class="mini-lbl" style="margin-top:10px;">Missing math scores</div>' + missing : '')
       + (below80 ? '<div class="mini-lbl" style="margin-top:10px;">Below 80</div>' + below80 : '')
       + (recent ? '<div class="mini-lbl" style="margin-top:10px;">Recent grades</div>' + recent : '')
       + '</div>';
   }).join('') || '<div class="archive-empty">No students yet.</div>';
   host.querySelectorAll('[data-gb-edit]').forEach(btn=>btn.addEventListener('click', ()=> openGradeOverrideModal(btn.dataset.gbEdit, btn.dataset.gbKey)));
   host.querySelectorAll('[data-gb-view]').forEach(btn=>btn.addEventListener('click', ()=> viewGradeEntry(btn.dataset.gbView, btn.dataset.gbKey)));
+  host.querySelectorAll('[data-math-add]').forEach(btn=>btn.addEventListener('click', ()=> openMathScoreModal(btn.dataset.mathAdd, btn.dataset.mathDate)));
   const refreshBtn = host.querySelector('#gbRefreshBtn');
   if(refreshBtn) refreshBtn.addEventListener('click', async ()=>{
     refreshBtn.disabled = true;
@@ -6968,6 +6998,30 @@ function renderGradebookTab(){
     renderGradebookTab();
     showToast('Grades refreshed.');
   });
+}
+async function openMathScoreModal(studentId, dateStr){
+  const student = state.students.find(s=>s.id===studentId);
+  const overlay = document.createElement('div');
+  overlay.className = 'modal-overlay open';
+  overlay.innerHTML = '<div class="modal" style="max-width:420px;">'
+    + '<h3 style="margin-top:0;">Math score</h3>'
+    + '<p style="font-size:13.5px;color:var(--ink-soft);">Enter ' + esc(firstName(student ? student.name : '')) + '\u2019s math score for ' + esc(dateStr) + ' from the math site.</p>'
+    + '<label>Score (percent)</label>'
+    + '<input type="number" id="mathAddInput" min="0" max="100" step="1" inputmode="numeric" placeholder="0\u2013100" style="width:100%;padding:10px;border:1.5px solid var(--line-light);border-radius:8px;font-family:\'Oswald\',sans-serif;font-size:16px;">'
+    + '<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;">'
+    + '<button type="button" class="btn btn-primary" id="mathAddSave">Save score</button>'
+    + '<button type="button" class="btn btn-ghost" id="mathAddCancel">Cancel</button>'
+    + '</div></div>';
+  document.body.appendChild(overlay);
+  overlay.querySelector('#mathAddSave').addEventListener('click', async ()=>{
+    const v = parseFloat(overlay.querySelector('#mathAddInput').value);
+    if(isNaN(v)){ overlay.remove(); return; }
+    await recordGrade(studentId, { date: dateStr, subject: 'math', label: 'Math (external site)', pct: Math.max(0, Math.min(100, Math.round(v))), source: 'math-manual' });
+    overlay.remove();
+    renderGradebookTab();
+    showToast('Math score saved.');
+  });
+  overlay.querySelector('#mathAddCancel').addEventListener('click', ()=> overlay.remove());
 }
 async function viewGradeEntry(studentId, key){
   const gb = await loadGradebook(studentId);
@@ -10566,7 +10620,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130s';
+const APP_VERSION = '20261130t';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
