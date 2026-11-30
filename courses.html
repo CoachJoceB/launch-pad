@@ -965,9 +965,12 @@ function renderSchedulePage(){
     return;
   }
 
-  const course0 = courses[0];
-  const weekDatesAll = getCourseWeekDates(course0);
   const now = todayStart();
+  const startedCourses = courses.filter(c=> startOfDay(new Date(c.startDate + 'T00:00:00')) <= now);
+  const scheduleCourse = startedCourses.length
+    ? startedCourses.slice().sort((a,b)=> new Date(b.startDate) - new Date(a.startDate))[0]
+    : courses.slice().sort((a,b)=> new Date(a.startDate) - new Date(b.startDate))[0];
+  const weekDatesAll = getCourseWeekDates(scheduleCourse);
   let currentIdx = weekDatesAll.findIndex(wd => now >= wd[0] && now <= wd[wd.length-1]);
   if(currentIdx === -1) currentIdx = (now < weekDatesAll[0][0]) ? 0 : 6;
 
@@ -1065,7 +1068,7 @@ function renderCourseDetail(id){
   let html = `<button class="link-btn" onclick="backToCourseList()">‹ All courses</button>`;
   html += `<div class="section-label">${escapeHtml(c.name)}</div>`;
   html += `<div class="card" style="padding:12px 14px;">
-      <div class="helper">${escapeHtml(c.code||'')} · 8-week SEU term starting ${fmtDate(new Date(c.startDate+'T00:00:00'))}, target finish by end of week 7</div>
+      <div class="helper">${c.id === 'math2023prep' ? 'Khan prep Nov 30, 2026 to Jan 13, 2027 · required lessons finish Dec 22' : `${escapeHtml(c.code||'')} · 8-week SEU term starting ${fmtDate(new Date(c.startDate+'T00:00:00'))}, target finish by end of week 7`}</div>
       <button class="link-btn" style="margin-top:8px;" onclick="openEditCourse('${c.id}')">Edit name / start date</button>
     </div>`;
 
