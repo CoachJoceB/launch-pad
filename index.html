@@ -6955,33 +6955,36 @@ function wsScreenSizeMatches(trackW, trackH, sc){
   const ratios = [1, sc.devicePixelRatio || 1, window.devicePixelRatio || 1];
   return ratios.some(r=> Math.abs(trackW - (sc.width || 0) * r) <= 2 && Math.abs(trackH - (sc.height || 0) * r) <= 2);
 }
-async function wsScreenFrameFingerprint(stream){
+async function wsScreenPairDiff(streamA, streamB){
+  const mk = (stream)=>{ const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.srcObject = stream; return v; };
+  const va = mk(streamA), vb = mk(streamB);
   try{
-    const video = document.createElement('video');
-    video.muted = true;
-    video.playsInline = true;
-    video.srcObject = stream;
-    await video.play();
-    for(let i = 0; i < 10 && (!video.videoWidth || !video.videoHeight || video.currentTime === 0); i++) await new Promise(r=>setTimeout(r, 100));
-    await new Promise(r=>setTimeout(r, 500));
-    if(!video.videoWidth || !video.videoHeight) return null;
-    const canvas = document.createElement('canvas');
-    canvas.width = 32; canvas.height = 18;
-    const ctx = canvas.getContext('2d', { willReadFrequently: true });
-    ctx.drawImage(video, 0, 0, 32, 18);
-    const data = ctx.getImageData(0, 0, 32, 18).data;
-    const fp = [];
-    for(let i = 0; i < data.length; i += 4) fp.push(Math.round((data[i] + data[i+1] + data[i+2]) / 3));
-    video.pause();
-    video.srcObject = null;
-    return fp;
-  }catch(e){ return null; }
-}
-function wsFingerprintDiff(a, b){
-  if(!a || !b || a.length !== b.length) return 999;
-  let total = 0;
-  for(let i = 0; i < a.length; i++) total += Math.abs(a[i] - b[i]);
-  return total / a.length;
+    await Promise.all([va.play(), vb.play()]);
+    for(let i = 0; i < 20 && (!va.videoWidth || !vb.videoWidth || va.currentTime === 0 || vb.currentTime === 0); i++) await new Promise(r=>setTimeout(r, 100));
+    if(!va.videoWidth || !vb.videoWidth) return { mean: 999, close: 0 };
+    await new Promise(r=>setTimeout(r, 300));
+    const ca = document.createElement('canvas'); ca.width = 48; ca.height = 27;
+    const cb = document.createElement('canvas'); cb.width = 48; cb.height = 27;
+    const xa = ca.getContext('2d', { willReadFrequently: true }), xb = cb.getContext('2d', { willReadFrequently: true });
+    let bestMean = 999, bestClose = 0;
+    for(let k = 0; k < 4; k++){
+      xa.drawImage(va, 0, 0, 48, 27);
+      xb.drawImage(vb, 0, 0, 48, 27);
+      const da = xa.getImageData(0, 0, 48, 27).data, db = xb.getImageData(0, 0, 48, 27).data;
+      let total = 0, cells = 0, close = 0;
+      for(let i = 0; i < da.length; i += 4){
+        const d = Math.abs((da[i] + da[i+1] + da[i+2]) / 3 - (db[i] + db[i+1] + db[i+2]) / 3);
+        total += d; cells++; if(d <= 12) close++;
+      }
+      const mean = total / cells, closeRatio = close / cells;
+      if(mean < bestMean) bestMean = mean;
+      if(closeRatio > bestClose) bestClose = closeRatio;
+      if(bestClose > 0.92) break;
+      await new Promise(r=>setTimeout(r, 250));
+    }
+    return { mean: bestMean, close: bestClose };
+  }catch(e){ return { mean: 999, close: 0 }; }
+  finally{ try{ va.pause(); vb.pause(); }catch(e){} va.srcObject = null; vb.srcObject = null; }
 }
 async function wsIsDuplicateScreen(stream){
   const existing = wsScreenStreams.filter(st=>{ const t = st.getVideoTracks()[0]; return t && t.readyState === 'live'; });
@@ -6997,14 +7000,11 @@ async function wsIsDuplicateScreen(stream){
     const existingMatching = existingIds.filter(x=> x.width === identity.width && x.height === identity.height).length;
     if(detectedMatching > 0 && existingMatching >= detectedMatching) return true;
   }
-  const fp = await wsScreenFrameFingerprint(stream);
-  if(fp){
-    for(let i = 0; i < existing.length; i++){
-      const otherId = existingIds[i];
-      if(identity.width && identity.height && otherId.width && otherId.height && (otherId.width !== identity.width || otherId.height !== identity.height)) continue;
-      const other = await wsScreenFrameFingerprint(existing[i]);
-      if(other && wsFingerprintDiff(fp, other) < 8) return true;
-    }
+  for(let i = 0; i < existing.length; i++){
+    const otherId = existingIds[i];
+    if(identity.width && identity.height && otherId.width && otherId.height && (otherId.width !== identity.width || otherId.height !== identity.height)) continue;
+    const diff = await wsScreenPairDiff(stream, existing[i]);
+    if(diff.close > 0.90 || diff.mean < 10) return true;
   }
   return false;
 }
@@ -9316,7 +9316,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261129h';
+const APP_VERSION = '20261129i';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
