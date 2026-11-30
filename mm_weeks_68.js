@@ -3992,7 +3992,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Reread Pericles's boast in the lesson. Answer in 2 to 3 complete sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -4042,11 +4042,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h7-0-e1",
-                "prompt": "Outline a 5-paragraph essay on the limits of Athenian democracy. Analyze Pericles' excerpt.",
+                "prompt": "Explain the limits of Athenian democracy. Analyze Pericles' excerpt.",
                 "thesis": "Athens planted the idea that government could belong to the people, but its democracy was narrow, leaving most people outside the circle.",
                 "points": [
                   "Cleisthenes gave ordinary citizens a share of power through the assembly and juries.",
@@ -4079,11 +4079,11 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Plan a 5-paragraph essay answering: what were the limits of Greek democracy? Write one thesis sentence, three body-paragraph topic sentences, and one conclusion sentence.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
-                "prompt": "Write your thesis, three topic sentences, and conclusion sentence.",
+                "prompt": "What were the limits of Greek democracy?",
                 "answer": "Model outline. Thesis: Greek democracy was a breakthrough, but it left out most people and could turn into mob rule. Body 1: Only free adult males born in the polis could vote, leaving out women, the enslaved, and foreigners. Body 2: Athens's assembly sometimes made cruel, hasty decisions, like executing its own generals. Body 3: Sparta showed the other limit, trading citizen debate for military obedience. Conclusion: The Greeks planted the idea of rule by the people, but it took two thousand years to grow toward everyone."
               }
             ]
@@ -4172,11 +4172,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h7-1-e1",
-                "prompt": "Outline a 5-paragraph essay comparing Athens and Sparta as two answers to the question of what makes a city strong.",
+                "prompt": "Compare Athens and Sparta as two answers to the question of what makes a city strong.",
                 "thesis": "Athens and Sparta each chose a strength, debate and discipline, and each choice carried a price that eventually destroyed both.",
                 "points": [
                   "Athens chose ideas and citizen power, but its assembly could turn into mob rule.",
@@ -4264,7 +4264,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -4296,11 +4296,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s7-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how a monk counting peas changed science.",
+                "prompt": "Explain how a monk counting peas changed science.",
                 "thesis": "Mendel changed science forever by proving that inheritance follows hidden rules, discovered through patient counting in a monastery garden.",
                 "points": [
                   "Peas showed clear, countable traits that made patterns visible.",
@@ -4367,7 +4367,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -4399,11 +4399,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s7-1-e1",
-                "prompt": "Outline a 5-paragraph essay explaining why two brown-eyed parents can have a blue-eyed child.",
+                "prompt": "Explain why two brown-eyed parents can have a blue-eyed child.",
                 "thesis": "Two brown-eyed parents can have a blue-eyed child because recessive traits hide in carriers and reappear when a child gets two hidden copies.",
                 "points": [
                   "Each parent gives one copy of its instructions to each child.",
@@ -4516,7 +4516,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 5 complete sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -4633,7 +4633,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Compare the two democracies. Answer in 3 to 4 complete sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -4683,11 +4683,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h8-0-e1",
-                "prompt": "Outline a 5-paragraph essay comparing who counted as a citizen in Athens and in early America, using Douglass's argument.",
+                "prompt": "Compare who counted as a citizen in Athens and in early America, using Douglass's argument.",
                 "thesis": "Athens and early America both praised liberty while drawing a narrow circle of citizens, and Douglass used Athens's own words to demand a wider one.",
                 "points": [
                   "In Athens, only free adult males born in the polis could vote in the assembly.",
@@ -4720,11 +4720,11 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Plan a 5-paragraph essay answering: who counted as a citizen in Athens, and why does it matter? Write one thesis sentence, three body-paragraph topic sentences, and one conclusion sentence.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
-                "prompt": "Write your thesis, three topic sentences, and conclusion sentence.",
+                "prompt": "Who counted as a citizen in Athens, and why does it matter?",
                 "answer": "Model outline. Thesis: In Athens, only free adult males born in the city counted as citizens, which made its democracy both groundbreaking and deeply unfair. Body 1: Women, enslaved people, and foreigners were shut out, leaving about 30,000 citizens out of 300,000 people. Body 2: Even citizens faced a reckless system of huge juries and one-day trials. Body 3: The exclusion shows that a democracy is only as fair as its definition of the people. Conclusion: Athens invented citizen power but left most people outside the circle, a question every generation must answer."
               }
             ]
@@ -4808,11 +4808,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h8-1-e1",
-                "prompt": "Outline a 5-paragraph essay arguing that Athens's greatest gift was its question, not its answer.",
+                "prompt": "Argue that Athens's greatest gift was its question, not its answer.",
                 "thesis": "Athens invented something precious, the idea that ordinary people should govern themselves, while showing how easily a democracy leaves most people outside the circle.",
                 "points": [
                   "The assembly gave ordinary citizens real power over war, peace, and law.",
@@ -4900,7 +4900,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -4927,11 +4927,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s8-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how scientists write inheritance in letters, using eye color as your example.",
+                "prompt": "Explain how scientists write inheritance in letters, using eye color as your example.",
                 "thesis": "Mendel's alphabet of capital and lowercase letters turns hidden inheritance into a readable code.",
                 "points": [
                   "Each person carries two copies of the instructions, one from each parent.",
@@ -4998,7 +4998,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -5030,11 +5030,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s8-1-e1",
-                "prompt": "Outline a 5-paragraph essay on how the Punnett square turns Mendel's 3 to 1 ratio into a prediction.",
+                "prompt": "Explain how the Punnett square turns Mendel's 3 to 1 ratio into a prediction.",
                 "thesis": "The Punnett square turns counting into predicting, letting breeders, doctors, and students see the odds of inheritance.",
                 "points": [
                   "The grid maps every possible child in four boxes.",
@@ -5147,7 +5147,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 5 complete sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -5264,7 +5264,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Reread the Twelve Tables excerpt in the lesson. Answer in 2 to 3 complete sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -5314,11 +5314,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h9-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how Rome's republic balanced power, and why that balance broke. Analyze the Twelve Tables excerpt.",
+                "prompt": "Explain how Rome's republic balanced power, and why that balance broke. Analyze the Twelve Tables excerpt.",
                 "thesis": "Rome's republic balanced a king's power with elected consuls, a Senate, and written law, but its conquering army outgrew the rules meant to control it.",
                 "points": [
                   "Two consuls, a Senate, and the Twelve Tables shared and limited power, with the law the same for rich and poor.",
@@ -5351,11 +5351,11 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Plan a 5-paragraph essay answering: how did Rome change from a republic to an empire? Write one thesis sentence, three body-paragraph topic sentences, and one conclusion sentence.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
-                "prompt": "Write your thesis, three topic sentences, and conclusion sentence.",
+                "prompt": "How did Rome change from a republic to an empire?",
                 "answer": "Model outline. Thesis: Rome became an empire because successful generals used loyal armies to overpower the republic's laws. Body 1: Conquest made generals rich and gave them legions loyal to themselves, not Rome. Body 2: Caesar marched on Rome and made himself dictator for life, breaking republican rule. Body 3: After Caesar's murder, Octavian won the civil wars and took power as Augustus. Conclusion: The republic's own armies destroyed it, and empire replaced shared rule."
               }
             ]
@@ -5435,11 +5435,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h9-1-e1",
-                "prompt": "Outline a 5-paragraph essay arguing that the republic's success destroyed it.",
+                "prompt": "Argue that the republic's success destroyed it.",
                 "thesis": "The republic's success destroyed it: victory gave generals money, fame, and loyal armies that no law could control.",
                 "points": [
                   "Marius, Sulla, Pompey, and Caesar each used armies to seize power in Rome.",
@@ -5527,7 +5527,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -5559,11 +5559,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s9-0-e1",
-                "prompt": "Outline a 5-paragraph essay on DNA as the blueprint of life.",
+                "prompt": "Explain DNA as the blueprint of life.",
                 "thesis": "DNA is the blueprint for a whole living thing: a twisted ladder whose rungs spell out instructions in the densest manual in nature.",
                 "points": [
                   "The rungs of the ladder are base pairs, and their order spells out instructions.",
@@ -5630,7 +5630,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -5662,11 +5662,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s9-1-e1",
-                "prompt": "Outline a 5-paragraph essay on how reading DNA changed medicine and identity.",
+                "prompt": "Explain how reading DNA changed medicine and identity.",
                 "thesis": "Learning to read DNA's four letters turned the blueprint into a map for medicine, justice, and family history.",
                 "points": [
                   "The four letters always pair the same way, so reading one strand predicts the other.",
@@ -5779,7 +5779,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 5 complete sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -5961,11 +5961,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h10-0-e1",
-                "prompt": "Outline a 5-paragraph essay arguing that Rome's roads were its most practical gift.",
+                "prompt": "Argue that Rome's roads were its most practical gift.",
                 "thesis": "Rome's roads were its most practical lasting gift because they moved armies, mail, and grain, and they still carry travelers today.",
                 "points": [
                   "More than 50,000 miles of straight, drained, guarded highways let a traveler walk from Britain to Syria on Roman road.",
@@ -5998,11 +5998,11 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Plan a 5-paragraph essay answering: what were Rome's lasting gifts to the world? Write one thesis sentence, three body-paragraph topic sentences, and one conclusion sentence.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
-                "prompt": "Write your thesis, three topic sentences, and conclusion sentence.",
+                "prompt": "What were Rome's lasting gifts to the world?",
                 "answer": "Model outline. Thesis: Rome's lasting gifts were its roads, its water systems, and above all its written law. Body 1: Roman roads tied a huge empire together and set the standard for highways. Body 2: Aqueducts showed how engineering could serve a million people's daily needs. Body 3: The Justinian Code organized Roman law into a system that still shapes courts today. Conclusion: Rome fell, but its roads, water, and laws still serve the world."
               }
             ]
@@ -6081,11 +6081,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h10-1-e1",
-                "prompt": "Outline a 5-paragraph essay on why the Justinian Code outlived the empire. Analyze its opening words.",
+                "prompt": "Explain why the Justinian Code outlived the empire. Analyze its opening words.",
                 "thesis": "Rome's greatest monument is not stone but a sentence: its code outlived its makers because written law protects everyone.",
                 "points": [
                   "Justinian's scholars organized a mountain of scattered rulings into one clear code.",
@@ -6173,7 +6173,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -6205,11 +6205,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s10-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how the peppered moth proved Darwin right.",
+                "prompt": "Explain how the peppered moth proved Darwin right.",
                 "thesis": "The peppered moths of England proved natural selection because their colors shifted with the soot and shifted back with clean air.",
                 "points": [
                   "Before factories, light gray moths hid against pale bark.",
@@ -6276,7 +6276,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -6308,11 +6308,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s10-1-e1",
-                "prompt": "Outline a 5-paragraph essay on adaptations as evidence of natural selection, using the finch, the fox, and the camel.",
+                "prompt": "Explain adaptations as evidence of natural selection, using the finch, the fox, and the camel.",
                 "thesis": "Adaptations are everywhere once you look, and each one won its place because it helped someone survive and reproduce.",
                 "points": [
                   "Finch beaks on different islands fit different foods, from hard seeds to insects.",
@@ -6425,7 +6425,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 5 complete sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -6568,7 +6568,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -6600,11 +6600,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h11-0-e1",
-                "prompt": "Outline a 5-paragraph essay on the cracks that weakened Rome before it fell.",
+                "prompt": "Explain the cracks that weakened Rome before it fell.",
                 "thesis": "Rome did not fall in a day; it cracked first through size, weak emperors, and a strained army.",
                 "points": [
                   "The empire stretched from Britain to Egypt, and messages took months to cross it.",
@@ -6637,18 +6637,18 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Plan a 5-paragraph essay answering: why did Rome fall? Write one thesis sentence, three body-paragraph topic sentences, and one conclusion sentence.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
-                "prompt": "Write your thesis, three topic sentences, and conclusion sentence.",
+                "prompt": "Why did Rome fall?",
                 "answer": "Model outline. Thesis: Rome fell not from one blow but from many causes striking together: size, money, and war. Body 1: The empire grew too large to defend or govern. Body 2: Its economy depended on conquest, and when conquest stopped, the money ran out. Body 3: Plagues, civil wars, and climate shifts drained its strength. Conclusion: Rome declined slowly and then suddenly, like an old building giving way."
               }
             ]
           },
           {
             "type": "shortanswer",
-            "instructions": "Compare the two historians. Answer in 2 to 3 complete sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s2",
@@ -6706,11 +6706,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h11-1-e1",
-                "prompt": "Outline a 5-paragraph essay comparing Gibbon's and modern historians' explanations of Rome's fall.",
+                "prompt": "Compare Gibbon's and modern historians' explanations of Rome's fall.",
                 "thesis": "Gibbon wanted one big moral reason for Rome's fall, while modern scholars see a web of economic, military, and natural causes, and the web is closer to the truth.",
                 "points": [
                   "Gibbon blamed lost Roman virtue, saying Christianity softened the army.",
@@ -6798,7 +6798,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -6830,11 +6830,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s11-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how fossils tell the story of evolution like a book.",
+                "prompt": "Explain how fossils tell the story of evolution like a book.",
                 "thesis": "Fossils are the book of stone: even with missing pages, they tell a clear story of change over time.",
                 "points": [
                   "Fossils appear in layers, with the oldest at the bottom, so the layers order the history of life.",
@@ -6957,11 +6957,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s11-1-e1",
-                "prompt": "Outline a 5-paragraph essay on how rocks, bodies, and DNA tell one story three ways.",
+                "prompt": "Explain how rocks, bodies, and DNA tell one story three ways.",
                 "thesis": "Fossils, homologous structures, and DNA are three separate lines of evidence for one conclusion: life on Earth evolved.",
                 "points": [
                   "Fossils show change over time in the layers of rock.",
@@ -7074,7 +7074,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 5 complete sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -7191,7 +7191,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Reread the description of Justinian's mosaic in the lesson. Answer in 2 to 3 complete sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -7241,11 +7241,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h12-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how the San Vitale mosaic sent a political message. Analyze the mosaic.",
+                "prompt": "Explain how the San Vitale mosaic sent a political message. Analyze the mosaic.",
                 "thesis": "The San Vitale mosaic was a sermon in stone, telling viewers that Justinian ruled by God's will and that church and state stood as one.",
                 "points": [
                   "Purple robes and a golden bowl signal imperial and holy power at once.",
@@ -7278,11 +7278,11 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Plan a 5-paragraph essay answering: how was Byzantium a bridge between worlds? Write one thesis sentence, three body-paragraph topic sentences, and one conclusion sentence.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
-                "prompt": "Write your thesis, three topic sentences, and conclusion sentence.",
+                "prompt": "How was Byzantium a bridge between worlds?",
                 "answer": "Model outline. Thesis: Byzantium bridged the ancient and modern worlds by preserving Greek learning, linking east-west trade, and passing knowledge to both Islam and the Renaissance. Body 1: Byzantine scholars copied Plato, Aristotle, and Galen, keeping ancient works safe. Body 2: Constantinople's markets linked China, India, and Europe in one trade web. Body 3: When the city fell, fleeing scholars carried books west and helped spark the Renaissance. Conclusion: The empire fell, but the bridge it built carried ideas across a thousand years."
               }
             ]
@@ -7371,11 +7371,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h12-1-e1",
-                "prompt": "Outline a 5-paragraph essay on Byzantium as a bridge between worlds.",
+                "prompt": "Explain Byzantium as a bridge between worlds.",
                 "thesis": "Byzantium was a bridge: it carried Greek wisdom east to the Islamic world and west to the Renaissance, outliving its own fall.",
                 "points": [
                   "Scholars copied and preserved ancient works through centuries when the west had lost them.",
@@ -7463,7 +7463,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -7495,11 +7495,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s12-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how classification is a detective game.",
+                "prompt": "Explain how classification is a detective game.",
                 "thesis": "Classification sorts life's millions into nested boxes that reveal who is related to whom.",
                 "points": [
                   "Linnaeus's two-part Latin names ended confusion with one worldwide name per species.",
@@ -7617,11 +7617,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s12-1-e1",
-                "prompt": "Outline a 5-paragraph essay on how the tree of life is an open invitation, not a finished list.",
+                "prompt": "Explain how the tree of life is an open invitation, not a finished list.",
                 "thesis": "The tree of life keeps growing: new species and new DNA keep redrawing its branches.",
                 "points": [
                   "The three domains organize all life, from single-celled microbes to oak trees.",
@@ -7734,7 +7734,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 5 complete sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -7851,7 +7851,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Reread the scholar's quote in the lesson. Answer in 2 to 3 complete sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -7901,11 +7901,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h13-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how the House of Wisdom built the modern world. Analyze the scholar's quote.",
+                "prompt": "Explain how the House of Wisdom built the modern world. Analyze the scholar's quote.",
                 "thesis": "Baghdad's House of Wisdom built the modern world with a three-word recipe: translate, test, and share.",
                 "points": [
                   "Scholars translated the world's knowledge, Greek, Persian, and Indian, into Arabic.",
@@ -7938,11 +7938,11 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Plan a 5-paragraph essay answering: why did the House of Wisdom matter? Write one thesis sentence, three body-paragraph topic sentences, and one conclusion sentence.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
-                "prompt": "Write your thesis, three topic sentences, and conclusion sentence.",
+                "prompt": "Why did the House of Wisdom matter?",
                 "answer": "Model outline. Thesis: The House of Wisdom mattered because it gathered the world's knowledge, paid scholars to extend it, and spread its method across the globe. Body 1: Scholars translated Greek, Persian, and Indian works into Arabic, saving ancient learning. Body 2: They went beyond translating, inventing algebra, hospitals, and the astrolabe. Body 3: Their books and methods reached Timbuktu and Europe, shaping science for centuries. Conclusion: Baghdad's greatest gift was the idea that knowledge should be gathered, tested, and shared."
               }
             ]
@@ -8031,11 +8031,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h13-1-e1",
-                "prompt": "Outline a 5-paragraph essay arguing that the House of Wisdom itself was Baghdad's greatest gift.",
+                "prompt": "Argue that the House of Wisdom itself was Baghdad's greatest gift.",
                 "thesis": "The House of Wisdom's greatest gift was the idea that a city should gather the world's knowledge in one place and pay scholars to extend it.",
                 "points": [
                   "Its hospitals made medicine a science of testing, with wards, exams, and patient records.",
@@ -8123,7 +8123,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -8155,11 +8155,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s13-0-e1",
-                "prompt": "Outline a 5-paragraph essay on how bacteria are both friend and foe.",
+                "prompt": "Explain how bacteria are both friend and foe.",
                 "thesis": "Bacteria are not evil or good; they are single cells living the only way they know, and that makes them both our helpers and our enemies.",
                 "points": [
                   "Most are harmless, and many are helpful: yogurt bacteria, gut bacteria, and soil bacteria.",
@@ -8226,7 +8226,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 complete sentences, in your own words.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -8258,11 +8258,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s13-1-e1",
-                "prompt": "Outline a 5-paragraph essay on how cleanliness became medicine.",
+                "prompt": "Explain how cleanliness became medicine.",
                 "thesis": "Lister changed surgery with a simple idea, kill the germs first, and cleanliness became medicine.",
                 "points": [
                   "Carbolic acid on wounds and instruments cut infection deaths sharply.",
@@ -8375,7 +8375,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 5 complete sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -8545,7 +8545,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -8577,7 +8577,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h14-0-e1",
@@ -8614,7 +8614,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Read the feudal oath in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -8707,7 +8707,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h14-1-e1",
@@ -8790,7 +8790,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -8817,7 +8817,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s14-0-e1",
@@ -8958,7 +8958,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s14-1-e1",
@@ -9066,7 +9066,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -9244,7 +9244,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -9271,7 +9271,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h15-0-e1",
@@ -9308,7 +9308,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Compare the two castle descriptions in the reading, then answer. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -9401,7 +9401,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h15-1-e1",
@@ -9501,7 +9501,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -9528,7 +9528,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s15-0-e1",
@@ -9650,7 +9650,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s15-1-e1",
@@ -9758,7 +9758,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -9918,7 +9918,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -9962,7 +9962,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h16-0-e1",
@@ -9999,7 +9999,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread the crusader's letter in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -10084,7 +10084,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h16-1-e1",
@@ -10184,7 +10184,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -10211,7 +10211,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s16-0-e1",
@@ -10339,7 +10339,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s16-1-e1",
@@ -10447,7 +10447,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -10633,7 +10633,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -10665,7 +10665,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h17-0-e1",
@@ -10702,7 +10702,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread the merchant's account in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -10778,7 +10778,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h17-1-e1",
@@ -10870,7 +10870,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -10902,7 +10902,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s17-0-e1",
@@ -11033,7 +11033,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s17-1-e1",
@@ -11141,7 +11141,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -11301,7 +11301,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -11355,7 +11355,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h18-0-e1",
@@ -11392,7 +11392,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread Leonardo's notebook page in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -11480,7 +11480,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h18-1-e1",
@@ -11563,7 +11563,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -11590,7 +11590,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s18-0-e1",
@@ -11713,7 +11713,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s18-1-e1",
@@ -11821,7 +11821,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -11981,7 +11981,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -12025,7 +12025,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h19-0-e1",
@@ -12062,7 +12062,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread Luther's words in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -12147,7 +12147,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h19-1-e1",
@@ -12212,7 +12212,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -12251,7 +12251,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s19-0-e1",
@@ -12396,7 +12396,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s19-1-e1",
@@ -12501,7 +12501,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -12661,7 +12661,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -12720,7 +12720,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h20-0-e1",
@@ -12757,7 +12757,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread the ship log in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -12833,7 +12833,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h20-1-e1",
@@ -12898,7 +12898,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -12957,7 +12957,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s20-0-e1",
@@ -13087,7 +13087,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s20-1-e1",
@@ -13195,7 +13195,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -13355,7 +13355,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -13399,7 +13399,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h21-0-e1",
@@ -13436,7 +13436,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Compare the two accounts in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -13525,7 +13525,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h21-1-e1",
@@ -13625,7 +13625,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -13652,7 +13652,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s21-0-e1",
@@ -13780,7 +13780,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s21-1-e1",
@@ -13888,7 +13888,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -14048,7 +14048,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -14082,7 +14082,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h22-0-e1",
@@ -14119,7 +14119,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread Equiano's words in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -14204,7 +14204,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h22-1-e1",
@@ -14269,7 +14269,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -14313,7 +14313,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s22-0-e1",
@@ -14458,7 +14458,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s22-1-e1",
@@ -14566,7 +14566,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -14726,7 +14726,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -14785,7 +14785,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h23-0-e1",
@@ -14822,7 +14822,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread the charter excerpt in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -14898,7 +14898,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h23-1-e1",
@@ -14994,7 +14994,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -15021,7 +15021,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s23-0-e1",
@@ -15157,7 +15157,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s23-1-e1",
@@ -15265,7 +15265,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -15425,7 +15425,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -15464,7 +15464,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h24-0-e1",
@@ -15501,7 +15501,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread Locke's excerpt in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -15586,7 +15586,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h24-1-e1",
@@ -15672,7 +15672,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -15704,7 +15704,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s24-0-e1",
@@ -15827,7 +15827,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s24-1-e1",
@@ -15935,7 +15935,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -16095,7 +16095,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -16139,7 +16139,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h25-0-e1",
@@ -16176,7 +16176,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Reread the Declaration excerpt in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -16261,7 +16261,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h25-1-e1",
@@ -16326,7 +16326,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -16365,7 +16365,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s25-0-e1",
@@ -16496,7 +16496,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s25-1-e1",
@@ -16604,7 +16604,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -16764,7 +16764,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write a short essay outline: a thesis sentence plus three supporting points. Then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -16822,7 +16822,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h26-0-e1",
@@ -16859,7 +16859,7 @@ const MM_WEEKS_68 = [
         "groups": [
           {
             "type": "shortanswer",
-            "instructions": "Compare the two speeches in today's reading, then answer in two or three sentences. Compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -16944,7 +16944,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h26-1-e1",
@@ -17044,7 +17044,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in two or three sentences, then compare with the model.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -17071,7 +17071,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s26-0-e1",
@@ -17194,7 +17194,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s26-1-e1",
@@ -17302,7 +17302,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 4 to 6 sentences, then compare with the model.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -17462,7 +17462,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -17494,11 +17494,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h27-0-e1",
-                "prompt": "Was Haiti's revolution more radical than the American and French revolutions? Plan a 5-paragraph essay using Louverture's letter as one of your sources.",
+                "prompt": "Was Haiti's revolution more radical than the American and French revolutions? Use Louverture's letter as one of your sources.",
                 "thesis": "Haiti's revolution was the most radical of the three because it was led by enslaved people themselves and it abolished slavery completely, while the American and French revolutions proclaimed liberty yet left slavery in place.",
                 "points": [
                   "Louverture's letter shows that the revolutionaries claimed freedom as a natural right, not as a privilege granted by rulers.",
@@ -17575,7 +17575,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write an essay outline of 3 points. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -17607,11 +17607,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h27-1-e1",
-                "prompt": "Did Haiti pay too high a price for its freedom? Plan a 5-paragraph essay that weighs the cost of the French indemnity against what the revolution achieved.",
+                "prompt": "Did Haiti pay too high a price for its freedom? Weigh the cost of the French indemnity against what the revolution achieved.",
                 "thesis": "Although France's forced indemnity burdened Haiti with debt for more than a century, the price was worth paying because the revolution ended slavery, created the first free Black republic, and proved liberty belonged to everyone.",
                 "points": [
                   "The indemnity punished Haiti for winning its freedom and drained the young nation's resources for over a hundred years.",
@@ -17693,7 +17693,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -17725,11 +17725,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s27-0-e1",
-                "prompt": "Which layer of the atmosphere matters most to human life? Plan a 5-paragraph essay defending your choice.",
+                "prompt": "Which layer of the atmosphere matters most to human life? Answer in 1 to 3 paragraphs defending your choice.",
                 "thesis": "The troposphere matters most to human life because it holds most of the atmosphere's mass, contains nearly all weather, and is the layer where nearly all living things spend their lives.",
                 "points": [
                   "It holds about three quarters of all the air's mass, so every breath you take comes from this layer.",
@@ -17808,7 +17808,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -17840,11 +17840,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s27-1-e1",
-                "prompt": "Why do scientists use percents and fractions instead of raw numbers when describing the atmosphere? Plan a 5-paragraph essay using the air's mass as your main example.",
+                "prompt": "Why do scientists use percents and fractions instead of raw numbers when describing the atmosphere? Use the air's mass as your main example.",
                 "thesis": "Scientists use percents and fractions because raw numbers like 5.5 quadrillion tons are too large to picture, while percents like 75 percent make the pattern of the atmosphere easy to see and compare.",
                 "points": [
                   "Saying the troposphere holds 75 to 80 percent of the air's mass instantly shows how crowded the lowest layer is.",
@@ -17941,7 +17941,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -18086,7 +18086,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -18118,11 +18118,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h28-0-e1",
-                "prompt": "Who deserves more credit for Latin American independence: the early rebels like Hidalgo and Morelos, or the later liberators like Bolivar? Plan a 5-paragraph essay.",
+                "prompt": "Who deserves more credit for Latin American independence: the early rebels like Hidalgo and Morelos, or the later liberators like Bolivar? Answer in 1 to 3 paragraphs.",
                 "thesis": "The later liberators deserve more credit because they turned failed uprisings into lasting independence, though the early rebels deserve honor for starting the crack that the liberators widened.",
                 "points": [
                   "Hidalgo's Grito de Dolores and Morelos's organizing lit the first fires, but both men were executed and their revolts were crushed.",
@@ -18199,7 +18199,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -18231,11 +18231,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h28-1-e1",
-                "prompt": "Was Bolivar's vision a success or a failure? Plan a 5-paragraph essay that uses his proclamation as a primary source.",
+                "prompt": "Was Bolivar's vision a success or a failure? Answer in 1 to 3 paragraphs that uses his proclamation as a primary source.",
                 "thesis": "Bolivar's vision was a partial success: he failed to unite Latin America, but he succeeded in destroying Spanish rule and planting the ideal of equality before the law across a continent.",
                 "points": [
                   "His proclamation promised nations where all are equal before the law, a goal bolder than simple independence.",
@@ -18317,7 +18317,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -18349,11 +18349,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s28-0-e1",
-                "prompt": "Why do scientists need decades of data to describe a climate? Plan a 5-paragraph essay using mean and median as your key evidence.",
+                "prompt": "Why do scientists need decades of data to describe a climate? Use mean and median as your key evidence.",
                 "thesis": "Scientists need decades of data because a single season can mislead, while long records let the mean and median reveal the true pattern beneath unusual days.",
                 "points": [
                   "Weather changes daily, so one hot week or cold snap says nothing reliable about what is normal for a place.",
@@ -18432,7 +18432,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -18459,11 +18459,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s28-1-e1",
-                "prompt": "Is the mean or the median the more honest average? Plan a 5-paragraph essay that answers using the climate data example.",
+                "prompt": "Is the mean or the median the more honest average? Answer in 1 to 3 paragraphs that answers using the climate data example.",
                 "thesis": "The median is the more honest average when data contains outliers, because it describes what was truly typical, while the mean can be pulled away from reality by a single bad reading.",
                 "points": [
                   "In the July example, the median of 93 matched what the town truly felt, while the mean of 96.7 was distorted by one broken thermometer.",
@@ -18560,7 +18560,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -18705,7 +18705,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -18737,11 +18737,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h29-0-e1",
-                "prompt": "Was the price of the Industrial Revolution worth the progress it brought? Plan a 5-paragraph essay that uses the mill worker's testimony as a primary source.",
+                "prompt": "Was the price of the Industrial Revolution worth the progress it brought? Answer in 1 to 3 paragraphs that uses the mill worker's testimony as a primary source.",
                 "thesis": "The Industrial Revolution's progress came at a brutal human price, and it was worth it only because workers organized and forced that progress to be shared through laws, unions, and safer shops.",
                 "points": [
                   "The mill worker's testimony shows the price plainly: twelve to sixteen hour days, dangerous machines, and children beaten for slowing down.",
@@ -18818,7 +18818,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -18850,11 +18850,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h29-1-e1",
-                "prompt": "Who paid the highest price for industrial progress: adult workers, child workers, or the families in crowded cities? Plan a 5-paragraph essay.",
+                "prompt": "Who paid the highest price for industrial progress: adult workers, child workers, or the families in crowded cities? Answer in 1 to 3 paragraphs.",
                 "thesis": "Child workers paid the highest price because they lost not only their health and safety but also their childhoods, laboring at ages when they should have been learning and playing.",
                 "points": [
                   "Children as young as six crawled under moving looms to fix threads, facing machines that could maim or kill them.",
@@ -18936,7 +18936,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -18968,11 +18968,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s29-0-e1",
-                "prompt": "Is the carbon cycle broken, or just out of balance? Plan a 5-paragraph essay.",
+                "prompt": "Is the carbon cycle broken, or just out of balance? Answer in 1 to 3 paragraphs.",
                 "thesis": "The carbon cycle is not broken; it still works exactly as it always has, but humans have pushed it out of balance by releasing stored carbon far faster than plants and oceans can absorb it.",
                 "points": [
                   "The cycle's machinery still runs: plants pull carbon dioxide from the air, animals and decomposers return it, and oceans store it for centuries.",
@@ -19055,7 +19055,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -19087,11 +19087,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s29-1-e1",
-                "prompt": "Should every science student learn percent change? Plan a 5-paragraph essay defending your answer with examples from the reading.",
+                "prompt": "Should every science student learn percent change? Answer in 1 to 3 paragraphs defending your answer with examples from the reading.",
                 "thesis": "Every science student should learn percent change because it is the fairest way to judge growth, turning confusing raw numbers into clear stories about how fast the world is changing.",
                 "points": [
                   "The carbon dioxide example proves it: 140 ppm sounds small, but 50 percent shows the air has gained half again as much as it started with.",
@@ -19189,7 +19189,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -19334,7 +19334,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -19366,11 +19366,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h30-0-e1",
-                "prompt": "Was the Berlin Conference about order or about theft? Plan a 5-paragraph essay that analyzes the conference's “effective occupation” rule as a primary source.",
+                "prompt": "Was the Berlin Conference about order or about theft? Answer in 1 to 3 paragraphs that analyzes the conference's “effective occupation” rule as a primary source.",
                 "thesis": "The Berlin Conference was about theft dressed up as order: its rules gave Europe's land grab a legal mask while treating Africa as empty land and its peoples as nothing.",
                 "points": [
                   "The conference's own words promised that claims must be backed by “effective occupation, so that trade and civilization may advance,” language that sounded orderly while dividing a continent among outsiders.",
@@ -19447,7 +19447,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -19474,11 +19474,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h30-1-e1",
-                "prompt": "Why does the reading call Ethiopia's victory at Adwa “more complete” than other resistance? Plan a 5-paragraph essay.",
+                "prompt": "Why does the reading call Ethiopia's victory at Adwa “more complete” than other resistance? Answer in 1 to 3 paragraphs.",
                 "thesis": "Adwa was the most complete resistance because it did not just delay conquest or win a battle: it preserved Ethiopia's independence entirely, making Ethiopia a lasting symbol of African strength.",
                 "points": [
                   "Other resistance, like the Zulu victory at Isandlwana or Samori Toure's sixteen-year struggle, was heroic but did not stop colonization in the end.",
@@ -19555,7 +19555,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -19587,11 +19587,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s30-0-e1",
-                "prompt": "Which matters more for a country's future: its renewable resources or its nonrenewable ones? Plan a 5-paragraph essay.",
+                "prompt": "Which matters more for a country's future: its renewable resources or its nonrenewable ones? Answer in 1 to 3 paragraphs.",
                 "thesis": "Renewable resources matter more for a country's future because they never run out, while nonrenewable wealth is spent once and then gone.",
                 "points": [
                   "Sunlight, wind, and flowing water return every day whether or not we collect them, so nations rich in them can build energy systems that last forever.",
@@ -19671,7 +19671,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -19698,11 +19698,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s30-1-e1",
-                "prompt": "Do ratios and percents tell the story of the Scramble for Africa better than raw numbers do? Plan a 5-paragraph essay.",
+                "prompt": "Do ratios and percents tell the story of the Scramble for Africa better than raw numbers do? Answer in 1 to 3 paragraphs.",
                 "thesis": "Ratios and percents tell the scramble's story better because they turn huge, abstract numbers into clear comparisons that reveal both Africa's wealth and how quickly it could be spent.",
                 "points": [
                   "Saying Africa holds about 30 percent of the world's known mineral reserves instantly shows the size of the prize Europe raced to claim.",
@@ -19800,7 +19800,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -19945,7 +19945,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -19977,11 +19977,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h31-0-e1",
-                "prompt": "Were the Opium Wars about trade or about power? Plan a 5-paragraph essay that compares the Treaty of Nanjing with the Boxer Protocol.",
+                "prompt": "Were the Opium Wars about trade or about power? Answer in 1 to 3 paragraphs that compares the Treaty of Nanjing with the Boxer Protocol.",
                 "thesis": "The Opium Wars were about power dressed as trade: Britain used a trade dispute to force open China, and each treaty that followed took more land, money, or control than the last.",
                 "points": [
                   "The Treaty of Nanjing took Hong Kong, opened five ports, and imposed an indemnity, which is the language of conquest, not commerce.",
@@ -20059,7 +20059,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -20091,11 +20091,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h31-1-e1",
-                "prompt": "Was Du Bois right to link China's struggle with the struggles of Black people? Plan a 5-paragraph essay.",
+                "prompt": "Was Du Bois right to link China's struggle with the struggles of Black people? Answer in 1 to 3 paragraphs.",
                 "thesis": "Du Bois was right, because the unequal treaties and colonial racism grew from the same belief: that powerful nations had the right to rule and humiliate weaker peoples.",
                 "points": [
                   "The treaty texts show the pattern plainly: each agreement took more land, money, or control, treating China as a prize rather than a partner.",
@@ -20177,7 +20177,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -20209,11 +20209,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s31-0-e1",
-                "prompt": "If you could only teach one idea about atoms, would you teach the nucleus or the electrons? Plan a 5-paragraph essay.",
+                "prompt": "If you could only teach one idea about atoms, would you teach the nucleus or the electrons? Answer in 1 to 3 paragraphs.",
                 "thesis": "The electrons deserve the one lesson, because while the nucleus gives the atom its identity and weight, the electrons write the rules of how everything connects.",
                 "points": [
                   "The proton count names the element and the neutrons add weight, which is essential but static information.",
@@ -20293,7 +20293,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -20320,11 +20320,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s31-1-e1",
-                "prompt": "Is a weighted average more honest than a simple average? Plan a 5-paragraph essay using chlorine's atomic mass as your main example.",
+                "prompt": "Is a weighted average more honest than a simple average? Use chlorine's atomic mass as your main example.",
                 "thesis": "A weighted average is more honest when the parts are not equally common, because it lets each part count in proportion to how often it actually occurs.",
                 "points": [
                   "A simple average of chlorine's isotopes would give 36, but that ignores the fact that three out of four atoms weigh 35.",
@@ -20422,7 +20422,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -20567,7 +20567,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -20599,11 +20599,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h32-0-e1",
-                "prompt": "Which force deserves the most blame for World War I: alliances, nationalism, militarism, or imperial rivalry? Plan a 5-paragraph essay that analyzes the Willy-Nicky telegrams.",
+                "prompt": "Which force deserves the most blame for World War I: alliances, nationalism, militarism, or imperial rivalry? Answer in 1 to 3 paragraphs that analyzes the Willy-Nicky telegrams.",
                 "thesis": "The alliance system deserves the most blame, because the Willy-Nicky telegrams prove that even two determined emperors could not stop a war once alliance promises and mobilization timetables took over.",
                 "points": [
                   "The telegrams show the Kaiser and the Czar, two cousins, personally begging each other to stop, yet the war began anyway.",
@@ -20681,7 +20681,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -20713,11 +20713,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h32-1-e1",
-                "prompt": "Was Du Bois right to urge Black Americans to “close ranks” and fight in a war for democracy they were denied at home? Plan a 5-paragraph essay.",
+                "prompt": "Was Du Bois right to urge Black Americans to “close ranks” and fight in a war for democracy they were denied at home? Answer in 1 to 3 paragraphs.",
                 "thesis": "Du Bois's call was understandable but tragically optimistic: he hoped sacrifice would force America to keep its promises, yet the war ended without delivering the democracy Black soldiers had earned.",
                 "points": [
                   "More than 350,000 Black soldiers served, many believing their sacrifice would earn them the rights they were denied.",
@@ -20799,7 +20799,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -20831,11 +20831,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s32-0-e1",
-                "prompt": "Was Mendeleev's periodic table a discovery or an invention? Plan a 5-paragraph essay.",
+                "prompt": "Was Mendeleev's periodic table a discovery or an invention? Answer in 1 to 3 paragraphs.",
                 "thesis": "Mendeleev's table was both: he discovered the pattern hidden in nature, but he invented the arrangement that made the pattern visible and useful.",
                 "points": [
                   "The pattern itself was natural: elements with similar properties really do recur in order, which is why his predictions about gallium and germanium came true.",
@@ -20915,7 +20915,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -20942,11 +20942,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s32-1-e1",
-                "prompt": "Why does it matter that most elements are metals? Plan a 5-paragraph essay.",
+                "prompt": "Why does it matter that most elements are metals? Answer in 1 to 3 paragraphs.",
                 "thesis": "It matters because the dominance of metals shapes both human technology and life itself: engineers build with metals, while living things run on the rare nonmetals.",
                 "points": [
                   "About 80 percent of elements are metals, which are shiny, conduct heat and electricity, and can be hammered into sheets or drawn into wires.",
@@ -21044,7 +21044,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -21189,7 +21189,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -21221,11 +21221,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h33-0-e1",
-                "prompt": "Was the trench stalemate caused more by technology or by the generals' tactics? Plan a 5-paragraph essay that analyzes the French soldier's diary.",
+                "prompt": "Was the trench stalemate caused more by technology or by the generals' tactics? Answer in 1 to 3 paragraphs that analyzes the French soldier's diary.",
                 "thesis": "The stalemate was caused by the deadly mismatch between new technology and old tactics: generals ordered mass charges from an earlier age into machine guns, gas, and tanks that made such charges suicidal.",
                 "points": [
                   "The diary shows the horror plainly: gas drifting like a yellow cloud, friends dying beside the writer, and machine guns destroying brave men.",
@@ -21302,7 +21302,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -21334,11 +21334,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h33-1-e1",
-                "prompt": "Did the Harlem Hellfighters prove their critics wrong? Plan a 5-paragraph essay.",
+                "prompt": "Did the Harlem Hellfighters prove their critics wrong? Answer in 1 to 3 paragraphs.",
                 "thesis": "The Hellfighters proved their critics completely wrong: denied a combat role by their own army, they fought longer than any other American unit and never lost a man to capture or a foot of ground.",
                 "points": [
                   "Their own army's racism denied them a combat role, yet they spent 191 days in combat, longer than any other American unit in the war.",
@@ -21420,7 +21420,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -21452,11 +21452,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s33-0-e1",
-                "prompt": "Which is more useful in daily life: understanding compounds or understanding mixtures? Plan a 5-paragraph essay.",
+                "prompt": "Which is more useful in daily life: understanding compounds or understanding mixtures? Answer in 1 to 3 paragraphs.",
                 "thesis": "Understanding mixtures is more useful in daily life because the air we breathe, the water we drink, and the food we eat are mixtures we constantly separate, measure, and adjust.",
                 "points": [
                   "Air is a mixture of nitrogen, oxygen, and other gases, and knowing its percent composition matters from hospitals to the trenches.",
@@ -21536,7 +21536,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -21568,11 +21568,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s33-1-e1",
-                "prompt": "Why does it matter that air is a mixture and not a compound? Plan a 5-paragraph essay.",
+                "prompt": "Why does it matter that air is a mixture and not a compound? Answer in 1 to 3 paragraphs.",
                 "thesis": "It matters because mixtures can be separated and adjusted while compounds cannot, which is why we can purify oxygen for hospitals, study poison gas in the trenches, and trust that the air's recipe stays flexible.",
                 "points": [
                   "As a mixture, air's gases are simply stirred together, so cooling it into a liquid lets us boil off each gas in turn.",
@@ -21670,7 +21670,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -21815,7 +21815,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write an essay outline of 3 points. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -21847,11 +21847,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h34-0-e1",
-                "prompt": "Was the czar's fall caused more by the war or by his own refusal to reform? Plan a 5-paragraph essay that analyzes a revolutionary poster.",
+                "prompt": "Was the czar's fall caused more by the war or by his own refusal to reform? Answer in 1 to 3 paragraphs that analyzes a revolutionary poster.",
                 "thesis": "The czar's fall was caused more by his own refusal to reform, because the war only exposed weaknesses his resistance to change had been building for years.",
                 "points": [
                   "Before the war, his empire was already brittle: poor peasants, few factories, and a ruler who resisted every demand for reform.",
@@ -21929,7 +21929,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -21961,11 +21961,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h34-1-e1",
-                "prompt": "Did the Russian Revolution belong to Russia or to the world? Plan a 5-paragraph essay.",
+                "prompt": "Did the Russian Revolution belong to Russia or to the world? Answer in 1 to 3 paragraphs.",
                 "thesis": "The Russian Revolution belonged to the world, because from its posters to Claude McKay's journey, it was received as proof that ordinary people everywhere could topple mighty rulers.",
                 "points": [
                   "The revolution's posters carried a universal message, “Workers of the world, unite!,” aimed far beyond Russia's borders.",
@@ -22047,7 +22047,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -22079,11 +22079,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s34-0-e1",
-                "prompt": "Which is the better deal for atoms: giving electrons or sharing them? Plan a 5-paragraph essay.",
+                "prompt": "Which is the better deal for atoms: giving electrons or sharing them? Answer in 1 to 3 paragraphs.",
                 "thesis": "Sharing electrons is the better deal, because covalent sharing lets every atom reach a full shell while staying together as a molecule, the basis of water and of life itself.",
                 "points": [
                   "In ionic bonds, sodium hands an electron to chlorine and both get full shells, but the result is a crystal locked in a repeating pattern.",
@@ -22163,7 +22163,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -22195,11 +22195,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s34-1-e1",
-                "prompt": "Are chemical formulas a code to memorize or recipes to understand? Plan a 5-paragraph essay.",
+                "prompt": "Are chemical formulas a code to memorize or recipes to understand? Answer in 1 to 3 paragraphs.",
                 "thesis": "Chemical formulas are recipes to understand, because once you read the ratio, you can scale it, reverse it, and predict how much of each ingredient a reaction needs.",
                 "points": [
                   "Reading a formula backward reveals its ratio: MgCl2 is one magnesium to two chlorines, no memorization required.",
@@ -22297,7 +22297,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -22442,7 +22442,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write an essay outline of 3 points. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -22474,11 +22474,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h35-0-e1",
-                "prompt": "What kills a democracy faster: economic collapse or the fear that follows it? Plan a 5-paragraph essay that analyzes a propaganda poster.",
+                "prompt": "What kills a democracy faster: economic collapse or the fear that follows it? Answer in 1 to 3 paragraphs that analyzes a propaganda poster.",
                 "thesis": "Fear kills democracy faster than economic collapse, because hard times only open the door while fear is what invites the dictators through it.",
                 "points": [
                   "The Depression closed factories and emptied savings, but hardship alone did not end democracies; desperate people choosing strongmen did.",
@@ -22556,7 +22556,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -22588,11 +22588,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h35-1-e1",
-                "prompt": "Was Ethiopia's stand a military story or a moral one? Plan a 5-paragraph essay.",
+                "prompt": "Was Ethiopia's stand a military story or a moral one? Answer in 1 to 3 paragraphs.",
                 "thesis": "Ethiopia's stand was a moral story wearing a military uniform: outgunned against poison gas and bombers, its true victory was becoming a symbol of dignity that inspired freedom movements for decades.",
                 "points": [
                   "Militarily, Ethiopia faced Mussolini's bombers and poison gas with far weaker armies, a battle it could hardly win by force.",
@@ -22674,7 +22674,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -22706,11 +22706,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s35-0-e1",
-                "prompt": "Is rusting iron really the same kind of process as baking a cake? Plan a 5-paragraph essay.",
+                "prompt": "Is rusting iron really the same kind of process as baking a cake? Answer in 1 to 3 paragraphs.",
                 "thesis": "Rusting iron and baking a cake are the same kind of process, because both are chemical reactions that rearrange atoms into new substances, differing only in speed and ingredients.",
                 "points": [
                   "Both follow the same definition: reactants become products as old bonds break and new bonds form, with no atoms created or destroyed.",
@@ -22790,7 +22790,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -22817,11 +22817,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s35-1-e1",
-                "prompt": "Is percent yield a measure of honesty? Plan a 5-paragraph essay.",
+                "prompt": "Is percent yield a measure of honesty? Answer in 1 to 3 paragraphs.",
                 "thesis": "Percent yield is a measure of honesty, because it forces chemists to report what they actually got instead of what the math promised, and the gap tells the true story of the reaction.",
                 "points": [
                   "The theoretical yield is the math's promise, but the actual yield is reality: product sticks to glassware, escapes as gas, or never forms.",
@@ -22919,7 +22919,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -23064,7 +23064,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -23096,11 +23096,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h36-0-e1",
-                "prompt": "Was blitzkrieg a brilliant strategy or a gamble that was bound to fail? Plan a 5-paragraph essay.",
+                "prompt": "Was blitzkrieg a brilliant strategy or a gamble that was bound to fail? Answer in 1 to 3 paragraphs.",
                 "thesis": "Blitzkrieg was a brilliant tactic but a doomed strategy: it won stunning early victories, yet its need for speed made it fragile against distance, winter, and determined resistance.",
                 "points": [
                   "In Poland, France, and the opening of the Russian invasion, dive bombers, tanks, and motorized troops shattered defenses in weeks.",
@@ -23177,7 +23177,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -23209,11 +23209,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h36-1-e1",
-                "prompt": "Who showed more courage: the civilian resisters or the Black Panthers of the 761st? Plan a 5-paragraph essay that analyzes the resistance leaflet.",
+                "prompt": "Who showed more courage: the civilian resisters or the Black Panthers of the 761st? Answer in 1 to 3 paragraphs that analyzes the resistance leaflet.",
                 "thesis": "Both showed the same courage in different uniforms: the resisters fought without armies behind them, and the Panthers fought with an army that disrespected them, and both proved tyranny is beaten by people who refuse to obey it.",
                 "points": [
                   "The leaflet's call, “Do not wait for heroes. Be one,” shows civilian courage was a daily choice made knowing capture meant torture and execution.",
@@ -23295,7 +23295,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -23327,11 +23327,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s36-0-e1",
-                "prompt": "Are acids and bases opposites or partners? Plan a 5-paragraph essay.",
+                "prompt": "Are acids and bases opposites or partners? Answer in 1 to 3 paragraphs.",
                 "thesis": "Acids and bases are opposites that work as partners: their opposition is exactly what lets them neutralize each other into harmless water and salt.",
                 "points": [
                   "Acids release hydrogen ions (H+) and bases release hydroxide ions (OH-), two opposite chemistries you meet in lemons and soap.",
@@ -23411,7 +23411,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -23443,11 +23443,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s36-1-e1",
-                "prompt": "Is the pH scale honest? Plan a 5-paragraph essay.",
+                "prompt": "Is the pH scale honest? Answer in 1 to 3 paragraphs.",
                 "thesis": "The pH scale is honest but sneaky: it tells the truth in compact numbers, yet it hides powers of ten behind each single step, so readers must know the secret to understand it.",
                 "points": [
                   "Fifteen numbers, 0 to 14, fit the whole chemical world, from stomach acid near 2 to bleach near 13.",
@@ -23545,7 +23545,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -23690,7 +23690,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -23722,11 +23722,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h37-0-e1",
-                "prompt": "Was island-hopping smart strategy or cruel math? Plan a 5-paragraph essay.",
+                "prompt": "Was island-hopping smart strategy or cruel math? Answer in 1 to 3 paragraphs.",
                 "thesis": "Island-hopping was smart strategy: by capturing key islands and cutting off the rest, America moved steadily toward Japan while avoiding the slaughter of assaulting every fortress.",
                 "points": [
                   "Attacking every defended island would have multiplied brutal battles like Guadalcanal, Iwo Jima, and Okinawa beyond bearing.",
@@ -23803,7 +23803,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -23835,11 +23835,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h37-1-e1",
-                "prompt": "Compare the two home-front accounts in the reading: the factory worker proud of ten-hour shifts and the teenager behind barbed wire. What hard question do they ask together? Plan a 5-paragraph essay.",
+                "prompt": "Compare the two home-front accounts in the reading: the factory worker proud of ten-hour shifts and the teenager behind barbed wire. What hard question do they ask together? Answer in 1 to 3 paragraphs.",
                 "thesis": "Together the two accounts ask what loyalty means when a country fears its own people: one home front sacrificed willingly for America, while the other was sacrificed by America.",
                 "points": [
                   "The factory worker's pride, “Every plane we built meant a boy coming home sooner,” shows a home front united in shared sacrifice.",
@@ -23921,7 +23921,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -23953,11 +23953,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s37-0-e1",
-                "prompt": "If mass is never lost, where does the “missing” mass go when a log burns? Plan a 5-paragraph essay.",
+                "prompt": "If mass is never lost, where does the “missing” mass go when a log burns? Answer in 1 to 3 paragraphs.",
                 "thesis": "The missing mass goes into the air: burning only rearranges atoms, so the log's mass escapes as invisible gases, heat, and light, and careful weighing proves nothing vanished.",
                 "points": [
                   "A burned log's ashes weigh far less, which looks like mass disappearing, but the gases, carbon dioxide and water vapor, carried it away.",
@@ -24037,7 +24037,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -24064,11 +24064,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s37-1-e1",
-                "prompt": "Why do chemists bother balancing equations? Plan a 5-paragraph essay.",
+                "prompt": "Why do chemists bother balancing equations? Answer in 1 to 3 paragraphs.",
                 "thesis": "Chemists balance equations because an unbalanced equation lies about nature, while a balanced one predicts real masses that factories and bakers depend on.",
                 "points": [
                   "Conservation of mass demands it: input must equal output, and only a balanced equation keeps that promise.",
@@ -24166,7 +24166,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -24311,7 +24311,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -24343,11 +24343,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h38-0-e1",
-                "prompt": "Why remember the Holocaust? Plan a 5-paragraph essay that analyzes a survivor's testimony.",
+                "prompt": "Why remember the Holocaust? Answer in 1 to 3 paragraphs that analyzes a survivor's testimony.",
                 "thesis": "We remember the Holocaust because remembrance is a promise: it keeps the victims' names alive, warns each new generation how hatred grows, and refuses to let hatred win twice.",
                 "points": [
                   "The survivor's testimony returns names and faces to history's numbers, proving that dignity can survive even when everything else is taken.",
@@ -24424,7 +24424,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -24456,11 +24456,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h38-1-e1",
-                "prompt": "Does remembering have to include every victim to be honest? Plan a 5-paragraph essay.",
+                "prompt": "Does remembering have to include every victim to be honest? Answer in 1 to 3 paragraphs.",
                 "thesis": "Honest remembrance must include every victim, because the Nazis' racial laws targeted Jews, Roma, disabled people, political prisoners, and Black Germans alike, and leaving anyone out repeats the erasure.",
                 "points": [
                   "The survivor's songs show that remembrance restores what was taken: names, faces, and the declaration that “we were here, we lived, we mattered.”",
@@ -24537,7 +24537,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -24569,11 +24569,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s38-0-e1",
-                "prompt": "Why isn't speed enough? Plan a 5-paragraph essay defending velocity.",
+                "prompt": "Why isn't speed enough? Answer in 1 to 3 paragraphs defending velocity.",
                 "thesis": "Speed is not enough because it cannot tell you where something is going: only velocity, speed plus direction, fully describes motion.",
                 "points": [
                   "“The train moves at 80 kilometers per hour” tells you how fast, but “80 kilometers per hour north” tells you where it will arrive.",
@@ -24652,7 +24652,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -24684,11 +24684,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s38-1-e1",
-                "prompt": "Is a timeline interval a kind of distance? Plan a 5-paragraph essay.",
+                "prompt": "Is a timeline interval a kind of distance? Answer in 1 to 3 paragraphs.",
                 "thesis": "A timeline interval is a distance in time: the same careful bookkeeping that measures a train's journey measures how long people endured history's chapters.",
                 "points": [
                   "The Nazi regime's 12 years and World War II's 6 years in Europe come from simple subtraction, just as speed comes from division.",
@@ -24785,7 +24785,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -24930,7 +24930,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -24962,11 +24962,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h39-0-e1",
-                "prompt": "Did deterrence keep the peace or just postpone the war? Plan a 5-paragraph essay that analyzes Kennedy's inaugural address.",
+                "prompt": "Did deterrence keep the peace or just postpone the war? Answer in 1 to 3 paragraphs that analyzes Kennedy's inaugural address.",
                 "thesis": "Deterrence kept an uneasy peace: it stopped a direct superpower war for over forty years, but it did so by holding the world hostage to the threat of mutual destruction.",
                 "points": [
                   "NATO and the Warsaw Pact divided Europe into two armed camps, yet neither side dared attack because both could be destroyed in return.",
@@ -25044,7 +25044,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 3 to 4 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -25076,11 +25076,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h39-1-e1",
-                "prompt": "Were African leaders pawns or players in the Cold War? Plan a 5-paragraph essay.",
+                "prompt": "Were African leaders pawns or players in the Cold War? Answer in 1 to 3 paragraphs.",
                 "thesis": "African leaders were players, not pawns: they understood the superpower game and played it carefully, turning the rivalry into schools, roads, and arms for their new nations.",
                 "points": [
                   "Nkrumah accepted aid from both Washington and Moscow while refusing to be owned by either side, which is strategy, not submission.",
@@ -25157,7 +25157,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s1-s1",
@@ -25189,11 +25189,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s39-0-e1",
-                "prompt": "Is acceleration only about speeding up? Plan a 5-paragraph essay.",
+                "prompt": "Is acceleration only about speeding up? Answer in 1 to 3 paragraphs.",
                 "thesis": "Acceleration is not only about speeding up: it is any change in velocity, so braking, turning, and even the arms race's quickening growth all count.",
                 "points": [
                   "Pressing the gas is positive acceleration, but braking is negative acceleration, and turning counts too because direction is part of velocity.",
@@ -25272,7 +25272,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Write 2 to 3 sentences. Then compare with the model answer.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -25299,11 +25299,11 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s39-1-e1",
-                "prompt": "Can a graph change history? Plan a 5-paragraph essay.",
+                "prompt": "Can a graph change history? Answer in 1 to 3 paragraphs.",
                 "thesis": "A graph cannot change history by itself, but it can force honest seeing: the Cold War's upward-bending curve made the arms race's acceleration impossible to ignore.",
                 "points": [
                   "Plotting years against weapons turns frightening numbers into a curve you can see, with the steep bend marking acceleration.",
@@ -25400,7 +25400,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a short paragraph of 3 to 4 sentences. Then compare with the model answer.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -25545,7 +25545,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Re-read the speech excerpt in today's reading, then answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -25577,7 +25577,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h40-0-e1",
@@ -25667,7 +25667,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -25699,7 +25699,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h40-1-e1",
@@ -25826,7 +25826,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s40-0-e1",
@@ -25905,7 +25905,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -25927,7 +25927,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s40-1-e1",
@@ -26028,7 +26028,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write a paragraph of 4 to 5 sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -26172,7 +26172,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Compare the two speeches in today's reading. Answer in 3 to 4 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -26204,7 +26204,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h41-0-e1",
@@ -26284,7 +26284,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -26311,7 +26311,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h41-1-e1",
@@ -26426,7 +26426,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s41-0-e1",
@@ -26510,7 +26510,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -26537,7 +26537,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s41-1-e1",
@@ -26649,7 +26649,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 3 to 4 sentences comparing the two leaders' speeches.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -26831,7 +26831,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h42-0-e1",
@@ -26895,7 +26895,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use the letter excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -26944,7 +26944,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h42-1-e1",
@@ -27059,7 +27059,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s42-0-e1",
@@ -27143,7 +27143,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -27175,7 +27175,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s42-1-e1",
@@ -27286,7 +27286,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -27468,7 +27468,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h43-0-e1",
@@ -27532,7 +27532,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use King's speech excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -27581,7 +27581,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h43-1-e1",
@@ -27705,7 +27705,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s43-0-e1",
@@ -27783,7 +27783,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -27810,7 +27810,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s43-1-e1",
@@ -27921,7 +27921,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Imagine you are writing for a 1968 newspaper. Write 3 to 4 sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -28071,7 +28071,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use the speech excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -28103,7 +28103,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h44-0-e1",
@@ -28184,7 +28184,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -28216,7 +28216,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h44-1-e1",
@@ -28336,7 +28336,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s44-0-e1",
@@ -28423,7 +28423,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -28450,7 +28450,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s44-1-e1",
@@ -28562,7 +28562,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 3 to 4 sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -28739,7 +28739,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h45-0-e1",
@@ -28803,7 +28803,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use the UN resolution excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -28851,7 +28851,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h45-1-e1",
@@ -28989,7 +28989,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s45-0-e1",
@@ -29078,7 +29078,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -29110,7 +29110,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s45-1-e1",
@@ -29222,7 +29222,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 3 to 4 sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -29394,7 +29394,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h46-0-e1",
@@ -29458,7 +29458,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use the Preamble excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -29502,7 +29502,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h46-1-e1",
@@ -29622,7 +29622,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s46-0-e1",
@@ -29706,7 +29706,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -29738,7 +29738,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s46-1-e1",
@@ -29850,7 +29850,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -30032,7 +30032,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h47-0-e1",
@@ -30096,7 +30096,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use the Federalist 51 excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -30158,7 +30158,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h47-1-e1",
@@ -30278,7 +30278,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s47-0-e1",
@@ -30362,7 +30362,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Show your work in 1 to 2 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -30394,7 +30394,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s47-1-e1",
@@ -30506,7 +30506,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -30717,7 +30717,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h48-0-e1",
@@ -30781,7 +30781,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use the court opinion excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -30830,7 +30830,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h48-1-e1",
@@ -30950,7 +30950,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s48-0-e1",
@@ -31030,7 +31030,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -31062,7 +31062,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s48-1-e1",
@@ -31173,7 +31173,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -31323,7 +31323,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use the 19th Amendment excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -31350,7 +31350,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h49-0-e1",
@@ -31430,7 +31430,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -31462,7 +31462,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h49-1-e1",
@@ -31577,7 +31577,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s49-0-e1",
@@ -31661,7 +31661,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -31693,7 +31693,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s49-1-e1",
@@ -31805,7 +31805,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 3 to 4 sentences.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -31986,7 +31986,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Use the Article I excerpt in today's reading. Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h1-s1",
@@ -32013,7 +32013,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h50-0-e1",
@@ -32077,7 +32077,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -32121,7 +32121,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h50-1-e1",
@@ -32255,7 +32255,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s50-0-e1",
@@ -32335,7 +32335,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -32362,7 +32362,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s50-1-e1",
@@ -32474,7 +32474,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Plan a short essay. Write a 3-point outline, one sentence per point.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -32641,7 +32641,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h51-0-e1",
@@ -32705,7 +32705,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -32749,7 +32749,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h51-1-e1",
@@ -32874,7 +32874,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s51-0-e1",
@@ -32963,7 +32963,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences after testing.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -32990,7 +32990,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s51-1-e1",
@@ -33101,7 +33101,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Write 3 to 4 sentences. Use what you learned about elections.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
@@ -33273,7 +33273,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h52-0-e1",
@@ -33337,7 +33337,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h2-s1",
@@ -33380,7 +33380,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "h52-1-e1",
@@ -33500,7 +33500,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s52-0-e1",
@@ -33589,7 +33589,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "shortanswer",
-            "instructions": "Answer in 2 to 3 sentences.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s2-s1",
@@ -33616,7 +33616,7 @@ const MM_WEEKS_68 = [
           },
           {
             "type": "essay",
-            "instructions": "Plan a 5-paragraph essay using this outline.",
+            "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
             "items": [
               {
                 "id": "s52-1-e1",
@@ -33728,7 +33728,7 @@ const MM_WEEKS_68 = [
         },
         {
           "type": "shortanswer",
-          "instructions": "Present your experiment results. Write 4 to 6 sentences or present aloud and summarize here.",
+          "instructions": "Write 1 to 3 well-developed paragraphs. Begin each paragraph with a clear topic sentence, support your ideas with evidence, and explain how the evidence connects to your point. Topic sentence examples: 'One important reason is...', 'The evidence shows...', and 'This matters because...'. You may use an outside source for additional information if needed. If you do, paraphrase or summarize the information in your own words. Do not copy sentences from the source.",
           "items": [
             {
               "id": "f-s1",
