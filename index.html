@@ -7990,6 +7990,37 @@ let wsDetectedScreenDetails = [];
 let wsScreenDetectionDone = false;
 let wsScreenLostAt = 0;
 let wsScreenLostSessions = null;
+let wsWakeLock = null;
+/* While a student is screen sharing, the display stays awake and the
+   launch pad idle timeout stays paused. The Screen Wake Lock API holds
+   the display on; browsers release it when the tab hides, so it is
+   requested again when the tab becomes visible. */
+function wsSharingKeepsAwake(){
+  return !wsParentSession && wsLiveScreenCount() > 0;
+}
+async function wsSyncWakeLock(){
+  if(wsSharingKeepsAwake()){
+    idleClear();
+    const io = document.getElementById('idleOverlay');
+    if(io) io.classList.remove('open');
+    if(wsWakeLock) return true;
+    try{
+      if(!navigator.wakeLock || !navigator.wakeLock.request) return false;
+      wsWakeLock = await navigator.wakeLock.request('screen');
+      wsWakeLock.addEventListener('release', ()=>{ wsWakeLock = null; });
+      return true;
+    }catch(e){ wsWakeLock = null; return false; }
+  }
+  if(wsWakeLock){
+    const lock = wsWakeLock;
+    wsWakeLock = null;
+    try{ await lock.release(); }catch(e){}
+  }
+  return false;
+}
+document.addEventListener('visibilitychange', ()=>{
+  if(document.visibilityState === 'visible') wsSyncWakeLock();
+});
 async function wsRequestCamera(){
   if(wsParentSession) return false;
   if(wsCameraStream){
@@ -8189,6 +8220,7 @@ async function wsRequestScreenShare(){
     }
     wsScreenStreams.push(stream);
     wsScreenLostAt = 0;
+    wsSyncWakeLock();
     track.addEventListener('ended', ()=>{ if(wsScreenStreams.includes(stream)) wsScreenLost(); });
     return true;
   }catch(e){ return false; }
@@ -8220,6 +8252,7 @@ function wsStopScreenShare(){
   const streams = wsScreenStreams;
   wsScreenStreams = [];
   streams.forEach(stream=>{ try{ stream.getTracks().forEach(t=>t.stop()); }catch(e){} });
+  wsSyncWakeLock();
 }
 /* Choosing Close on a monitoring lock never returns to an unmonitored
    board: work flushes to the save outbox, monitoring stops, and the
@@ -8902,6 +8935,7 @@ function idleClear(){
 function idleReset(){
   idleClear();
   try{ if(!isUnlocked()) return; }catch(e){ return; }
+  if(wsSharingKeepsAwake()) return;
   if(wsMonitoringLockOpen()) return;
   const lv = document.getElementById('liveViewOverlay');
   if(lv && lv.classList.contains('open')) return;
@@ -8911,7 +8945,7 @@ function idleWarn(){
   const overlay = document.getElementById('idleOverlay');
   const cd = document.getElementById('idleCountdown');
   if(!overlay) return;
-  if(wsMonitoringLockOpen()){ idleClear(); overlay.classList.remove('open'); return; }
+  if(wsSharingKeepsAwake() || wsMonitoringLockOpen()){ idleClear(); overlay.classList.remove('open'); return; }
   overlay.classList.add('open');
   idleDeadline = Date.now() + idleWarnMs;
   const tick = ()=>{
@@ -8932,7 +8966,7 @@ async function idleLock(){
   const overlay = document.getElementById('idleOverlay');
   if(overlay) overlay.classList.remove('open');
   idleClear();
-  if(wsMonitoringLockOpen()) return;
+  if(wsSharingKeepsAwake() || wsMonitoringLockOpen()) return;
   await wsFlushAllWork();
   destroyBoardPlayers();
   try{ closeAllModals(true); }catch(e){}
@@ -10620,7 +10654,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261130t';
+const APP_VERSION = '20261202a';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
