@@ -2163,7 +2163,7 @@ function visibleStudentsFrom(list){
 function visibleStudents(){ return visibleStudentsFrom(state.students || []); }
 function applyStudentPrivacyChrome(){
   const studentSession = (typeof sessionStudentId !== 'undefined' && sessionStudentId && !wsParentSession);
-  ['openArchive','openLiveViewBtn','openSettings','previewUpcomingBtn'].forEach(id=>{
+  ['openLiveViewBtn','openSettings','previewUpcomingBtn'].forEach(id=>{
     const el = document.getElementById(id);
     if(el) el.style.display = studentSession ? 'none' : '';
   });
@@ -6944,6 +6944,8 @@ function buildFullDayHTML(dateObj, content, checks, weekWords, wsResponses, ceRe
 async function renderGradebookTab(){
   const host = document.getElementById('gradebookDays');
   if(!host) return;
+  const gbStudents = visibleStudents();
+  const parentTools = !(typeof sessionStudentId !== 'undefined' && sessionStudentId && !wsParentSession);
   // Math is graded from the score typed at check-off. Days where Math was
   // checked with no score entered have no grade; surface them for entry.
   const missingMath = {};
@@ -6954,7 +6956,7 @@ async function renderGradebookTab(){
       if(!m) continue;
       const cRes = await storageGetStrict(k);
       const checks = (cRes.ok && cRes.value) || {};
-      for(const s of (state.students || [])){
+      for(const s of gbStudents){
         if(checks[s.id] && checks[s.id].math){
           const gb = (state.gradebook || {})[s.id];
           const has = gb && gb.entries && Object.values(gb.entries).some(en=> en.date === m[1] && en.subject === 'math');
@@ -6968,18 +6970,18 @@ async function renderGradebookTab(){
     if(parts.length !== 3) return dstr || '';
     return new Date(parts[0], parts[1]-1, parts[2], 12).toLocaleDateString('en-US', { month:'short', day:'numeric' });
   };
-  host.innerHTML = '<div style="display:flex;justify-content:flex-end;margin-bottom:10px;"><button type="button" id="gbRefreshBtn" class="btn btn-primary" style="font-size:12.5px;padding:7px 14px;">↻ Refresh grades</button></div>' + (state.students || []).map(s=>{
+  host.innerHTML = (parentTools ? '<div style="display:flex;justify-content:flex-end;margin-bottom:10px;"><button type="button" id="gbRefreshBtn" class="btn btn-primary" style="font-size:12.5px;padding:7px 14px;">↻ Refresh grades</button></div>' : '') + gbStudents.map(s=>{
     const gb = (state.gradebook || {})[s.id];
     const entries = gb && gb.entries ? Object.values(gb.entries).sort((a,b)=> (b.date||'').localeCompare(a.date||'') || ((b.ts||0)-(a.ts||0))) : [];
-    const recent = entries.slice(0, 8).map(en=>'<div class="info-line"><span>' + fmtDate(en.date) + ' \u00B7 ' + esc(GRADE_SUBJECT_LABELS[en.subject]||en.subject) + (en.label ? ' \u00B7 ' + esc(en.label) : '') + (en.override ? ' \u00B7 Parent override' : '') + '</span><span><strong>' + en.pct + '%</strong> <button type="button" class="btn btn-ghost" data-gb-edit="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;margin-left:6px;">Edit</button></span></div>').join('');
+    const recent = entries.slice(0, 8).map(en=>'<div class="info-line"><span>' + fmtDate(en.date) + ' \u00B7 ' + esc(GRADE_SUBJECT_LABELS[en.subject]||en.subject) + (en.label ? ' \u00B7 ' + esc(en.label) : '') + (en.override ? ' \u00B7 Parent override' : '') + '</span><span><strong>' + en.pct + '%</strong>' + (parentTools ? ' <button type="button" class="btn btn-ghost" data-gb-edit="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;margin-left:6px;">Edit</button>' : '') + '</span></div>').join('');
     const missing = (missingMath[s.id] || []).sort().reverse().map(dstr=>'<div class="info-line"><span>' + fmtDate(dstr) + ' \u00B7 Math checked, no score entered</span><span><button type="button" class="btn btn-ghost" data-math-add="' + s.id + '" data-math-date="' + dstr + '" style="font-size:11.5px;padding:3px 9px;">Add score</button></span></div>').join('');
-    const below80 = entries.filter(en=> en.pct < 80).sort((a,b)=> a.pct - b.pct || (b.date||'').localeCompare(a.date||'')).map(en=>'<div class="info-line"><span>' + fmtDate(en.date) + ' \u00B7 ' + esc(GRADE_SUBJECT_LABELS[en.subject]||en.subject) + (en.label ? ' \u00B7 ' + esc(en.label) : '') + '</span><span><strong style="color:var(--orange);">' + en.pct + '%</strong> <button type="button" class="btn btn-ghost" data-gb-view="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;margin-left:6px;">View lesson</button> <button type="button" class="btn btn-ghost" data-gb-edit="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;">Edit</button></span></div>').join('');
+    const below80 = entries.filter(en=> en.pct < 80).sort((a,b)=> a.pct - b.pct || (b.date||'').localeCompare(a.date||'')).map(en=>'<div class="info-line"><span>' + fmtDate(en.date) + ' \u00B7 ' + esc(GRADE_SUBJECT_LABELS[en.subject]||en.subject) + (en.label ? ' \u00B7 ' + esc(en.label) : '') + '</span><span><strong style="color:var(--orange);">' + en.pct + '%</strong> <button type="button" class="btn btn-ghost" data-gb-view="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;margin-left:6px;">View lesson</button>' + (parentTools ? ' <button type="button" class="btn btn-ghost" data-gb-edit="' + s.id + '" data-gb-key="' + escAttr(en.date + '|' + en.subject + '|' + en.source) + '" style="font-size:11.5px;padding:3px 9px;">Edit</button>' : '') + '</span></div>').join('');
     return '<div class="card" style="margin-bottom:12px;">'
       + '<div style="display:flex;justify-content:space-between;align-items:center;">'
       + '<div style="font-family:\'Oswald\',sans-serif;font-size:17px;font-weight:700;">' + esc(firstName(s.name)) + '</div>'
       + '<div class="grade-badge">' + esc(s.grade) + ' GRADE</div></div>'
       + '<div style="margin-top:8px;">' + gradesSectionHTML(s) + '</div>'
-      + (missing ? '<div class="mini-lbl" style="margin-top:10px;">Missing math scores</div>' + missing : '')
+      + (parentTools && missing ? '<div class="mini-lbl" style="margin-top:10px;">Missing math scores</div>' + missing : '')
       + (below80 ? '<div class="mini-lbl" style="margin-top:10px;">Below 80</div>' + below80 : '')
       + (recent ? '<div class="mini-lbl" style="margin-top:10px;">Recent grades</div>' + recent : '')
       + '</div>';
@@ -7000,6 +7002,7 @@ async function renderGradebookTab(){
   });
 }
 async function openMathScoreModal(studentId, dateStr){
+  if(typeof sessionStudentId !== 'undefined' && sessionStudentId && !wsParentSession) return;
   const student = state.students.find(s=>s.id===studentId);
   const overlay = document.createElement('div');
   overlay.className = 'modal-overlay open';
@@ -7033,6 +7036,7 @@ async function viewGradeEntry(studentId, key){
   if(en.source === 'friday-review'){ openPastWorksheet(en.date, studentId, 'friday'); return; }
   if(en.source === 'friday-form'){ openPastTest(en.date, studentId); return; }
   if(en.source === 'spanish-test'){
+    if(typeof sessionStudentId !== 'undefined' && sessionStudentId && !wsParentSession){ showToast('Your Spanish test grade is shown on your grade card.'); return; }
     openGradingModal();
     document.getElementById('gradeDateInput').value = en.date;
     document.getElementById('gradeStudentInput').value = studentId;
@@ -7042,6 +7046,7 @@ async function viewGradeEntry(studentId, key){
   showToast('No lesson to open for this grade.');
 }
 async function openGradeOverrideModal(studentId, key){
+  if(typeof sessionStudentId !== 'undefined' && sessionStudentId && !wsParentSession) return;
   const gb = await loadGradebook(studentId);
   const en = gb.entries[key];
   if(!en) return;
@@ -10654,7 +10659,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261202a';
+const APP_VERSION = '20261202b';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
