@@ -5,35 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>Towns Family Command Center</title>
-<!-- towns-render-v2 -->
+<!-- towns-light-edit-v3 -->
 <style>
-  :root { color-scheme: dark; --bg:#0b0b0d; --card:#15151a; --line:#2a2a33; --text:#f4f1ea; --muted:#b8b2a7; --gold:#d9a441; --red:#c8102e; }
+  :root { color-scheme: light; --bg:#f7f2e8; --card:#fffdf8; --line:#e2d8c8; --text:#241f18; --muted:#6f6659; --gold:#b7791f; --gold-soft:#f3e2bd; --red:#c8102e; --green:#1f7a3d; }
   * { box-sizing: border-box; }
-  body { margin:0; min-height:100vh; background:radial-gradient(circle at top, #1d1a16 0, var(--bg) 52%); color:var(--text); font-family:Inter, Arial, sans-serif; }
+  body { margin:0; min-height:100vh; background:linear-gradient(180deg, #fff8ea 0, var(--bg) 46%); color:var(--text); font-family:Inter, Arial, sans-serif; }
   main { width:min(980px, calc(100% - 32px)); margin:0 auto; padding:42px 0; }
   .brand { letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-size:12px; font-weight:800; }
   h1 { font-family:Oswald, Arial, sans-serif; font-size:clamp(34px, 7vw, 64px); line-height:.95; margin:10px 0 12px; text-transform:uppercase; }
   h2 { font-family:Oswald, Arial, sans-serif; font-size:24px; margin:0 0 12px; text-transform:uppercase; }
   h3 { font-size:16px; margin:0 0 6px; }
   p { color:var(--muted); line-height:1.6; }
-  .card { background:rgba(21,21,26,.94); border:1px solid var(--line); border-radius:18px; padding:22px; box-shadow:0 24px 70px rgba(0,0,0,.35); margin-bottom:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; box-shadow:0 18px 50px rgba(91,68,32,.12); margin-bottom:18px; }
   label { display:block; font-size:13px; color:var(--muted); margin:14px 0 6px; }
-  input { width:100%; border:1px solid var(--line); border-radius:12px; background:#0f0f13; color:var(--text); padding:13px 14px; font-size:16px; }
+  input, textarea { width:100%; border:1px solid var(--line); border-radius:12px; background:#fff; color:var(--text); padding:13px 14px; font-size:16px; }
+  textarea { min-height:96px; resize:vertical; }
   button { border:0; border-radius:12px; padding:13px 16px; font-weight:800; cursor:pointer; }
-  .primary { background:var(--gold); color:#171106; width:100%; margin-top:16px; }
-  .ghost { background:transparent; color:var(--text); border:1px solid var(--line); width:100%; margin-top:10px; }
-  .status { margin-top:16px; border-left:4px solid var(--gold); padding:10px 12px; background:#101014; color:var(--muted); }
+  .primary { background:var(--gold); color:#fff; width:100%; margin-top:16px; }
+  .ghost { background:#fff; color:var(--text); border:1px solid var(--line); width:100%; margin-top:10px; }
+  .small { width:auto; padding:8px 12px; margin-top:10px; }
+  .status { margin-top:16px; border-left:4px solid var(--gold); padding:10px 12px; background:#fff7e6; color:var(--muted); }
   .hidden { display:none; }
   .summary { display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:12px; margin:16px 0; }
-  .metric { border:1px solid var(--line); border-radius:14px; padding:14px; background:#101014; }
+  .metric { border:1px solid var(--line); border-radius:14px; padding:14px; background:#fff7e6; }
   .metric strong { display:block; font-size:24px; color:var(--gold); }
   .item { border-top:1px solid var(--line); padding:14px 0; }
   .item:first-of-type { border-top:0; }
-  .chip { display:inline-block; border:1px solid var(--gold); color:var(--gold); border-radius:999px; padding:2px 8px; font-size:12px; font-weight:800; margin-left:8px; vertical-align:middle; }
-  .done { color:#9fe6a8; font-weight:800; }
+  .chip { display:inline-block; border:1px solid var(--gold); color:var(--gold); background:#fff7e6; border-radius:999px; padding:2px 8px; font-size:12px; font-weight:800; margin-left:8px; vertical-align:middle; }
+  .done { color:var(--green); font-weight:800; }
   dl { display:grid; grid-template-columns:minmax(120px, 220px) 1fr; gap:6px 14px; margin:10px 0 0; }
   dt { color:var(--muted); font-size:13px; }
   dd { margin:0; color:var(--text); }
+  .editor { margin-top:12px; border:1px solid var(--line); border-radius:14px; padding:14px; background:#fffaf0; }
+  .checkrow { display:flex; gap:18px; flex-wrap:wrap; margin-top:12px; }
+  .checkrow label { display:flex; align-items:center; gap:8px; margin:0; color:var(--text); }
+  .checkrow input { width:auto; }
+  .actions { display:flex; gap:10px; flex-wrap:wrap; }
+  .save { background:var(--gold); color:#fff; }
+  .cancel { background:#fff; color:var(--text); border:1px solid var(--line); }
   @media (max-width:640px) { dl { grid-template-columns:1fr; } }
 </style>
 </head>
@@ -53,6 +62,7 @@
   </section>
   <section class="card hidden" id="dataCard">
     <p id="signedInAs"></p>
+    <p>To edit information, tap Edit on any item, change the text, then tap Save. Changes save to Supabase for authorized family users.</p>
     <div id="dataView">Loading...</div>
     <button class="ghost" id="signOutBtn" type="button">Sign out</button>
   </section>
@@ -67,6 +77,9 @@ const loginCard = document.getElementById('loginCard');
 const dataCard = document.getElementById('dataCard');
 const dataView = document.getElementById('dataView');
 const signedInAs = document.getElementById('signedInAs');
+let currentUser = null;
+let currentPayload = null;
+let currentUpdatedAt = null;
 function setStatus(message) { statusEl.textContent = message; }
 function esc(value) {
   return String(value == null ? '' : value).replace(/[&<>"']/g, function (ch) {
@@ -80,20 +93,40 @@ function renderFields(fields) {
     return '<dt>' + esc(pair[0]) + '</dt><dd>' + esc(pair[1]) + '</dd>';
   }).join('') + '</dl>';
 }
-function renderItem(item) {
+function renderEditor(item, sectionIndex, itemIndex) {
+  const fields = Object.entries(item.fields || {}).map(function (pair) {
+    return '<label>' + esc(pair[0]) + '<input data-field-key="' + esc(pair[0]) + '" value="' + esc(pair[1]) + '"></label>';
+  }).join('');
+  return '<div class="editor hidden" id="editor-' + sectionIndex + '-' + itemIndex + '">' +
+    '<label>Title<input data-edit-title value="' + esc(item.title || '') + '"></label>' +
+    '<label>Details<textarea data-edit-body>' + esc(item.body || '') + '</textarea></label>' +
+    fields +
+    '<div class="checkrow">' +
+    '<label><input type="checkbox" data-edit-done' + (item.done ? ' checked' : '') + '> Done</label>' +
+    '<label><input type="checkbox" data-edit-needs' + (item.needsFill ? ' checked' : '') + '> Needs info</label>' +
+    '</div>' +
+    '<div class="actions"><button class="save small" type="button" data-save-item="' + sectionIndex + ':' + itemIndex + '">Save</button>' +
+    '<button class="cancel small" type="button" data-cancel-item="' + sectionIndex + ':' + itemIndex + '">Cancel</button></div>' +
+    '<div class="status hidden" data-edit-status></div></div>';
+}
+function renderItem(item, sectionIndex, itemIndex) {
   const title = item.title ? '<h3>' + esc(item.title) + (item.needsFill ? '<span class="chip">Needs info</span>' : '') + (item.done ? ' <span class="done">Done</span>' : '') + '</h3>' : '';
   const body = item.body ? '<p>' + esc(item.body) + '</p>' : '';
-  return '<article class="item">' + title + body + renderFields(item.fields) + '</article>';
+  return '<article class="item">' + title + body + renderFields(item.fields) +
+    '<button class="ghost small" type="button" data-edit-item="' + sectionIndex + ':' + itemIndex + '">Edit</button>' +
+    renderEditor(item, sectionIndex, itemIndex) + '</article>';
 }
 function renderData(payload, updatedAt) {
+  currentPayload = payload;
+  currentUpdatedAt = updatedAt;
   if (!payload || payload.status === 'setup_pending') {
     dataView.innerHTML = '<p>Signed in. Command center setup is still pending.</p>';
     return;
   }
   const sections = payload.sections || [];
-  const needsInfo = payload.needsInfoCount == null ? sections.reduce(function (sum, section) {
+  const needsInfo = sections.reduce(function (sum, section) {
     return sum + (section.items || []).filter(function (item) { return item.needsFill; }).length;
-  }, 0) : payload.needsInfoCount;
+  }, 0);
   const settings = payload.settings || {};
   let html = '<div class="summary">';
   html += '<div class="metric"><strong>' + esc(sections.length) + '</strong>Sections</div>';
@@ -101,12 +134,67 @@ function renderData(payload, updatedAt) {
   html += '<div class="metric"><strong>' + esc(settings.last_updated || 'To complete') + '</strong>Last updated</div>';
   html += '</div>';
   if (updatedAt) html += '<p>Data updated: ' + esc(new Date(updatedAt).toLocaleString()) + '</p>';
-  html += sections.map(function (section) {
-    return '<section class="card"><h2>' + esc(section.title || section.id) + '</h2>' + (section.items || []).map(renderItem).join('') + '</section>';
+  html += sections.map(function (section, sectionIndex) {
+    return '<section class="card"><h2>' + esc(section.title || section.id) + '</h2>' + (section.items || []).map(function (item, itemIndex) {
+      return renderItem(item, sectionIndex, itemIndex);
+    }).join('') + '</section>';
   }).join('');
   dataView.innerHTML = html;
 }
+async function savePayload() {
+  const now = new Date().toISOString();
+  currentPayload.needsInfoCount = (currentPayload.sections || []).reduce(function (sum, section) {
+    return sum + (section.items || []).filter(function (item) { return item.needsFill; }).length;
+  }, 0);
+  currentPayload.settings = currentPayload.settings || {};
+  currentPayload.settings.last_updated = new Date().toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+  const { data, error } = await sb.from('towns_command_center').update({
+    data: currentPayload,
+    updated_at: now,
+    updated_by: currentUser.id
+  }).eq('id', 'main').select('data, updated_at').single();
+  if (error) throw error;
+  renderData(data.data, data.updated_at);
+}
+dataView.addEventListener('click', async function (event) {
+  const editBtn = event.target.closest('[data-edit-item]');
+  const cancelBtn = event.target.closest('[data-cancel-item]');
+  const saveBtn = event.target.closest('[data-save-item]');
+  if (editBtn) {
+    const parts = editBtn.getAttribute('data-edit-item').split(':');
+    document.getElementById('editor-' + parts[0] + '-' + parts[1]).classList.remove('hidden');
+    return;
+  }
+  if (cancelBtn) {
+    renderData(currentPayload, currentUpdatedAt);
+    return;
+  }
+  if (!saveBtn) return;
+  const parts = saveBtn.getAttribute('data-save-item').split(':');
+  const sectionIndex = Number(parts[0]);
+  const itemIndex = Number(parts[1]);
+  const editor = document.getElementById('editor-' + sectionIndex + '-' + itemIndex);
+  const status = editor.querySelector('[data-edit-status]');
+  const item = currentPayload.sections[sectionIndex].items[itemIndex];
+  item.title = editor.querySelector('[data-edit-title]').value;
+  item.body = editor.querySelector('[data-edit-body]').value;
+  item.fields = item.fields || {};
+  editor.querySelectorAll('[data-field-key]').forEach(function (input) {
+    item.fields[input.getAttribute('data-field-key')] = input.value;
+  });
+  item.done = editor.querySelector('[data-edit-done]').checked;
+  item.needsFill = editor.querySelector('[data-edit-needs]').checked;
+  item.filled = !item.needsFill;
+  status.classList.remove('hidden');
+  status.textContent = 'Saving...';
+  try {
+    await savePayload();
+  } catch (error) {
+    status.textContent = error.message || 'Save failed.';
+  }
+});
 async function loadData(user) {
+  currentUser = user;
   loginCard.classList.add('hidden');
   dataCard.classList.remove('hidden');
   signedInAs.textContent = 'Signed in as ' + user.email;
@@ -141,6 +229,8 @@ document.getElementById('magicBtn').addEventListener('click', async () => {
 });
 document.getElementById('signOutBtn').addEventListener('click', async () => {
   await sb.auth.signOut();
+  currentUser = null;
+  currentPayload = null;
   dataCard.classList.add('hidden');
   loginCard.classList.remove('hidden');
   setStatus('Signed out.');
