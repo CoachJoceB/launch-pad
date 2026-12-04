@@ -2274,13 +2274,57 @@ function spanishTopicForDay(){
 function spFill(t, student){ return String(t).replace(/\{name\}/g, firstName(student.name)); }
 function spPickVoice(lang){
   const vs = window.speechSynthesis ? speechSynthesis.getVoices() : [];
-  const m = vs.filter(v => v.lang && v.lang.toLowerCase().indexOf(lang.slice(0,2)) === 0);
-  if(lang === 'es-MX') return m.filter(v => /es[-_]MX/i.test(v.lang))[0] || m[0] || null;
-  return m[0] || null;
+  const prefix = lang.slice(0,2).toLowerCase();
+  const m = vs.filter(v => v.lang && v.lang.toLowerCase().replace('_','-').indexOf(prefix) === 0);
+  if(!m.length) return null;
+  const scored = m.map(v => {
+    let score = 0;
+    const vl = v.lang.toLowerCase().replace('_','-');
+    if(vl === lang.toLowerCase()) score += 4;
+    if(prefix === 'es' && (vl === 'es-mx' || vl === 'es-us')) score += 2;
+    if(/español|espanol|spanish/i.test(v.name || '')) score += 2;
+    if(/google/i.test(v.name || '')) score += 1;
+    return { v:v, score:score };
+  }).sort((a,b)=>b.score - a.score);
+  return scored[0].v;
+}
+function spSpeakMixed(text){
+  const clean = String(text || '').trim();
+  if(!clean) return;
+  if(!window.speechSynthesis) return;
+  speechSynthesis.cancel();
+  const parts = [];
+  const re = /["“]([^"”]+)["”]/g;
+  let last = 0, m;
+  while((m = re.exec(clean)) !== null){
+    if(m.index > last) parts.push({ text: clean.slice(last, m.index), lang: 'en-US' });
+    parts.push({ text: m[1], lang: 'es-MX' });
+    last = m.index + m[0].length;
+  }
+  if(last < clean.length) parts.push({ text: clean.slice(last), lang: 'en-US' });
+  if(!parts.length) parts.push({ text: clean, lang: 'en-US' });
+  parts.forEach(part => {
+    const t = part.text.trim();
+    if(!t) return;
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = part.lang;
+    u.rate = part.lang === 'es-MX' ? 0.9 : 0.98;
+    const v = spPickVoice(part.lang);
+    if(v){ try { u.voice = v; } catch(e) {} }
+    speechSynthesis.speak(u);
+  });
 }
 function spSpeak(text, rate, lang, onend){
   lang = lang || 'es-MX';
   if(!window.speechSynthesis){ if(onend) setTimeout(onend, 400); return; }
+  if(!speechSynthesis.getVoices().length && !spSpeak._waited){
+    spSpeak._waited = true;
+    let spoke = false;
+    const go = ()=>{ if(!spoke){ spoke = true; spSpeak(text, rate, lang, onend); } };
+    try { speechSynthesis.addEventListener('voiceschanged', go, { once: true }); } catch(e) {}
+    setTimeout(go, 700);
+    return;
+  }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = lang; u.rate = rate || 0.95;
@@ -2818,8 +2862,8 @@ async function openSpanishLesson(studentId){
         const lb = reviewFb.querySelector('[data-sp-review-listen]');
         if(lb) lb.addEventListener('click', ()=>spSpeak(model, 0.92));
         const hb = reviewFb.querySelector('[data-sp-tutor-hear]');
-        if(hb && tutorText) hb.addEventListener('click', ()=>spSpeakEN(spLongNumbers(tutorText)));
-        if(tutorText) spSpeakEN(spLongNumbers(tutorText));
+        if(hb && tutorText) hb.addEventListener('click', ()=>spSpeakMixed(spLongNumbers(tutorText)));
+        if(tutorText) spSpeakMixed(spLongNumbers(tutorText));
         reviewAnswer.disabled = false; reviewNext.disabled = false;
         saveSpanish(studentId);
       };
@@ -2856,8 +2900,8 @@ async function openSpanishLesson(studentId){
           const longText = spLongNumbers(text);
           tutorA.innerHTML = esc(longText) + ' <button type="button" class="btn btn-ghost" data-sp-tutor-hear="1" style="padding:3px 9px;font-size:12px;">Hear tutor</button>';
           const hb = tutorA.querySelector('[data-sp-tutor-hear]');
-          if(hb) hb.addEventListener('click', ()=>spSpeakEN(longText));
-          spSpeakEN(longText);
+          if(hb) hb.addEventListener('click', ()=>spSpeakMixed(longText));
+          spSpeakMixed(longText);
         } else {
           tutorA.textContent = 'The tutor is not connected yet. Use your notes and the model answers for now.';
         }
@@ -10874,7 +10918,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261204c';
+const APP_VERSION = '20261204d';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
