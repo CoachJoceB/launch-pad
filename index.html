@@ -2246,6 +2246,31 @@ function spLongNumbers(text){
     return spNumWords(parseInt(m, 10));
   });
 }
+function spNumWordsES(n){
+  const ones = ['cero','uno','dos','tres','cuatro','cinco','seis','siete','ocho','nueve','diez','once','doce','trece','catorce','quince','dieciséis','diecisiete','dieciocho','diecinueve','veinte','veintiuno','veintidós','veintitrés','veinticuatro','veinticinco','veintiséis','veintisiete','veintiocho','veintinueve'];
+  const tens = ['','','','treinta','cuarenta','cincuenta','sesenta','setenta','ochenta','noventa'];
+  const hundreds = ['','ciento','doscientos','trescientos','cuatrocientos','quinientos','seiscientos','setecientos','ochocientos','novecientos'];
+  n = Math.floor(Math.abs(n));
+  if(n < 30) return ones[n];
+  if(n < 100) return tens[Math.floor(n/10)] + (n % 10 ? ' y ' + ones[n % 10] : '');
+  if(n === 100) return 'cien';
+  if(n < 1000) return hundreds[Math.floor(n/100)] + (n % 100 ? ' ' + spNumWordsES(n % 100) : '');
+  if(n < 10000) return (Math.floor(n/1000) === 1 ? 'mil' : spNumWordsES(Math.floor(n/1000)) + ' mil') + (n % 1000 ? ' ' + spNumWordsES(n % 1000) : '');
+  return String(n);
+}
+function spLongNumbersMixed(text){
+  const clean = String(text || '');
+  const re = /["“]([^"”]+)["”]/g;
+  let out = '', last = 0, m;
+  const esConv = (t)=>t.replace(/\d+(?:\.\d+)?/g, (x)=>spNumWordsES(parseInt(x, 10)));
+  while((m = re.exec(clean)) !== null){
+    out += spLongNumbers(clean.slice(last, m.index));
+    out += '"' + esConv(m[1]) + '"';
+    last = m.index + m[0].length;
+  }
+  out += spLongNumbers(clean.slice(last));
+  return out;
+}
 function spTutorBoxHTML(){
   return '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep);font-weight:600;margin-top:12px;">Ask the tutor</div>'
     + '<div style="background:#fff;border:1.5px solid var(--amber);border-radius:10px;padding:12px 14px;margin-top:6px;">'
@@ -2857,13 +2882,13 @@ async function openSpanishLesson(studentId){
         reviewFb.textContent = 'Checking your answer...';
         const tutorText = transcript ? await spTutorCall({ mode:'review', promptEn:item.en, transcript:transcript, model:model, studentName:firstName(student.name) }) : null;
         reviewFb.innerHTML = (transcript ? '<div style="font-size:13px;color:var(--ink-soft);">You said: ' + esc(transcript) + '</div>' : '')
-          + (tutorText ? '<div><strong>Tutor:</strong> ' + esc(spLongNumbers(tutorText)) + ' <button type="button" class="btn btn-ghost" data-sp-tutor-hear="1" style="padding:3px 9px;font-size:12px;">Hear tutor</button></div>' : ((fb.good.length ? '<div>Good: you used <strong>' + esc(fb.good.join(', ')) + '</strong>.</div>' : '') + (fb.missing.length ? '<div>Next practice: add <strong>' + esc(fb.missing.join(', ')) + '</strong>.</div>' : '<div>Strong answer. That is test ready.</div>')))
+          + (tutorText ? '<div><strong>Tutor:</strong> ' + esc(spLongNumbersMixed(tutorText)) + ' <button type="button" class="btn btn-ghost" data-sp-tutor-hear="1" style="padding:3px 9px;font-size:12px;">Hear tutor</button></div>' : ((fb.good.length ? '<div>Good: you used <strong>' + esc(fb.good.join(', ')) + '</strong>.</div>' : '') + (fb.missing.length ? '<div>Next practice: add <strong>' + esc(fb.missing.join(', ')) + '</strong>.</div>' : '<div>Strong answer. That is test ready.</div>')))
           + '<div style="margin-top:4px;">Model answer: <strong>' + esc(model) + '</strong> <button type="button" class="btn btn-ghost" data-sp-review-listen="1" style="padding:3px 9px;font-size:12px;">Listen</button></div>';
         const lb = reviewFb.querySelector('[data-sp-review-listen]');
         if(lb) lb.addEventListener('click', ()=>spSpeak(model, 0.92));
         const hb = reviewFb.querySelector('[data-sp-tutor-hear]');
-        if(hb && tutorText) hb.addEventListener('click', ()=>spSpeakMixed(spLongNumbers(tutorText)));
-        if(tutorText) spSpeakMixed(spLongNumbers(tutorText));
+        if(hb && tutorText) hb.addEventListener('click', ()=>spSpeakMixed(spLongNumbersMixed(tutorText)));
+        if(tutorText) spSpeakMixed(spLongNumbersMixed(tutorText));
         reviewAnswer.disabled = false; reviewNext.disabled = false;
         saveSpanish(studentId);
       };
@@ -2897,7 +2922,7 @@ async function openSpanishLesson(studentId){
       const text = await spTutorCall({ mode:'ask', question:q, studentName:firstName(student.name) });
       if(tutorA){
         if(text){
-          const longText = spLongNumbers(text);
+          const longText = spLongNumbersMixed(text);
           tutorA.innerHTML = esc(longText) + ' <button type="button" class="btn btn-ghost" data-sp-tutor-hear="1" style="padding:3px 9px;font-size:12px;">Hear tutor</button>';
           const hb = tutorA.querySelector('[data-sp-tutor-hear]');
           if(hb) hb.addEventListener('click', ()=>spSpeakMixed(longText));
@@ -10918,7 +10943,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261204d';
+const APP_VERSION = '20261204e';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
