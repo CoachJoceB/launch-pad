@@ -2193,6 +2193,29 @@ const SP_PROMPTS = {
 };
 const SP_SURPRISE = ['What is your name?','Where are you from?','How old are you?','How are you?','Spell your name for me.','Introduce a friend. Tell me their name and where they are from.','Greet me in the morning and ask how I am.','Say goodbye politely.'];
 const SP_LESSON_TITLES = { l1:'Spanish sounds, greetings, soy, me llamo, mucho gusto', l2:'Asking back: name, origin, age, and numbers 0 to 31', l3:'Introduce someone else and spell names', l4:'Mini conversation and repair phrases' };
+/* Pre-test review: English prompts with the Spanish pieces a strong answer
+   uses. The site checks the spoken answer instantly and gives corrective
+   feedback before the graded test starts. */
+const SP_REVIEW = [
+  { en:'What is your name?', groups:[{ label:'me llamo', tokens:['me','llamo'] }], model:'Me llamo {name}.' },
+  { en:'Where are you from?', groups:[{ label:'soy de', tokens:['soy','de'] }], model:'Soy de Pensacola.' },
+  { en:'How old are you?', groups:[{ label:'tengo', tokens:['tengo'] }, { label:'años', tokens:['anos'] }], model:'Tengo quince años. (Use your real age.)' },
+  { en:'Introduce a friend. Tell me their name and where they are from.', groups:[{ label:'se llama', tokens:['se','llama'] }, { label:'es de', tokens:['es','de'] }], model:'Él es mi amigo. Se llama David. Es de Florida.' },
+  { en:'Greet me in the morning and ask how I am.', groups:[{ label:'buenos días', tokens:['buenos','dias'] }, { label:'¿cómo estás?', tokens:['como','estas'] }], model:'Buenos días. ¿Cómo estás?' },
+  { en:'Say goodbye politely.', groups:[{ label:'mucho gusto', tokens:['mucho','gusto'] }, { label:'hasta luego', tokens:['hasta','luego'] }], model:'Mucho gusto. Hasta luego.' }
+];
+function spNormSpeech(t){
+  return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+function spReviewFeedback(transcript, item){
+  const norm = ' ' + spNormSpeech(transcript) + ' ';
+  const good = [], missing = [];
+  item.groups.forEach(gr=>{
+    const hit = gr.tokens.every(tok => norm.indexOf(' ' + tok + ' ') > -1 || norm.indexOf(tok) > -1);
+    if(hit) good.push(gr.label); else missing.push(gr.label);
+  });
+  return { good:good, missing:missing, passed: missing.length === 0 };
+}
 let spCache = {};
 let spActiveRec = null;
 function spanishKey(dateStr, studentId){ return 'spanish:' + dateStr + ':' + studentId; }
@@ -2240,6 +2263,8 @@ async function loadSpanish(dateStr, studentId){
   if(typeof val.numDone !== 'boolean') val.numDone = false;
   if(!Array.isArray(val.surpriseSet)) val.surpriseSet = [];
   if(typeof val.surpriseIdx !== 'number') val.surpriseIdx = -1;
+  if(typeof val.notes !== 'string') val.notes = '';
+  if(!val.review || typeof val.review !== 'object') val.review = { idx: -1, done: false, passed: 0 };
   return val;
 }
 async function saveSpanish(studentId){
@@ -2447,9 +2472,21 @@ async function openSpanishLesson(studentId){
       + '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep);font-weight:600;margin-top:12px;">Step 3 · Exit dialogue recording</div>'
       + '<div style="background:#fff;border:1.5px solid var(--amber);border-radius:10px;padding:12px 14px;margin-top:6px;"><div style="font-size:15px;line-height:1.5;">Act out this dialogue with your partner. Tap Listen on each partner line, then record each of your lines. Your lines use every phrase from this lesson.</div>'
       + spDialogueHTML(lesson, student, g)
-      + '<div id="sp-dialogue-progress" style="font-size:13.5px;font-weight:600;color:var(--ink-soft);margin-top:6px;">' + (dlgDone === dlgTotal ? 'Exit dialogue complete. Every line recorded.' : 'Your lines recorded: ' + dlgDone + ' of ' + dlgTotal) + '</div></div>';
+      + '<div id="sp-dialogue-progress" style="font-size:13.5px;font-weight:600;color:var(--ink-soft);margin-top:6px;">' + (dlgDone === dlgTotal ? 'Exit dialogue complete. Every line recorded.' : 'Your lines recorded: ' + dlgDone + ' of ' + dlgTotal) + '</div></div>'
+      + '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep);font-weight:600;margin-top:12px;">Step 4 · My Spanish notes</div>'
+      + '<div style="background:#fff;border:1.5px solid var(--amber);border-radius:10px;padding:12px 14px;margin-top:6px;"><div style="font-size:14.5px;line-height:1.5;">Write your notes in your own words. Writing helps you remember tomorrow.</div>'
+      + '<ul style="font-size:14px;line-height:1.6;margin:6px 0 0 18px;padding:0;"><li>Write 3 phrases you learned today.</li><li>Write what each phrase means.</li><li>Write one phrase you still need to practice.</li></ul>'
+      + '<textarea id="sp-notes" rows="6" placeholder="Type your notes here..." style="width:100%;margin-top:8px;padding:10px;border:1.5px solid var(--line-light);border-radius:8px;font-size:15px;">' + esc(g.notes) + '</textarea>'
+      + '<div id="sp-notes-status" style="font-size:12.5px;font-weight:600;color:var(--ink-soft);margin-top:4px;">' + (g.notes ? 'Notes saved. Add to them anytime.' : '') + '</div>'
+      + '<details style="margin-top:10px;"><summary style="font-weight:600;cursor:pointer;">My Spanish notebook (notes from earlier days)</summary><div id="sp-notebook" style="margin-top:6px;font-size:14px;line-height:1.5;">Loading your notebook...</div></details></div>';
   } else {
-    body = '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep);font-weight:600;margin-top:10px;">Part 1 · Recorded introduction, 30 to 45 seconds</div>'
+    body = '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep);font-weight:600;margin-top:10px;">Review before the test · practice with instant feedback</div>'
+      + '<div style="background:#fff;border:1.5px solid var(--amber);border-radius:10px;padding:12px 14px;margin-top:6px;"><div style="font-size:14.5px;line-height:1.5;">Warm up first. Hear each prompt in English, answer out loud in Spanish, and get feedback right away. This practice is not graded.</div>'
+      + '<details style="margin-top:8px;"><summary style="font-weight:600;cursor:pointer;">Review my Spanish notebook</summary><div id="sp-notebook" style="margin-top:6px;font-size:14px;line-height:1.5;">Loading your notebook...</div></details>'
+      + '<div id="sp-review-box" style="background:var(--board);border:1.5px solid var(--line-light);border-radius:10px;padding:12px 14px;font-size:16px;min-height:48px;margin-top:8px;">Tap Start review when you are ready.</div>'
+      + '<div style="display:flex;gap:8px;align-items:center;margin-top:8px;flex-wrap:wrap;"><button type="button" class="btn btn-ghost" data-sp-review-start="1" style="padding:7px 14px;">Start review</button><button type="button" class="btn btn-primary" data-sp-review-answer="1" style="padding:7px 14px;" disabled>Answer in Spanish</button><button type="button" class="btn btn-ghost" data-sp-review-next="1" style="padding:7px 14px;" disabled>Next prompt</button><span id="sp-review-progress" style="font-size:13.5px;font-weight:600;color:var(--ink-soft);">' + (g.review.done ? 'Review done. You are ready for Part 1.' : '') + '</span></div>'
+      + '<div id="sp-review-feedback" style="font-size:14.5px;line-height:1.55;margin-top:8px;"></div></div>'
+      + '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep);font-weight:600;margin-top:12px;">Part 1 · Recorded introduction, 30 to 45 seconds</div>'
       + '<div style="background:#fff;border:1.5px solid var(--amber);border-radius:10px;padding:12px 14px;margin-top:6px;"><div style="font-size:15px;line-height:1.5;">Greet, introduce yourself, spell your name, say where you are from, give your age, introduce one friend, and close politely.</div>'
       + spRecorderHTML(studentId + '-intro', 'Record your introduction', g.recordings[studentId + '-intro']) + '</div>'
       + '<div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep);font-weight:600;margin-top:12px;">Part 2 · Four surprise questions: hear them in English, answer in Spanish</div>'
@@ -2650,6 +2687,108 @@ async function openSpanishLesson(studentId){
   });
   wireSpRecorders(overlay, student, lesson);
   spHydrateRecordings(overlay, studentId);
+  const notesEl = overlay.querySelector('#sp-notes');
+  if(notesEl){
+    ['paste','drop'].forEach(ev=>notesEl.addEventListener(ev, (e)=>{ e.preventDefault(); }));
+    let notesTimer = null;
+    notesEl.addEventListener('input', ()=>{
+      g.notes = notesEl.value;
+      const st = overlay.querySelector('#sp-notes-status');
+      if(st) st.textContent = 'Saving notes...';
+      clearTimeout(notesTimer);
+      notesTimer = setTimeout(async ()=>{
+        await saveSpanish(studentId);
+        const st2 = overlay.querySelector('#sp-notes-status');
+        if(st2) st2.textContent = 'Notes saved.';
+      }, 600);
+    });
+  }
+  const notebookEl = overlay.querySelector('#sp-notebook');
+  if(notebookEl){
+    (async ()=>{
+      try {
+        const keys = await storageList('spanish:');
+        const rows = [];
+        for(const k of keys){
+          const m = k.match(/^spanish:(\d{4}-\d{2}-\d{2}):(.+)$/);
+          if(!m || m[2] !== studentId || m[1] === state.dateStr) continue;
+          const r = await storageGetStrict(k);
+          const v = r.ok ? r.value : null;
+          if(v && typeof v.notes === 'string' && v.notes.trim()) rows.push({ date:m[1], notes:v.notes });
+        }
+        rows.sort((a,b)=> b.date.localeCompare(a.date));
+        if(!overlay.isConnected) return;
+        notebookEl.innerHTML = rows.length ? rows.map(r=>'<div style="padding:7px 0;border-bottom:1px dashed var(--line-light);"><div style="font-size:12px;font-weight:700;color:var(--ink-soft);">' + esc(r.date) + '</div><div style="white-space:pre-wrap;">' + esc(r.notes) + '</div></div>').join('') : 'No notes from earlier days yet. Your notes will collect here.';
+      } catch(e){ if(overlay.isConnected) notebookEl.textContent = 'Your notebook could not load. Your notes are still saved.'; }
+    })();
+  }
+  const reviewStart = overlay.querySelector('[data-sp-review-start]');
+  if(reviewStart){
+    const reviewAnswer = overlay.querySelector('[data-sp-review-answer]');
+    const reviewNext = overlay.querySelector('[data-sp-review-next]');
+    const reviewBox = overlay.querySelector('#sp-review-box');
+    const reviewFb = overlay.querySelector('#sp-review-feedback');
+    const reviewProg = overlay.querySelector('#sp-review-progress');
+    const showReview = ()=>{
+      if(g.review.idx >= SP_REVIEW.length){
+        g.review.done = true;
+        reviewBox.textContent = 'Review done. You are ready for Part 1.';
+        reviewProg.textContent = 'Review done · ' + g.review.passed + ' of ' + SP_REVIEW.length + ' prompts strong';
+        reviewAnswer.disabled = true; reviewNext.disabled = true;
+        saveSpanish(studentId);
+        return;
+      }
+      const item = SP_REVIEW[g.review.idx];
+      reviewBox.textContent = item.en + '  (Answer in Spanish.)';
+      reviewFb.innerHTML = '';
+      reviewProg.textContent = 'Prompt ' + (g.review.idx + 1) + ' of ' + SP_REVIEW.length;
+      reviewAnswer.disabled = false; reviewNext.disabled = true;
+      spSpeakEN(item.en);
+    };
+    reviewStart.addEventListener('click', async ()=>{
+      g.review = { idx: 0, done: false, passed: 0 };
+      await saveSpanish(studentId);
+      showReview();
+    });
+    reviewNext.addEventListener('click', async ()=>{
+      g.review.idx++;
+      await saveSpanish(studentId);
+      showReview();
+    });
+    reviewAnswer.addEventListener('click', ()=>{
+      const item = SP_REVIEW[g.review.idx];
+      if(!item) return;
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      const model = spFill(item.model, student);
+      const finish = (transcript)=>{
+        const fb = spReviewFeedback(transcript, item);
+        if(fb.passed) g.review.passed++;
+        reviewFb.innerHTML = (transcript ? '<div style="font-size:13px;color:var(--ink-soft);">You said: ' + esc(transcript) + '</div>' : '')
+          + (fb.good.length ? '<div>Good: you used <strong>' + esc(fb.good.join(', ')) + '</strong>.</div>' : '')
+          + (fb.missing.length ? '<div>Next practice: add <strong>' + esc(fb.missing.join(', ')) + '</strong>.</div>' : '<div>Strong answer. That is test ready.</div>')
+          + '<div style="margin-top:4px;">Model answer: <strong>' + esc(model) + '</strong> <button type="button" class="btn btn-ghost" data-sp-review-listen="1" style="padding:3px 9px;font-size:12px;">Listen</button></div>';
+        const lb = reviewFb.querySelector('[data-sp-review-listen]');
+        if(lb) lb.addEventListener('click', ()=>spSpeak(model, 0.92));
+        reviewAnswer.disabled = false; reviewNext.disabled = false;
+        saveSpanish(studentId);
+      };
+      if(!SR){
+        reviewFb.innerHTML = '<div>Speech check is not available in this browser. Say your answer out loud, then compare with the model.</div><div style="margin-top:4px;">Model answer: <strong>' + esc(model) + '</strong> <button type="button" class="btn btn-ghost" data-sp-review-listen="1" style="padding:3px 9px;font-size:12px;">Listen</button></div>';
+        const lb = reviewFb.querySelector('[data-sp-review-listen]');
+        if(lb) lb.addEventListener('click', ()=>spSpeak(model, 0.92));
+        reviewNext.disabled = false;
+        return;
+      }
+      reviewFb.textContent = 'Listening... say your answer in Spanish.';
+      try {
+        const rec = new SR();
+        rec.lang = 'es-MX'; rec.interimResults = false; rec.maxAlternatives = 1;
+        rec.onresult = (e)=>{ finish(e.results[0][0].transcript); };
+        rec.onerror = ()=>{ finish(''); };
+        rec.start();
+      } catch(e){ finish(''); }
+    });
+  }
 }
 function wireSpRecorders(overlay, student, lesson){
   const studentId = student.id;
@@ -10659,7 +10798,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261202b';
+const APP_VERSION = '20261204a';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
