@@ -9487,11 +9487,19 @@ function wsLiveEndSession(reason){
   Object.values(wsLivePCs).forEach(pc=>{ try{ pc.close(); }catch(e){} });
   wsLivePCs = {};
 }
+let wsLiveOfferedTracks = {};
 async function wsLiveOfferTo(parentId){
-  if(!wsLiveSession || !wsCameraStream || wsLivePCs[parentId]) return;
+  if(!wsLiveSession || !wsCameraStream) return;
+  const trackCount = wsCameraStream.getVideoTracks().length + wsScreenStreams.reduce((n, st)=> n + st.getVideoTracks().length, 0);
+  if(wsLivePCs[parentId]){
+    if(wsLiveOfferedTracks[parentId] === trackCount) return;
+    try{ wsLivePCs[parentId].close(); }catch(e){}
+    delete wsLivePCs[parentId];
+  }
   try{
     const pc = new RTCPeerConnection({ iceServers: [{ urls: 'stun:stun.l.google.com:19302' }] });
     wsLivePCs[parentId] = pc;
+    wsLiveOfferedTracks[parentId] = trackCount;
     wsCameraStream.getVideoTracks().forEach(t=>{ try{ pc.addTrack(t, wsCameraStream); }catch(e){} });
     wsScreenStreams.forEach(st=>{ st.getVideoTracks().forEach(t=>{ try{ pc.addTrack(t, st); }catch(e){} }); });
     pc.onicecandidate = (e)=>{ if(e.candidate) wsLiveSend({ type: 'ice', to: parentId, from: wsLiveDeviceId, candidate: e.candidate.toJSON() }); };
@@ -9499,7 +9507,7 @@ async function wsLiveOfferTo(parentId){
     const offer = await pc.createOffer();
     await pc.setLocalDescription(offer);
     wsLiveSend({ type: 'offer', to: parentId, from: wsLiveDeviceId, studentId: wsLiveSession.studentId, kind: wsLiveSession.kind, subject: wsLiveSession.subject, dateStr: wsLiveSession.dateStr, sdp: pc.localDescription });
-  }catch(e){}
+  }catch(e){ delete wsLivePCs[parentId]; delete wsLiveOfferedTracks[parentId]; }
 }
 /* A parent can request screen sharing from the Live view. The browser
    still requires the student's own tap, so the request opens this prompt
@@ -9701,6 +9709,7 @@ async function openLiveViewModal(){
     }
   }catch(e){}
   liveViewPollTimer = setInterval(liveViewPollAll, 5000);
+  if(!window.__liveHealthTimer) window.__liveHealthTimer = setInterval(liveViewScreenHealth, 5000);
   liveViewPollAll();
 }
 function liveViewSkeletonHTML(s){
@@ -9711,7 +9720,7 @@ function liveViewSkeletonHTML(s){
 }
 function liveViewFullCardHTML(s){
   return '<div class="live-card" data-live-student="' + s.id + '">'
-    + '<div class="live-card-head"><strong>' + esc(liveStudentName(s.id)) + '</strong> <span class="live-status">Live</span> <button type="button" class="btn btn-ghost live-request-screen" style="font-size:12px;padding:4px 10px;">Request screen</button></div>'
+    + '<div class="live-card-head"><strong>' + esc(liveStudentName(s.id)) + '</strong> <span class="live-status">Live</span> <button type="button" class="btn btn-ghost live-request-screen" style="font-size:12px;padding:4px 10px;">Request screen</button> <button type="button" class="btn btn-ghost live-reconnect" style="font-size:12px;padding:4px 10px;">Reconnect</button></div>'
     + '<div class="live-stage" style="position:relative;background:#000;border-radius:8px;overflow:hidden;"><div class="live-screens" style="display:grid;gap:6px;"><video class="live-screen-video" data-screen-idx="1" autoplay muted playsinline style="width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#000;"></video></div><video class="live-video" autoplay muted playsinline style="position:absolute;right:8px;bottom:8px;width:28%;max-width:180px;border:2px solid #fff;border-radius:8px;object-fit:cover;background:#000;"></video></div>'
     + '<img class="live-img" style="display:none;">'
     + '<div class="live-shot-time"></div>'
@@ -9733,6 +9742,30 @@ function liveViewBindRequestButton(card, studentId){
     btn.dataset.bound = '1';
     btn.addEventListener('click', ()=> liveViewRequestScreen(studentId));
   }
+  const rc = card.querySelector('.live-reconnect');
+  if(rc && !rc.dataset.bound){
+    rc.dataset.bound = '1';
+    rc.addEventListener('click', ()=>{
+      liveViewSetStatus(studentId, 'Reconnecting\u2026');
+      liveViewRequestScreen(studentId);
+    });
+  }
+}
+function liveViewScreenHealth(){
+  document.querySelectorAll('.live-card').forEach(card=>{
+    const sess = liveViewSessions[card.dataset.liveStudent];
+    if(!sess) return;
+    const sv = card.querySelector('.live-screen-video');
+    if(!sv) return;
+    const st = card.querySelector('.live-status');
+    if(!st) return;
+    const hasStream = sv.srcObject && sv.srcObject.getVideoTracks().length > 0;
+    const track = hasStream ? sv.srcObject.getVideoTracks()[0] : null;
+    const picture = track && track.readyState === 'live' && !track.muted && sv.videoWidth > 0;
+    if(st.textContent.indexOf('Reconnecting') === 0) return;
+    if(hasStream && !picture) st.textContent = 'Screen connected but no picture yet — tap Reconnect';
+    else if(!hasStream && /Screen \+ camera live|Screens \+ camera live/.test(st.textContent)) st.textContent = 'Screen + camera live';
+  });
 }
 function liveViewEnsureCard(studentId){
   let card = document.querySelector('[data-live-student="' + studentId + '"]');
@@ -10995,7 +11028,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261204g';
+const APP_VERSION = '20261208a';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
