@@ -1,0 +1,212 @@
+{
+ "testId": "eoc-bio-2027-02",
+ "title": "EOC Biology Practice, February 2027",
+ "grade": "10th",
+ "subject": "biology",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 9,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Which of the following would most improve the design of the student\u2019s investigation?",
+   "passage": "A student read an article about the positive effects of extended exercise on the cardiovascular system. The student designed the investigation described below to test the claim that exercise decreased a person\u2019s blood pressure. 1. Record the initial blood pressure of 12 participants at noon on day 1 of the investigation. 2. On day 1, each participant exercises for 30 minutes by either walking on a treadmill or riding an exercise bicycle. 3. Each participant alternates the type of exercise performed for 30 minutes for six consecutive days, followed by one day of rest, for 12 weeks. 4. At noon on the seventh day of each week, record the blood pressure of each participant. 5. At the end of 12 weeks, calculate the change in blood pressure for each participant and calculate the average change in blood pressure for the group.",
+   "choices": [
+    "Include participants that do not exercise for comparison.",
+    "Have each participant conduct a different type of exercise.",
+    "Allow some participants to exercise for longer periods of time.",
+    "Measure blood pressure of the participants during exercise each day."
+   ],
+   "answer": "A",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.N.1.1",
+   "itemType": "mc",
+   "sourcePage": 14,
+   "renderNote": null,
+   "sourceItem": 10,
+   "pctCorrect": 49,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 2,
+   "stem": "Which of the following best explains why the amounts of these compounds are monitored in the environment?",
+   "passage": "Fertilizer Runoff and Water Quality. Students in Ms. Macedo's class know that fertilizers add nitrogen-, phosphorus-, and potassium-containing compounds to the soil. They decided to conduct an investigation to determine the effects of fertilizer runoff on the water quality of a river that runs through a wooded area near a golf course. On two days, students collected water samples from three locations along the river: upstream from the golf course, adjacent to the golf course, and downstream from the golf course. At each location, students tested the samples for nitrogen, phosphorus, and dissolved oxygen levels. They also collected data on the percentage of certain macroinvertebrates associated with healthy aquatic systems, such as mayflies, stoneflies, and caddisflies, relative to the percentage of a different fly species. AVERAGE WATER QUALITY MEASUREMENTS AT THREE LOCATIONS. Total Nitrogen (milligrams/liter): upstream from golf course 0.40, adjacent to golf course 0.46, downstream from golf course 0.44. Total Phosphorus (micrograms/liter): upstream 12.10, adjacent 16.70, downstream 16.90. Dissolved Oxygen (milligrams/liter): upstream 10.00, adjacent 10.10, downstream 11.20. Percent of certain macroinvertebrates associated with healthy aquatic ecosystems: upstream about 45%, adjacent about 75%, downstream about 60%.",
+   "choices": [
+    "to regulate water flow in the rivers",
+    "to count the number of macroinvertebrates",
+    "to determine the amount of fertilizer that is wasted",
+    "to ensure that acceptable water quality levels are maintained"
+   ],
+   "answer": "D",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.17.13",
+   "itemType": "mc",
+   "sourcePage": 17,
+   "renderNote": null,
+   "sourceItem": 11,
+   "pctCorrect": 71,
+   "reportingCategory": "Organisms, Populations, and Ecosystems",
+   "image": "fast-tests/figures/bio-11-fertilizer-graph.png",
+   "imageAlt": "Table and bar graph for the Fertilizer Runoff and Water Quality investigation. Total Nitrogen (milligrams/liter): upstream 0.40, adjacent 0.46, downstream 0.44. Total Phosphorus (micrograms/liter): upstream 12.10, adjacent 16.70, downstream 16.90. Dissolved Oxygen (milligrams/liter): upstream 10.00, adjacent 10.10, downstream 11.20. Percent of certain macroinvertebrates: upstream about 45%, adjacent about 75%, downstream about 60%."
+  },
+  {
+   "n": 3,
+   "stem": "If the golf course added fertilizer more often, which of the following predictions about the downstream site would be most consistent with the data presented?",
+   "passage": "Fertilizer Runoff and Water Quality. Students in Ms. Macedo's class know that fertilizers add nitrogen-, phosphorus-, and potassium-containing compounds to the soil. They decided to conduct an investigation to determine the effects of fertilizer runoff on the water quality of a river that runs through a wooded area near a golf course. On two days, students collected water samples from three locations along the river: upstream from the golf course, adjacent to the golf course, and downstream from the golf course. At each location, students tested the samples for nitrogen, phosphorus, and dissolved oxygen levels. They also collected data on the percentage of certain macroinvertebrates associated with healthy aquatic systems, such as mayflies, stoneflies, and caddisflies, relative to the percentage of a different fly species. AVERAGE WATER QUALITY MEASUREMENTS AT THREE LOCATIONS. Total Nitrogen (milligrams/liter): upstream from golf course 0.40, adjacent to golf course 0.46, downstream from golf course 0.44. Total Phosphorus (micrograms/liter): upstream 12.10, adjacent 16.70, downstream 16.90. Dissolved Oxygen (milligrams/liter): upstream 10.00, adjacent 10.10, downstream 11.20. Percent of certain macroinvertebrates associated with healthy aquatic ecosystems: upstream about 45%, adjacent about 75%, downstream about 60%.",
+   "choices": [
+    "The total nitrogen levels would decrease.",
+    "The total phosphorus levels would increase.",
+    "The dissolved oxygen levels would remain the same.",
+    "The percentage of macroinvertebrates would remain the same."
+   ],
+   "answer": "B",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.N.1.1",
+   "itemType": "mc",
+   "sourcePage": 18,
+   "renderNote": null,
+   "sourceItem": 12,
+   "pctCorrect": 73,
+   "reportingCategory": "Organisms, Populations, and Ecosystems",
+   "image": "fast-tests/figures/bio-11-fertilizer-graph.png",
+   "imageAlt": "Table and bar graph for the Fertilizer Runoff and Water Quality investigation. Total Nitrogen (milligrams/liter): upstream 0.40, adjacent 0.46, downstream 0.44. Total Phosphorus (micrograms/liter): upstream 12.10, adjacent 16.70, downstream 16.90. Dissolved Oxygen (milligrams/liter): upstream 10.00, adjacent 10.10, downstream 11.20. Percent of certain macroinvertebrates: upstream about 45%, adjacent about 75%, downstream about 60%."
+  },
+  {
+   "n": 4,
+   "stem": "Despite the results of this investigation, community members are concerned that the continued use of these compounds will have a negative impact on the river ecosystem. Which of the following actions will best provide a long-term solution to sustaining the life in the river?",
+   "passage": "Fertilizer Runoff and Water Quality. Students in Ms. Macedo's class know that fertilizers add nitrogen-, phosphorus-, and potassium-containing compounds to the soil. They decided to conduct an investigation to determine the effects of fertilizer runoff on the water quality of a river that runs through a wooded area near a golf course. On two days, students collected water samples from three locations along the river: upstream from the golf course, adjacent to the golf course, and downstream from the golf course. At each location, students tested the samples for nitrogen, phosphorus, and dissolved oxygen levels. They also collected data on the percentage of certain macroinvertebrates associated with healthy aquatic systems, such as mayflies, stoneflies, and caddisflies, relative to the percentage of a different fly species. AVERAGE WATER QUALITY MEASUREMENTS AT THREE LOCATIONS. Total Nitrogen (milligrams/liter): upstream from golf course 0.40, adjacent to golf course 0.46, downstream from golf course 0.44. Total Phosphorus (micrograms/liter): upstream 12.10, adjacent 16.70, downstream 16.90. Dissolved Oxygen (milligrams/liter): upstream 10.00, adjacent 10.10, downstream 11.20. Percent of certain macroinvertebrates associated with healthy aquatic ecosystems: upstream about 45%, adjacent about 75%, downstream about 60%.",
+   "choices": [
+    "Add more fish to the river.",
+    "Decrease the growth of algae in the river.",
+    "Add more plants between the golf course and the river.",
+    "Increase the downward slope from the golf course toward the river."
+   ],
+   "answer": "C",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.17.20",
+   "itemType": "mc",
+   "sourcePage": 19,
+   "renderNote": null,
+   "sourceItem": 13,
+   "pctCorrect": 52,
+   "reportingCategory": "Organisms, Populations, and Ecosystems",
+   "image": "fast-tests/figures/bio-11-fertilizer-graph.png",
+   "imageAlt": "Table and bar graph for the Fertilizer Runoff and Water Quality investigation. Total Nitrogen (milligrams/liter): upstream 0.40, adjacent 0.46, downstream 0.44. Total Phosphorus (micrograms/liter): upstream 12.10, adjacent 16.70, downstream 16.90. Dissolved Oxygen (milligrams/liter): upstream 10.00, adjacent 10.10, downstream 11.20. Percent of certain macroinvertebrates: upstream about 45%, adjacent about 75%, downstream about 60%."
+  },
+  {
+   "n": 5,
+   "stem": "The cell theory is an important concept in biology. Which diagram best represents a component of the cell theory?",
+   "passage": null,
+   "choices": [
+    "Diagram A: a virus infects a cell, and the cell fills with small particles.",
+    "Diagram B: a vacuole inside a cell releases its contents outside the cell.",
+    "Diagram C: a cell divides into two cells, each with a nucleus.",
+    "Diagram D: a cell bursts open and releases its contents."
+   ],
+   "answer": "C",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.14.1",
+   "itemType": "mc",
+   "sourcePage": 20,
+   "renderNote": null,
+   "sourceItem": 14,
+   "pctCorrect": 64,
+   "reportingCategory": "Molecular and Cellular Biology",
+   "choiceImages": [
+    "fast-tests/figures/bio-14-diagram-a.png",
+    "fast-tests/figures/bio-14-diagram-b.png",
+    "fast-tests/figures/bio-14-diagram-c.png",
+    "fast-tests/figures/bio-14-diagram-d.png"
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "What is a role of the cellular process shown?",
+   "passage": "The diagram below shows an important cellular process.",
+   "choices": [
+    "to initiate cell growth during earlier mitotic stages",
+    "to transfer phenotypes from parent cell to daughter cells",
+    "to trigger membrane dissolution during later mitotic stages",
+    "to transmit genetic information from parent cell to daughter cell"
+   ],
+   "answer": "D",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.16.3",
+   "itemType": "mc",
+   "sourcePage": 21,
+   "renderNote": null,
+   "sourceItem": 15,
+   "pctCorrect": 66,
+   "reportingCategory": "Molecular and Cellular Biology",
+   "image": "fast-tests/figures/bio-15-dna-replication.png",
+   "imageAlt": "Diagram of DNA replication: a double helix unwinds, with original strands on the left and new strands forming alongside them, so each new double helix has one original strand and one new strand."
+  },
+  {
+   "n": 7,
+   "stem": "Which of the following is the best inference from these data?",
+   "passage": "The olfactory bulb is the structure in the brain that is responsible for the sense of smell. Scientists used fossils of extinct dinosaurs and prehistoric birds to estimate the size of their olfactory bulbs and their bodies. The graph below shows their data.",
+   "choices": [
+    "Smaller organisms may have detected different kinds of odors than larger organisms did.",
+    "Larger organisms detected odors with stronger scents compared with other types of organisms.",
+    "The largest of these organisms may have been able to detect more odors than the smallest of these organisms did.",
+    "Organisms of moderate sizes have the least range of ability to detect odors when compared with smaller and larger organisms."
+   ],
+   "answer": "C",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.N.1.6",
+   "itemType": "mc",
+   "sourcePage": 22,
+   "renderNote": null,
+   "sourceItem": 16,
+   "pctCorrect": 60,
+   "reportingCategory": "Classification, Heredity, and Evolution",
+   "image": "fast-tests/figures/bio-16-olfactory-graph.png",
+   "imageAlt": "Scatter plot of olfactory bulb size against body size: as body size increases, olfactory bulb size generally increases, with the largest organisms having the largest olfactory bulbs and the smallest having the smallest."
+  },
+  {
+   "n": 8,
+   "stem": "Cellular metabolism requires constant transfers of energy throughout the cell. Which of the following statements explains how energy is released for cellular use?",
+   "passage": null,
+   "choices": [
+    "Cells release the three phosphates attached to ADP one at a time to provide energy.",
+    "The removal of a phosphate from ATP releases energy for metabolic activity.",
+    "Cellular energy is released when additional phosphates are bonded to ATP.",
+    "Energy is released as ADP, and a phosphate is broken down into ATP."
+   ],
+   "answer": "B",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.18.10",
+   "itemType": "mc",
+   "sourcePage": 23,
+   "renderNote": null,
+   "sourceItem": 17,
+   "pctCorrect": 36,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 9,
+   "stem": "Chickens of a certain breed have either black feathers (C\u1d2eC\u1d2e), white feathers (C\u1d42C\u1d42), or blue-gray feathers (C\u1d2eC\u1d42). When two chickens of this breed are crossed, they produce offspring that either have white feathers or blue-gray feathers. Which of the following parental genotypes would produce offspring with these phenotypes?",
+   "passage": null,
+   "choices": [
+    "C\u1d2eC\u1d2e and C\u1d42C\u1d42",
+    "C\u1d2eC\u1d42 and C\u1d42C\u1d42",
+    "C\u1d2eC\u1d2e and C\u1d2eC\u1d42",
+    "C\u1d2eC\u1d42 and C\u1d2eC\u1d42"
+   ],
+   "answer": "B",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.L.16.1",
+   "itemType": "mc",
+   "sourcePage": 24,
+   "renderNote": null,
+   "sourceItem": 18,
+   "pctCorrect": 64,
+   "reportingCategory": "Classification, Heredity, and Evolution"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2026 Biology 1 EOC Test Release Support Document). Released items 10-18. 9 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [2, 3, 4, 5, 6, 7]."
+}
