@@ -1,0 +1,180 @@
+{
+ "testId": "eoc-ush-2027-05",
+ "title": "EOC U.S. History Practice, May 2027",
+ "grade": "10th",
+ "subject": "us-history",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 8,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Based on the excerpt, which effect did this policy have on American Indians?",
+   "passage": "The excerpt below describes the history of a bill that the U.S. Congress passed in 1851. The U.S. Congress passes the Indian Appropriations Act, creating the reservation system. The government forces Native peoples to move to and live on reservations... Native peoples find themselves severely restricted in their ability to hunt, fish, and gather traditional foods. For some tribes, the U.S. institutes food rations, introducing wheat flour, grease, and sugar into American Indian diets. Source: U.S. National Library of Medicine/Public Domain",
+   "choices": [
+    "Their standard of living improved over time.",
+    "Important aspects of their culture disappeared over time.",
+    "Their remaining lands were protected from western settlers.",
+    "Established leaders in their tribes were replaced by government agents."
+   ],
+   "answer": "B",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.2.7",
+   "itemType": "mc",
+   "sourcePage": 41,
+   "renderNote": null,
+   "sourceItem": 36,
+   "pctCorrect": 77,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 2,
+   "stem": "Which 1966 U.S. Supreme Court decision expanded this amendment\u2019s protection to individuals detained and questioned by the police?",
+   "passage": "The excerpt below is from the Fifth Amendment to the U.S. Constitution. No person... shall be compelled in any criminal case to be a witness against himself. Source: Constitution of the United States of America, as Amended/Public Domain",
+   "choices": [
+    "Schenck v. United States",
+    "United States v. Nixon",
+    "Gideon v. Wainwright",
+    "Miranda v. Arizona"
+   ],
+   "answer": "D",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.7.8",
+   "itemType": "mc",
+   "sourcePage": 42,
+   "renderNote": null,
+   "sourceItem": 37,
+   "pctCorrect": 48,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 3,
+   "stem": "At the onset of the Great Depression, why did President Herbert Hoover believe raising tariffs would help the U.S. economy?",
+   "passage": null,
+   "choices": [
+    "Entrepreneurs would be interested in creating investment opportunities.",
+    "Consumers would be encouraged to buy domestically produced goods.",
+    "Businesses would be encouraged to ship manufactured goods overseas.",
+    "Investors would be interested in buying industrial stocks."
+   ],
+   "answer": "B",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.5.3",
+   "itemType": "mc",
+   "sourcePage": 43,
+   "renderNote": null,
+   "sourceItem": 38,
+   "pctCorrect": 52,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940"
+  },
+  {
+   "n": 4,
+   "stem": "Which combat need caused armies to adopt the strategy shown in the photograph?",
+   "passage": "The photograph below shows American soldiers in Europe in 1918. Source: Public Domain/Library of Congress",
+   "choices": [
+    "forcing tanks to advance slowly",
+    "allowing troops to maneuver quickly",
+    "providing cover from aerial surveillance",
+    "protecting troops from automatic weapons"
+   ],
+   "answer": "D",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.4.7",
+   "itemType": "mc",
+   "sourcePage": 44,
+   "renderNote": null,
+   "sourceItem": 39,
+   "pctCorrect": 63,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-39-photo-trenches.png",
+   "imageAlt": "Photograph of American soldiers in a trench in Europe in 1918, crouched behind sandbags with rifles, with smoke and barbed wire in the distance."
+  },
+  {
+   "n": 5,
+   "stem": "Which conclusion can be reached about how the Court\u2019s decision affected the federal and state governments?",
+   "passage": "The excerpt below is from a 1903 Oregon law, which was upheld by a U.S. Supreme Court decision in 1908. Section 1. That no female shall be employed in any mechanical establishment, or factory, or laundry in this State more than ten hours during any one day. The hours of work may be so arranged as to permit the employment of females at any time so that they shall not work more than ten hours during the twenty-four hours of any one day. Source: Public Domain",
+   "choices": [
+    "The decision allowed the federal and state governments to limit the power of monopolies.",
+    "The decision allowed the federal and state governments to limit the growth of labor unions.",
+    "The decision recognized the right of the federal and state governments to protect the interests of workers.",
+    "The decision recognized the right of the federal and state governments to ensure equality in the workplace."
+   ],
+   "answer": "C",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.9",
+   "itemType": "mc",
+   "sourcePage": 45,
+   "renderNote": null,
+   "sourceItem": 40,
+   "pctCorrect": 44,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 6,
+   "stem": "Which title completes this diagram?",
+   "passage": "The diagram below describes actions associated with the late nineteenth and early twentieth centuries.",
+   "choices": [
+    "How Third Parties Gained Power",
+    "Efforts of the Progressive Movement",
+    "Efforts of the Fundamentalist Movement",
+    "How Political Machines Maintained Power"
+   ],
+   "answer": "D",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.11",
+   "itemType": "mc",
+   "sourcePage": 46,
+   "renderNote": null,
+   "sourceItem": 41,
+   "pctCorrect": 42,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910",
+   "image": "fast-tests/figures/ush-41-machine-diagram.png",
+   "imageAlt": "Diagram: a circle marked with a question mark connects to four boxes: Helped new immigrants get jobs; Exchanged favors for votes; Supported minor philanthropy; Relied on the patronage system."
+  },
+  {
+   "n": 7,
+   "stem": "Which event led the United States to declare war on Spain on April 25, 1898?",
+   "passage": null,
+   "choices": [
+    "the imprisonment of U.S. journalists in Cuba",
+    "the sinking of a U.S. warship in Havana Harbor",
+    "the naval attack on Spanish fortifications in Manila Harbor",
+    "the colonial misrule by Spanish authorities in the Philippines"
+   ],
+   "answer": "B",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.4.3",
+   "itemType": "mc",
+   "sourcePage": 47,
+   "renderNote": null,
+   "sourceItem": 42,
+   "pctCorrect": 59,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940"
+  },
+  {
+   "n": 8,
+   "stem": "How did the Transcontinental Railroad impact the U.S. economy during the nineteenth century?",
+   "passage": null,
+   "choices": [
+    "It aided the growth of U.S. business.",
+    "It reduced the crop yield of U.S. farms.",
+    "It encouraged competition between the states.",
+    "It decreased competition in the manufacturing sector."
+   ],
+   "answer": "A",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.4",
+   "itemType": "mc",
+   "sourcePage": 48,
+   "renderNote": null,
+   "sourceItem": 43,
+   "pctCorrect": 76,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2025 U.S. History EOC Test Release Support Document). Released items 36-43. 8 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [4, 6]."
+}
