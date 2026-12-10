@@ -1051,6 +1051,26 @@ async function storageGetStrict(key){
     catch(e2){ console.error('storage get (strict) failed', key, e2); return { ok:false, value:null }; }
   }
 }
+async function storageGetUpdatedAt(key){
+  /* Best-effort read of a command_center row's updated_at, for the
+     outbox staleness guard (see isStaleFalse). Returns an ISO string
+     or null. Never throws: null means "unknown", and callers treat
+     unknown as "apply the queued change". Same-device is the common
+     case, and same-device staleness is already handled because a
+     board save overwrites the pending outbox entry (see outboxQueue).
+     Note both sides are client clocks: storageSetOnce writes
+     updated_at from the writing device's clock, and the outbox ts is
+     this device's clock. Device clocks are normally NTP-synced within
+     seconds; the guard only matters across minutes, so a few seconds
+     of skew is harmless. */
+  if(!sb) return null;
+  try{
+    const {data, error} = await withCallTimeout(
+      sb.from('command_center').select('updated_at').eq('key',key).maybeSingle(), 7000, 'get-updated-at ' + key);
+    if(error || !data) return null;
+    return data.updated_at || null;
+  }catch(e){ return null; }
+}
 const saveProtectedKeys = new Set();
 function protectKeyFromOverwrite(key){ saveProtectedKeys.add(key); }
 function unprotectKey(key){ saveProtectedKeys.delete(key); }
@@ -1142,7 +1162,19 @@ function outboxClear(key, ts){
   const map = outboxLoad();
   if(map[key] && (!ts || map[key].ts === ts)){ delete map[key]; outboxSave(map); }
 }
-function outboxMerge(key, entry, cloud){
+function isStaleFalse(entryTs, cloudUpdatedAt){
+  /* True when a queued false is older than the cloud record: another
+     device checked the box after this entry was queued, so the false
+     must not overwrite that fresher true. Null/unknown updated_at
+     means "cannot prove staleness", so the false applies. The stamp
+     is per outbox entry, not per key; an entry holding several keys
+     is guarded by its newest queue time. */
+  if(!cloudUpdatedAt) return false;
+  const cloudMs = Date.parse(cloudUpdatedAt);
+  if(isNaN(cloudMs)) return false;
+  return cloudMs > (entryTs || 0);
+}
+function outboxMerge(key, entry, cloud, cloudUpdatedAt){
   const local = entry ? entry.v : null;
   if(!local || typeof local !== 'object') return local;
   const c = (cloud && typeof cloud === 'object') ? cloud : {};
@@ -1155,7 +1187,10 @@ function outboxMerge(key, entry, cloud){
       if(entry.base){ out[sid] = { ...cm, ...lm }; }
       else {
         out[sid] = { ...cm };
-        Object.keys(lm).forEach(k=>{ if(lm[k] === true) out[sid][k] = true; });
+        Object.keys(lm).forEach(k=>{
+          if(lm[k] === true) out[sid][k] = true;
+          else if(lm[k] === false && !isStaleFalse(entry.ts, cloudUpdatedAt)) out[sid][k] = false;
+        });
       }
     });
     return out;
@@ -1175,7 +1210,15 @@ async function outboxSync(key){
     const heal = await storageGetStrict(key);
     if(!heal.ok) return { ok: false, merged: null };
     guardGoodLoad(key);
-    merged = outboxMerge(key, entry, heal.value || {});
+    // Day-checks only: a queued false must not clobber a cloud true
+    // written after the entry was queued (another device checked the
+    // box in the meantime). Fetch the record's updated_at for the
+    // ordering check; null means "unknown", and the merge applies.
+    let cloudUpdatedAt = null;
+    if(key.indexOf('day-checks:') === 0){
+      cloudUpdatedAt = await storageGetUpdatedAt(key);
+    }
+    merged = outboxMerge(key, entry, heal.value || {}, cloudUpdatedAt);
   }
   const ok = await storageSet(key, merged);
   if(ok) outboxClear(key, entry.ts);
@@ -1791,7 +1834,15 @@ async function loadAll(){
   // independent completion tracking for their own academics.
   state.students.forEach(s=>{ if(!state.checks[s.id]) state.checks[s.id] = {}; });
   const dcPend = outboxPending(checksKey(dstr));
-  if(dcPend) state.checks = outboxMerge(checksKey(dstr), dcPend, state.checks || {});
+  if(dcPend){
+    // Same staleness guard as outboxSync, so the board never even
+    // displays a stale uncheck. Only fetches updated_at when the
+    // pending entry actually holds a false.
+    let dcUpdatedAt = null;
+    const dcHasFalse = Object.values(dcPend.v || {}).some(m => m && typeof m === 'object' && Object.values(m).some(v => v === false));
+    if(dcHasFalse) dcUpdatedAt = await storageGetUpdatedAt(checksKey(dstr));
+    state.checks = outboxMerge(checksKey(dstr), dcPend, state.checks || {}, dcUpdatedAt);
+  }
   state.students.forEach(s=>{ if(!state.checks[s.id]) state.checks[s.id] = {}; });
 
   // AUTO-SAVE: the first time a school day is viewed, snapshot the ENTIRE
@@ -14367,7 +14418,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261210a';
+const APP_VERSION = '20261210b';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
