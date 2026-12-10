@@ -1,0 +1,202 @@
+{
+ "testId": "eoc-bio-2027-04",
+ "title": "EOC Biology Practice, April 2027",
+ "grade": "10th",
+ "subject": "biology",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 9,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Gene mutations may cause changes to phenotypes. Such mutations can be inherited. Which of the following must occur for a gene mutation to cause a phenotypic change that is passed on to the next generation?",
+   "passage": null,
+   "choices": [
+    "The mutation must be caused by radiation.",
+    "The mutation must affect the DNA of a gamete.",
+    "The mutation must affect the DNA of a somatic cell.",
+    "The mutation must be caused by a random replication error."
+   ],
+   "answer": "B",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.16.4",
+   "itemType": "mc",
+   "sourcePage": 35,
+   "renderNote": null,
+   "sourceItem": 28,
+   "pctCorrect": 65,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 2,
+   "stem": "At specific times in the cell cycle, cells contain chromosomes with sister chromatids. Mistakes sometimes happen during the cell cycle, and the sister chromatids do not separate from each other. Which of the following best explains how an improper separation of sister chromatids can lead to phenotypic changes in an organism?",
+   "passage": null,
+   "choices": [
+    "The chromosomes in daughter cells have unequal numbers of mutations.",
+    "The chromosomes in daughter cells do not contain centromeres.",
+    "Daughter cells cannot use the chromosomes during replication.",
+    "Daughter cells contain different numbers of chromosomes."
+   ],
+   "answer": "D",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.16.4",
+   "itemType": "mc",
+   "sourcePage": 36,
+   "renderNote": null,
+   "sourceItem": 29,
+   "pctCorrect": 45,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 3,
+   "stem": "RESULTS OF CATTLE CROSSES Cross 1 Male Female Offspring \u2022 Heterozygous \u2022 Homozygous 25% no horns and cloven hooves for no horns for horns 25% no horns and mule hooves \u2022 Heterozygous \u2022 Homozygous 25% horns and cloven hooves for cloven hooves for mule hooves 25% horns and mule hooves Cross 2 Male Female Offspring \u2022 Homozygous \u2022 Heterozygous 25% no horns and cloven hooves for horns for no horns 25% no horns and mule hooves \u2022 Homozygous \u2022 Heterozygous 25% horns and cloven hooves for mule hooves for cloven hooves 25% horns and mule hooves Which of the following best describes the inheritance pattern of the traits?",
+   "passage": "In some breeds of cattle, the presence of horns is determined by a single gene with two alleles, and the type of hooves is determined by a different gene with two alleles. The illustrations below represent the two phenotypes for each trait: No Horns and Horns; Mule Hoof and Cloven Hoof. These illustrations are not to scale. Scientists conducted two crosses between male and female cattle with different phenotypes. The crosses and the approximate percentage of each type of offspring from each cross are listed in the table below. RESULTS OF CATTLE CROSSES. Cross 1: Male heterozygous for no horns and heterozygous for cloven hooves; Female homozygous for horns and homozygous for mule hooves. Offspring: 25% no horns and cloven hooves, 25% no horns and mule hooves, 25% horns and cloven hooves, 25% horns and mule hooves. Cross 2: Male homozygous for horns and homozygous for mule hooves; Female heterozygous for no horns and heterozygous for cloven hooves. Offspring: 25% no horns and cloven hooves, 25% no horns and mule hooves, 25% horns and cloven hooves, 25% horns and mule hooves.",
+   "choices": [
+    "Having horns and having mule hooves are both autosomal recessive.",
+    "Not having horns and having cloven hooves are both sex-linked dominant.",
+    "Having horns is autosomal recessive, but having mule hooves is sexlinked recessive.",
+    "Not having horns is autosomal dominant, but having cloven hooves is autosomal recessive."
+   ],
+   "answer": "A",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.L.16.2",
+   "itemType": "mc",
+   "sourcePage": 37,
+   "renderNote": null,
+   "sourceItem": 30,
+   "pctCorrect": 33,
+   "reportingCategory": "Classification, Heredity, and Evolution",
+   "image": "fast-tests/figures/bio-30-cattle-illustrations.png",
+   "imageAlt": "Four illustrations: a cow head with No Horns, a cow head with Horns, a Mule Hoof (single solid hoof), and a Cloven Hoof (split hoof)."
+  },
+  {
+   "n": 4,
+   "stem": "What type of biological molecule did the student draw?",
+   "passage": "As part of an investigation, a student drew the structure shown below.",
+   "choices": [
+    "a fatty acid",
+    "a nucleotide",
+    "an amino acid",
+    "a monosaccharide"
+   ],
+   "answer": "D",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.18.1",
+   "itemType": "mc",
+   "sourcePage": 39,
+   "renderNote": null,
+   "sourceItem": 31,
+   "pctCorrect": 39,
+   "reportingCategory": "Molecular and Cellular Biology",
+   "image": "fast-tests/figures/bio-31-molecule-drawing.png",
+   "imageAlt": "Structural drawing of a six-membered ring molecule: five carbon atoms and one oxygen atom in the ring, with OH and H groups attached and a CH2OH group at the top. The molecule is a sugar."
+  },
+  {
+   "n": 5,
+   "stem": "Scientists have determined that approximately 20 percent of the blood in the human body flows to muscles when at rest. Which of the following best explains how blood flow is expected to change during exercise?",
+   "passage": null,
+   "choices": [
+    "Exercise increases the heart rate, which causes more blood to flow to the muscles.",
+    "Exercise increases blood pressure, which decreases the rate of blood flow to the muscles.",
+    "Exercise causes blood vessels to contract, which speeds up the flow of blood to the muscles.",
+    "Exercise results in a loss of water, which slows the amount of blood that flows to the muscles."
+   ],
+   "answer": "A",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.14.36",
+   "itemType": "mc",
+   "sourcePage": 40,
+   "renderNote": null,
+   "sourceItem": 32,
+   "pctCorrect": 78,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 6,
+   "stem": "Which statement best evaluates this claim?",
+   "passage": "A student compared the structures of plant cells and animal cells. After creating a list of similarities and differences between the cells, the student wrote the sentence below. Animal cells have mitochondria, but plant cells do not.",
+   "choices": [
+    "Correct: animal cells have mitochondria, and plant cells do not need to break down glucose.",
+    "Correct: animal cells have mitochondria, and plant cells use chloroplasts to break down glucose.",
+    "Incorrect: plant cells and animal cells have mitochondria because both cell types need to break down glucose.",
+    "Incorrect: plant cells have mitochondria and animal cells do not because animal cells do not need to break down glucose."
+   ],
+   "answer": "C",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.14.3",
+   "itemType": "mc",
+   "sourcePage": 41,
+   "renderNote": null,
+   "sourceItem": 33,
+   "pctCorrect": 55,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 7,
+   "stem": "Which of the following is the best analysis of these data?",
+   "passage": "Cooking eggs denatures the structure of the protein in egg whites.",
+   "choices": [
+    "The amount of protein that appears to be denatured in egg whites was less in the microwave than on the stove.",
+    "Similar amounts of protein appear to be denatured in egg whites cooked on the stove for 120 seconds and for 150 seconds.",
+    "Less protein appears to be denatured in the egg whites cooked for 150 seconds than in those cooked for shorter durations of time.",
+    "More protein appears to be denatured in egg whites cooked in the microwave between 120 seconds and 150 seconds than in those cooked on the stove."
+   ],
+   "answer": "D",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.N.1.1",
+   "itemType": "mc",
+   "sourcePage": 42,
+   "renderNote": null,
+   "sourceItem": 34,
+   "pctCorrect": 74,
+   "reportingCategory": "Molecular and Cellular Biology",
+   "image": "fast-tests/figures/bio-34-protein-graph.png",
+   "imageAlt": "Bar graph, average percent of denatured protein: at 60 seconds, stove about 88%, microwave about 90%; at 120 seconds, stove about 90%, microwave about 91%; at 150 seconds, stove about 95%, microwave about 98.5%."
+  },
+  {
+   "n": 8,
+   "stem": "If two palomino horses mate, what percentage of offspring are expected to be cremello in color?",
+   "passage": "Horses can have many different shades of coat colors. One of the basic coat colors of horses is red. An additional gene, with a mutation called cream, modifies the red color. The chart below shows the effect that different numbers of the cream mutation have on the coat color of a red horse. EFFECT OF CREAM MUTATION ON COAT COLOR. Basic coat color Red with 0 cream mutation alleles: final coat color Red. Red with 1 cream allele: Palomino. Red with 2 cream alleles: Cremello.",
+   "choices": [
+    "0%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "answer": "B",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.L.16.1",
+   "itemType": "mc",
+   "sourcePage": 44,
+   "renderNote": null,
+   "sourceItem": 35,
+   "pctCorrect": 45,
+   "reportingCategory": "Classification, Heredity, and Evolution"
+  },
+  {
+   "n": 9,
+   "stem": "A student uses a classroom microscope to observe the cells of an organism. The student claims that the cells are from a plant. Which of the following student observations provides evidence to support the claim?",
+   "passage": null,
+   "choices": [
+    "Each of the cells contains cytoplasm.",
+    "Each of the cells contains chloroplasts.",
+    "None of the cells contain mitochondria.",
+    "None of the cells contain a central vacuole."
+   ],
+   "answer": "B",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.14.3",
+   "itemType": "mc",
+   "sourcePage": 45,
+   "renderNote": null,
+   "sourceItem": 36,
+   "pctCorrect": 72,
+   "reportingCategory": "Molecular and Cellular Biology"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2026 Biology 1 EOC Test Release Support Document). Released items 28-36. 9 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [3, 4, 7]."
+}
