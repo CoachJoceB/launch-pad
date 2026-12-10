@@ -1,0 +1,202 @@
+{
+ "testId": "eoc-ush-2027-02",
+ "title": "EOC U.S. History Practice, February 2027",
+ "grade": "10th",
+ "subject": "us-history",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 9,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Which development was President Hayes referencing in this excerpt?",
+   "passage": "The excerpt below is from President Rutherford B. Hayes\u2019s First Annual Message in 1877. The discontinuance of the use of the Army for the purpose of upholding local governments... was no less a constitutional duty and requirement, under the circumstances existing at the time, than it was a much-needed measure for the restoration of local self-government and the promotion of national harmony. The withdrawal of the troops from such employment was effected deliberately... Source: The American Presidency Project/Public Domain",
+   "choices": [
+    "the beginning of the Second Industrial Revolution",
+    "the onset of Manifest Destiny",
+    "the end of the Indian Wars",
+    "the end of Reconstruction"
+   ],
+   "answer": "D",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.2.2",
+   "itemType": "mc",
+   "sourcePage": 13,
+   "renderNote": null,
+   "sourceItem": 10,
+   "pctCorrect": 48,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 2,
+   "stem": "Which outcome in Florida resulted from developments such as the one shown in the photograph?",
+   "passage": "The photograph below shows the Dinner Key Naval Air Station in Miami, Florida, in 1917. Source: Public Domain/State Archives of Florida, Florida Memory",
+   "choices": [
+    "decreased racial segregation",
+    "decreased population density",
+    "increased economic expansion",
+    "increased environmental protection"
+   ],
+   "answer": "C",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.4.11",
+   "itemType": "mc",
+   "sourcePage": 14,
+   "renderNote": null,
+   "sourceItem": 11,
+   "pctCorrect": 59,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-11-photo-naval-station.png",
+   "imageAlt": "Aerial photograph of the Dinner Key Naval Air Station in Miami, Florida, in 1917: large hangars and buildings along the waterfront."
+  },
+  {
+   "n": 3,
+   "stem": "Based on this excerpt, which conclusion can be drawn concerning the state of U.S. society during the late 1800s?",
+   "passage": "The excerpt below is from a speech by William Jennings Bryan at the 1896 Democratic National Convention. Having behind us the commercial interests and the laboring interests and all the toiling masses, we shall answer their demands for a gold standard by saying to them, you shall not press down upon the brow of labor this crown of thorns. You shall not crucify mankind upon a cross of gold. Source: Public Domain",
+   "choices": [
+    "U.S. bankers controlled legal proceedings under the judicial system.",
+    "U.S. industrialists exerted minimal influence over the political process.",
+    "Economic challenges afflicting U.S. farmers gained national prominence.",
+    "Monetary instability affecting U.S. businesses raised international concern."
+   ],
+   "answer": "C",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.1",
+   "itemType": "mc",
+   "sourcePage": 15,
+   "renderNote": null,
+   "sourceItem": 12,
+   "pctCorrect": 42,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 4,
+   "stem": "Which characteristic distinguished the Second Industrial Revolution from the First Industrial Revolution?",
+   "passage": null,
+   "choices": [
+    "the use of electricity in factories",
+    "the employment of women in factories",
+    "the use of steamboats to transport goods",
+    "the acquisition of patents to protect inventions"
+   ],
+   "answer": "A",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.3",
+   "itemType": "mc",
+   "sourcePage": 16,
+   "renderNote": null,
+   "sourceItem": 13,
+   "pctCorrect": 38,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 5,
+   "stem": "\u25cf Promoted as a necessity for national security \u25cf Provided massive amounts of funding to states \u25cf Created thousands of jobs in construction and related industries \u25cf Increased the movement of goods and people throughout the country What was the result of this project?",
+   "passage": "The list below describes a government-funded infrastructure project of the 1950s.",
+   "choices": [
+    "development of the aerospace industry",
+    "considerable expansion of the railway system",
+    "development of the interstate highway system",
+    "considerable expansion of the nuclear energy industry"
+   ],
+   "answer": "C",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.7.1",
+   "itemType": "mc",
+   "sourcePage": 17,
+   "renderNote": null,
+   "sourceItem": 14,
+   "pctCorrect": 61,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 6,
+   "stem": "Based on this chart, why did President Franklin Roosevelt urge Congress to revise the Neutrality Act of 1937?",
+   "passage": "The chart below describes information about two U.S. congressional acts passed during the 1930s. Neutrality Act of 1937: The act barred foreign countries at war from buying weapons and ammunition from the United States. Only nonmilitary goods could be sold, and those countries had to pay with money and transport the goods in their own ships. Neutrality Act of 1939: The act lifted the U.S. embargo on the sale of weapons and ammunition to foreign countries at war. All trade with foreign countries at war remained under the basis of cash-and-carry.",
+   "choices": [
+    "President Roosevelt wanted to stimulate European trade while resisting increased calls for enacting tariffs.",
+    "President Roosevelt wanted to aid European democracies while avoiding direct involvement in the growing conflict.",
+    "President Roosevelt wanted to increase the country\u2019s military readiness while keeping military spending at low levels.",
+    "President Roosevelt wanted to increase the country\u2019s economic output while easing government control of business activities."
+   ],
+   "answer": "B",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.6.2",
+   "itemType": "mc",
+   "sourcePage": 18,
+   "renderNote": null,
+   "sourceItem": 15,
+   "pctCorrect": 59,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 7,
+   "stem": "Which U.S. foreign policy goal aligned to the Five-Power Treaty that resulted from this conference?",
+   "passage": "The diagram below shows a result of the Washington Naval Conference in 1922.",
+   "choices": [
+    "to avoid future wars by limiting military strength",
+    "to deter future wars by forming military alliances",
+    "to respect the sovereignty of countries under zones of influence",
+    "to acknowledge the rights of neutrals under freedom of the seas"
+   ],
+   "answer": "A",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.5.5",
+   "itemType": "mc",
+   "sourcePage": 19,
+   "renderNote": null,
+   "sourceItem": 16,
+   "pctCorrect": 40,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-16-battleship-ratios.png",
+   "imageAlt": "Bar chart of battleship icons under the Five-Power Treaty: United Kingdom 5, United States 5, Japan 3, France 2, Italy 2."
+  },
+  {
+   "n": 8,
+   "stem": "Which historical development during the 1930s is portrayed by this cartoon?",
+   "passage": "The political cartoon below was published in June 1935. Source: National Archives and Records Administration/Public Domain",
+   "choices": [
+    "The federal government expanded its role in the economy and social welfare.",
+    "The federal government assumed an active leadership in domestic and foreign policies.",
+    "President Franklin Roosevelt and Congress failed to find a compromise on social issues.",
+    "President Franklin Roosevelt and Congress struggled to define a vision for economic recovery."
+   ],
+   "answer": "A",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.5.11",
+   "itemType": "mc",
+   "sourcePage": 20,
+   "renderNote": null,
+   "sourceItem": 17,
+   "pctCorrect": 37,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-17-cartoon-1935.png",
+   "imageAlt": "Political cartoon titled CONGRESSIONAL WEATHER FORECAST: LONG, HOT SUMMER. A sweating figure labeled CONGRESS struggles with a White House delivery truck loaded with bills, including the Utilities Bill, Social Security, Temporary NRA, AAA Amendments, Labor Bill, Motor Bus Regulation, and Banking Bill, and a paper reading 14 BILLS TO BE PASSED BEFORE ADJOURNMENT."
+  },
+  {
+   "n": 9,
+   "stem": "During the 1920s, how did the boom in the U.S. economy help Florida\u2019s economy?",
+   "passage": null,
+   "choices": [
+    "by establishing Florida as a destination for leisure travel",
+    "by establishing Florida as a model for suburban development",
+    "by making Florida the center of movie production in the United States",
+    "by making Florida the base of automobile production in the United States"
+   ],
+   "answer": "A",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.5.12",
+   "itemType": "mc",
+   "sourcePage": 22,
+   "renderNote": null,
+   "sourceItem": 18,
+   "pctCorrect": 53,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2025 U.S. History EOC Test Release Support Document). Released items 10-18. 9 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [2, 7, 8]."
+}
