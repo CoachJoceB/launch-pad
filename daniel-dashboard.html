@@ -412,11 +412,12 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
      in localStorage by Supabase Auth; no new login screen here.
      Merge rule (union, with a local veto): a board true marks the item
      done here unless Daniel explicitly unchecked it on this page
-     (planDone[key] === false); a board false clears it here (the
-     surfaces agree it is unchecked); a board key that is absent leaves
-     this page's state alone. A dashboard uncheck does not clear the
-     board's record (the outbox mirror only carries trues), so to
-     uncheck something everywhere, uncheck it in both places. */
+     (planDone[key] === false) AND that uncheck is still waiting in
+     the shared outbox (see outboxHasFalse); once the board has taken
+     the uncheck (its record reads false, or the outbox no longer
+     holds it), a later board true shows done here again. A board
+     false clears it here (the surfaces agree it is unchecked); a
+     board key that is absent leaves this page's state alone. */
   var SB_URL = 'https://gwahlqvngjfhslqqprzl.supabase.co';
   var SB_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imd3YWhscXZuZ2pmaHNscXFwcnpsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODcxNDU5NzIsImV4cCI6MjEwMjcyMTk3Mn0.bx2skjuZUNVXVplQNg-OaleXVYQ8D6R2Ej6xr1rBZYk';
   var sb = (typeof supabase !== 'undefined') ? supabase.createClient(SB_URL, SB_ANON_KEY) : null;
@@ -438,6 +439,21 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
     });
     return out;
   }
+  function outboxHasFalse(dateStr, key){
+    /* Is a dashboard uncheck for this item still waiting in the
+       shared outbox? While it is, a board true is the stale one the
+       uncheck is meant to clear, so the local veto holds. Once the
+       board has taken the uncheck (or overwritten it with a fresh
+       check of its own), the outbox no longer holds the false and
+       the board's record rules. */
+    try{
+      var raw = localStorage.getItem(OUTBOX_KEY);
+      if(!raw) return false;
+      var map = JSON.parse(raw) || {};
+      var entry = map['day-checks:' + dateStr];
+      return !!(entry && entry.v && entry.v.s3 && entry.v.s3['future:' + key] === false);
+    }catch(e){ return false; }
+  }
   function mergeBoardChecks(rows){
     /* rows: [{key, value}] from command_center for day-checks dates.
        value is { s1:{}, s2:{}, s3:{ 'future:<key>': true/false } }. */
@@ -445,12 +461,14 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
     (rows || []).forEach(function(row){
       var s3 = row && row.value && row.value.s3;
       if(!s3 || typeof s3 !== 'object') return;
+      var dstr = (row.key || '').indexOf('day-checks:') === 0 ? row.key.slice(11) : '';
       Object.keys(s3).forEach(function(ck){
         if(ck.indexOf('future:') !== 0) return;
         var k = ck.slice(7);
         var bv = s3[ck];
         if(bv === true){
-          if(state.planDone[k] !== false && !state.planDone[k]){ state.planDone[k] = true; changed = true; }
+          if(state.planDone[k] === false && dstr && outboxHasFalse(dstr, k)) return; /* veto holds: uncheck still pending */
+          if(!state.planDone[k]){ state.planDone[k] = true; changed = true; }
         } else if(bv === false){
           if(state.planDone[k] !== undefined){ delete state.planDone[k]; changed = true; }
         }
@@ -660,10 +678,12 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
      day-checks outbox (see queueFutureOutbox) so the board's todo list
      picks it up, and board checks are read back from Supabase
      day-checks records (see syncPlanDoneFromBoard) so a box checked
-     on the board shows done here. Unchecking is per surface: a
-     dashboard uncheck is remembered here (planDone false) so a stale
-     board true cannot re-check it, and a board false clears it here.
-     The dashboard never writes to Supabase. */
+     on the board shows done here. Unchecking runs both ways too: a
+     dashboard uncheck queues a false in the outbox (see
+     queueFutureOutbox) so the board clears it, and a board false
+     clears it here. While the uncheck is still waiting in the
+     outbox, a stale board true cannot re-check it here (see
+     mergeBoardChecks). The dashboard never writes to Supabase. */
   var OUTBOX_KEY = 'll_save_outbox_v1';
   function planIsDone(key){ return !!state.planDone[key]; }
   function seedPlanDoneFromOutbox(){
@@ -686,11 +706,15 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
   }
   function queueFutureOutbox(item, done){
     /* Mirror a plan check into the launch pad's save outbox so the
-       board's todo list for that date shows it checked. Merge-safe:
-       reads the existing entry for the date first and only touches
-       this one future key, keeping any other pending checks intact.
-       base stays false (merge-only-trues), so this can never clobber
-       cloud state; the board merges it in on its next load or sync. */
+       board's todo list for that date follows it, both ways: a check
+       queues true, an uncheck queues false. Merge-safe: reads the
+       existing entry for the date first and only touches this one
+       future key, keeping any other pending checks intact. base
+       stays false, so the board merges it in on its next load or
+       sync; the board only applies a queued false when the cloud
+       record has not changed since the entry was queued (see
+       isStaleFalse in the board), so a stale false can never clobber
+       a fresher board check. */
     try{
       var raw = localStorage.getItem(OUTBOX_KEY);
       var map = raw ? JSON.parse(raw) : {};
@@ -698,8 +722,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
       var entry = map[k] || { v: {}, ts: 0, base: false };
       if(!entry.v || typeof entry.v !== 'object') entry.v = {};
       if(!entry.v.s3 || typeof entry.v.s3 !== 'object') entry.v.s3 = {};
-      if(done) entry.v.s3['future:' + item.key] = true;
-      else delete entry.v.s3['future:' + item.key];
+      entry.v.s3['future:' + item.key] = done ? true : false;
       entry.ts = Date.now();
       if(entry.base !== true) entry.base = false;
       map[k] = entry;
