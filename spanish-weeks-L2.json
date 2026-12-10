@@ -1,0 +1,5703 @@
+[
+ {
+  "week": 13,
+  "mission": "Recuerdos",
+  "title": "Recuerdos",
+  "canDo": "Say what I did yesterday and last weekend, step by step.",
+  "core": "Preterite of regular verbs, time markers (ayer, anoche)",
+  "lessons": {
+   "l1": {
+    "title": "Ayer hice esto",
+    "phrases": [
+     [
+      "Ayer hablé con mi mamá.",
+      "Yesterday I talked with my mom."
+     ],
+     [
+      "Ayer comí pizza con mi familia.",
+      "Yesterday I ate pizza with my family."
+     ],
+     [
+      "Ayer estudié español por una hora.",
+      "Yesterday I studied Spanish for one hour."
+     ],
+     [
+      "Anoche leí un libro en mi cuarto.",
+      "Last night I read a book in my room."
+     ],
+     [
+      "Ayer caminé al parque con mi hermano.",
+      "Yesterday I walked to the park with my brother."
+     ],
+     [
+      "Anoche miré una película.",
+      "Last night I watched a movie."
+     ],
+     [
+      "Ayer escribí en mi cuaderno.",
+      "Yesterday I wrote in my notebook."
+     ],
+     [
+      "Ayer escuché música en mi casa.",
+      "Yesterday I listened to music at home."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Hola. ¿Qué hiciste ayer?",
+      "stage": "A friend asks about yesterday."
+     },
+     {
+      "who": "y",
+      "es": "Ayer hablé con mi mamá."
+     },
+     {
+      "who": "p",
+      "es": "¿Y qué más hiciste?"
+     },
+     {
+      "who": "y",
+      "es": "Ayer comí pizza con mi familia."
+     },
+     {
+      "who": "p",
+      "es": "¿Estudiaste español?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Ayer estudié español por una hora."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hiciste anoche?"
+     },
+     {
+      "who": "y",
+      "es": "Anoche leí un libro en mi cuarto."
+     },
+     {
+      "who": "p",
+      "es": "¡Muy bien!"
+     }
+    ],
+    "prompts": [
+     [
+      "Say you talked with your mom yesterday.",
+      "Answer in Spanish. Use Ayer hablé con mi mamá."
+     ],
+     [
+      "Say you ate pizza with your family yesterday.",
+      "Answer in Spanish. Use Ayer comí pizza con mi familia."
+     ],
+     [
+      "Say you studied Spanish for one hour yesterday.",
+      "Answer in Spanish. Use Ayer estudié español por una hora."
+     ],
+     [
+      "Say you read a book in your room last night.",
+      "Answer in Spanish. Use Anoche leí un libro en mi cuarto."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "Anoche y el sábado",
+    "phrases": [
+     [
+      "Anoche cociné arroz con pollo.",
+      "Last night I cooked rice with chicken."
+     ],
+     [
+      "El sábado pasado jugué al baloncesto.",
+      "Last Saturday I played basketball."
+     ],
+     [
+      "El sábado pasado visité a mi abuela.",
+      "Last Saturday I visited my grandmother."
+     ],
+     [
+      "Anoche practiqué el piano.",
+      "Last night I practiced the piano."
+     ],
+     [
+      "El lunes pasado corrí en el parque.",
+      "Last Monday I ran in the park."
+     ],
+     [
+      "Anoche hablé con mi mejor amigo.",
+      "Last night I talked with my best friend."
+     ],
+     [
+      "El sábado pasado limpié mi cuarto.",
+      "Last Saturday I cleaned my room."
+     ],
+     [
+      "Ayer jugué con mi perro.",
+      "Yesterday I played with my dog."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué hiciste el sábado pasado?",
+      "stage": "Talking about last Saturday."
+     },
+     {
+      "who": "y",
+      "es": "El sábado pasado jugué al baloncesto."
+     },
+     {
+      "who": "p",
+      "es": "¿Visitaste a tu abuela?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. El sábado pasado visité a mi abuela."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué cocinaste anoche?"
+     },
+     {
+      "who": "y",
+      "es": "Anoche cociné arroz con pollo."
+     },
+     {
+      "who": "p",
+      "es": "¿Practicaste el piano anoche?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Anoche practiqué el piano."
+     },
+     {
+      "who": "p",
+      "es": "¡Qué buen fin de semana!"
+     }
+    ],
+    "prompts": [
+     [
+      "Say you played basketball last Saturday.",
+      "Answer in Spanish. Use El sábado pasado jugué al baloncesto."
+     ],
+     [
+      "Say you visited your grandmother last Saturday.",
+      "Answer in Spanish. Use El sábado pasado visité a mi abuela."
+     ],
+     [
+      "Say you cooked rice with chicken last night.",
+      "Answer in Spanish. Use Anoche cociné arroz con pollo."
+     ],
+     [
+      "Say you ran in the park last Monday.",
+      "Answer in Spanish. Use El lunes pasado corrí en el parque."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "El fin de semana pasado",
+    "phrases": [
+     [
+      "El fin de semana pasado nadé en la piscina.",
+      "Last weekend I swam in the pool."
+     ],
+     [
+      "El fin de semana pasado compré un libro nuevo.",
+      "Last weekend I bought a new book."
+     ],
+     [
+      "El domingo pasado descansé en casa.",
+      "Last Sunday I rested at home."
+     ],
+     [
+      "El fin de semana pasado ayudé a mi papá.",
+      "Last weekend I helped my dad."
+     ],
+     [
+      "El viernes pasado bailé en una fiesta.",
+      "Last Friday I danced at a party."
+     ],
+     [
+      "El fin de semana pasado miré dos películas.",
+      "Last weekend I watched two movies."
+     ],
+     [
+      "Ayer terminé mi tarea.",
+      "Yesterday I finished my homework."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué hiciste el fin de semana pasado?",
+      "stage": "Monday chat about the weekend."
+     },
+     {
+      "who": "y",
+      "es": "El fin de semana pasado nadé en la piscina."
+     },
+     {
+      "who": "p",
+      "es": "¿Compraste algo?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. El fin de semana pasado compré un libro nuevo."
+     },
+     {
+      "who": "p",
+      "es": "¿Descansaste el domingo?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. El domingo pasado descansé en casa."
+     },
+     {
+      "who": "p",
+      "es": "¿Ayudaste a tu papá?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. El fin de semana pasado ayudé a mi papá."
+     },
+     {
+      "who": "p",
+      "es": "¡Qué bien!"
+     }
+    ],
+    "prompts": [
+     [
+      "Say you swam in the pool last weekend.",
+      "Answer in Spanish. Use El fin de semana pasado nadé en la piscina."
+     ],
+     [
+      "Say you bought a new book last weekend.",
+      "Answer in Spanish. Use El fin de semana pasado compré un libro nuevo."
+     ],
+     [
+      "Say you rested at home last Sunday.",
+      "Answer in Spanish. Use El domingo pasado descansé en casa."
+     ],
+     [
+      "Say you helped your dad last weekend.",
+      "Answer in Spanish. Use El fin de semana pasado ayudé a mi papá."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Cuéntalo paso a paso",
+    "phrases": [
+     [
+      "Primero me levanté temprano.",
+      "First I got up early."
+     ],
+     [
+      "Después desayuné con mi familia.",
+      "Then I ate breakfast with my family."
+     ],
+     [
+      "Luego jugué al baloncesto con mis amigos.",
+      "Later I played basketball with my friends."
+     ],
+     [
+      "Después cené en casa.",
+      "After that I ate dinner at home."
+     ],
+     [
+      "Finalmente me acosté temprano.",
+      "Finally I went to bed early."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "¿Cómo se dice party en español?",
+      "How do you say party in Spanish?"
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Me cuentas tu día de ayer, paso a paso?",
+      "stage": "Telling the day in order."
+     },
+     {
+      "who": "y",
+      "es": "Primero me levanté temprano."
+     },
+     {
+      "who": "p",
+      "es": "¿Y después?"
+     },
+     {
+      "who": "y",
+      "es": "Después desayuné con mi familia."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hiciste luego?"
+     },
+     {
+      "who": "y",
+      "es": "Luego jugué al baloncesto con mis amigos."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo se dice party en español?",
+      "stage": "The partner asks for a word."
+     },
+     {
+      "who": "y",
+      "es": "Se dice fiesta."
+     },
+     {
+      "who": "p",
+      "es": "Gracias. ¿Qué hiciste al final?"
+     },
+     {
+      "who": "y",
+      "es": "Finalmente me acosté temprano."
+     }
+    ],
+    "prompts": [
+     [
+      "Tell your day in order, starting with first I got up early.",
+      "Answer in Spanish. Use Primero me levanté temprano."
+     ],
+     [
+      "Say then I ate breakfast with my family.",
+      "Answer in Spanish. Use Después desayuné con mi familia."
+     ],
+     [
+      "Say later I played basketball with my friends.",
+      "Answer in Spanish. Use Luego jugué al baloncesto con mis amigos."
+     ],
+     [
+      "Say finally I went to bed early.",
+      "Answer in Spanish. Use Finalmente me acosté temprano."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "What did you do yesterday?",
+     "groups": [
+      {
+       "label": "ayer hablé",
+       "tokens": [
+        "ayer",
+        "hable"
+       ]
+      }
+     ],
+     "model": "Ayer hablé con mi mamá."
+    },
+    {
+     "en": "What did you eat last night?",
+     "groups": [
+      {
+       "label": "anoche comí",
+       "tokens": [
+        "anoche",
+        "comi"
+       ]
+      }
+     ],
+     "model": "Anoche comí pizza con mi familia."
+    },
+    {
+     "en": "What did you do last Saturday?",
+     "groups": [
+      {
+       "label": "el sábado pasado jugué",
+       "tokens": [
+        "el",
+        "sabado",
+        "pasado",
+        "jogue"
+       ]
+      }
+     ],
+     "model": "El sábado pasado jugué al baloncesto."
+    },
+    {
+     "en": "What did you do last weekend?",
+     "groups": [
+      {
+       "label": "el fin de semana pasado nadé",
+       "tokens": [
+        "el",
+        "fin",
+        "de",
+        "semana",
+        "pasado",
+        "nade"
+       ]
+      }
+     ],
+     "model": "El fin de semana pasado nadé en la piscina."
+    },
+    {
+     "en": "Tell your day in order, first step.",
+     "groups": [
+      {
+       "label": "primero me levanté",
+       "tokens": [
+        "primero",
+        "me",
+        "levante"
+       ]
+      }
+     ],
+     "model": "Primero me levanté temprano."
+    }
+   ],
+   "surprise": [
+    "What did you do yesterday?",
+    "What did you eat last night?",
+    "What did you do last Saturday?",
+    "What did you do last weekend?",
+    "What did you read last night?",
+    "Who did you talk with yesterday?",
+    "What did you watch last night?",
+    "Tell me your day yesterday, step by step."
+   ],
+   "part1": "Record a one minute narration: tell what you did yesterday and last weekend, step by step, in order.",
+   "check": null
+  }
+ },
+ {
+  "week": 14,
+  "mission": "Un viaje",
+  "title": "Un viaje",
+  "canDo": "Tell the story of a real or imagined trip for 2 minutes.",
+  "core": "Preterite of ir, ser, hacer; travel vocabulary",
+  "lessons": {
+   "l1": {
+    "title": "Fui de viaje",
+    "phrases": [
+     [
+      "Fui a la playa el verano pasado.",
+      "I went to the beach last summer."
+     ],
+     [
+      "Fui en avión a México.",
+      "I went by plane to Mexico."
+     ],
+     [
+      "Hice un viaje con mi familia.",
+      "I made a trip with my family."
+     ],
+     [
+      "Fue un viaje divertido.",
+      "It was a fun trip."
+     ],
+     [
+      "Fuimos a un museo en la ciudad.",
+      "We went to a museum in the city."
+     ],
+     [
+      "Hice muchas fotos en la playa.",
+      "I took many photos at the beach."
+     ],
+     [
+      "El viaje fue largo pero bonito.",
+      "The trip was long but beautiful."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Fuiste de viaje el verano pasado?",
+      "stage": "Talking about a trip."
+     },
+     {
+      "who": "y",
+      "es": "Sí. Fui a la playa el verano pasado."
+     },
+     {
+      "who": "p",
+      "es": "¿Fuiste en avión?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Fui en avión a México."
+     },
+     {
+      "who": "p",
+      "es": "¿Hiciste el viaje con tu familia?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Hice un viaje con mi familia."
+     },
+     {
+      "who": "p",
+      "es": "¿Fue divertido?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Fue un viaje divertido."
+     },
+     {
+      "who": "p",
+      "es": "¿Hiciste fotos?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Hice muchas fotos en la playa."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you went to the beach last summer.",
+      "Answer in Spanish. Use Fui a la playa el verano pasado."
+     ],
+     [
+      "Say you went by plane to Mexico.",
+      "Answer in Spanish. Use Fui en avión a México."
+     ],
+     [
+      "Say you made a trip with your family.",
+      "Answer in Spanish. Use Hice un viaje con mi familia."
+     ],
+     [
+      "Say it was a fun trip.",
+      "Answer in Spanish. Use Fue un viaje divertido."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "En el hotel y la ciudad",
+    "phrases": [
+     [
+      "Nos quedamos en un hotel cerca de la playa.",
+      "We stayed in a hotel near the beach."
+     ],
+     [
+      "Comimos en un restaurante bonito.",
+      "We ate in a pretty restaurant."
+     ],
+     [
+      "Caminamos por la ciudad todos los días.",
+      "We walked around the city every day."
+     ],
+     [
+      "Compramos recuerdos en el mercado.",
+      "We bought souvenirs in the market."
+     ],
+     [
+      "El hotel fue cómodo y limpio.",
+      "The hotel was comfortable and clean."
+     ],
+     [
+      "La comida fue deliciosa.",
+      "The food was delicious."
+     ],
+     [
+      "Hicimos una excursión al museo.",
+      "We made an excursion to the museum."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Dónde se quedaron en el viaje?",
+      "stage": "Talking about the hotel."
+     },
+     {
+      "who": "y",
+      "es": "Nos quedamos en un hotel cerca de la playa."
+     },
+     {
+      "who": "p",
+      "es": "¿Fue cómodo el hotel?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. El hotel fue cómodo y limpio."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde comieron?"
+     },
+     {
+      "who": "y",
+      "es": "Comimos en un restaurante bonito."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hicieron en la ciudad?"
+     },
+     {
+      "who": "y",
+      "es": "Caminamos por la ciudad todos los días."
+     },
+     {
+      "who": "p",
+      "es": "¿Compraron recuerdos?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Compramos recuerdos en el mercado."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you stayed in a hotel near the beach.",
+      "Answer in Spanish. Use Nos quedamos en un hotel cerca de la playa."
+     ],
+     [
+      "Say the hotel was comfortable and clean.",
+      "Answer in Spanish. Use El hotel fue cómodo y limpio."
+     ],
+     [
+      "Say you ate in a pretty restaurant.",
+      "Answer in Spanish. Use Comimos en un restaurante bonito."
+     ],
+     [
+      "Say you walked around the city every day.",
+      "Answer in Spanish. Use Caminamos por la ciudad todos los días."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "La maleta y el boleto",
+    "phrases": [
+     [
+      "Hice mi maleta la noche antes del viaje.",
+      "I packed my suitcase the night before the trip."
+     ],
+     [
+      "Llevé mi pasaporte y mi boleto.",
+      "I took my passport and my ticket."
+     ],
+     [
+      "Perdí mi mapa en el aeropuerto.",
+      "I lost my map at the airport."
+     ],
+     [
+      "Llegamos temprano al aeropuerto.",
+      "We arrived early at the airport."
+     ],
+     [
+      "El avión fue rápido.",
+      "The plane was fast."
+     ],
+     [
+      "Fue mi primer viaje en avión.",
+      "It was my first trip by plane."
+     ],
+     [
+      "Me llamo {name} y fui a México.",
+      "My name is {name} and I went to Mexico."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué llevaste en tu viaje?",
+      "stage": "Packing and travel details."
+     },
+     {
+      "who": "y",
+      "es": "Llevé mi pasaporte y mi boleto."
+     },
+     {
+      "who": "p",
+      "es": "¿Hiciste tu maleta antes?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Hice mi maleta la noche antes del viaje."
+     },
+     {
+      "who": "p",
+      "es": "¿Llegaron temprano al aeropuerto?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Llegamos temprano al aeropuerto."
+     },
+     {
+      "who": "p",
+      "es": "¿Fue tu primer viaje en avión?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Fue mi primer viaje en avión."
+     },
+     {
+      "who": "p",
+      "es": "¡Qué emocionante!"
+     }
+    ],
+    "prompts": [
+     [
+      "Say you took your passport and your ticket.",
+      "Answer in Spanish. Use Llevé mi pasaporte y mi boleto."
+     ],
+     [
+      "Say you packed your suitcase the night before the trip.",
+      "Answer in Spanish. Use Hice mi maleta la noche antes del viaje."
+     ],
+     [
+      "Say you arrived early at the airport.",
+      "Answer in Spanish. Use Llegamos temprano al aeropuerto."
+     ],
+     [
+      "Say it was your first trip by plane.",
+      "Answer in Spanish. Use Fue mi primer viaje en avión."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Mi viaje en dos minutos",
+    "phrases": [
+     [
+      "Mi viaje favorito fue a la playa.",
+      "My favorite trip was to the beach."
+     ],
+     [
+      "Primero fuimos al aeropuerto temprano.",
+      "First we went to the airport early."
+     ],
+     [
+      "Después hicimos muchas fotos.",
+      "Then we took many photos."
+     ],
+     [
+      "Luego comimos en un restaurante bonito.",
+      "Later we ate in a pretty restaurant."
+     ],
+     [
+      "Al final fuimos al museo.",
+      "At the end we went to the museum."
+     ],
+     [
+      "No entiendo esa palabra.",
+      "I do not understand that word."
+     ],
+     [
+      "¿Cómo se dice ticket en español?",
+      "How do you say ticket in Spanish?"
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Me cuentas tu viaje favorito?",
+      "stage": "Telling the whole trip story."
+     },
+     {
+      "who": "y",
+      "es": "Mi viaje favorito fue a la playa."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo empezó el viaje?"
+     },
+     {
+      "who": "y",
+      "es": "Primero fuimos al aeropuerto temprano."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hicieron después?"
+     },
+     {
+      "who": "y",
+      "es": "Después hicimos muchas fotos."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo se dice ticket en español?",
+      "stage": "The partner needs a word."
+     },
+     {
+      "who": "y",
+      "es": "Se dice boleto."
+     },
+     {
+      "who": "p",
+      "es": "Gracias. ¿Qué hicieron al final?"
+     },
+     {
+      "who": "y",
+      "es": "Al final fuimos al museo."
+     }
+    ],
+    "prompts": [
+     [
+      "Say your favorite trip was to the beach.",
+      "Answer in Spanish. Use Mi viaje favorito fue a la playa."
+     ],
+     [
+      "Say first you went to the airport early.",
+      "Answer in Spanish. Use Primero fuimos al aeropuerto temprano."
+     ],
+     [
+      "Say then you took many photos.",
+      "Answer in Spanish. Use Después hicimos muchas fotos."
+     ],
+     [
+      "Say at the end you went to the museum.",
+      "Answer in Spanish. Use Al final fuimos al museo."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "Where did you go last summer?",
+     "groups": [
+      {
+       "label": "fui a la playa",
+       "tokens": [
+        "fui",
+        "a",
+        "la",
+        "playa"
+       ]
+      }
+     ],
+     "model": "Fui a la playa el verano pasado."
+    },
+    {
+     "en": "How did you travel to Mexico?",
+     "groups": [
+      {
+       "label": "fui en avión",
+       "tokens": [
+        "fui",
+        "en",
+        "avion"
+       ]
+      }
+     ],
+     "model": "Fui en avión a México."
+    },
+    {
+     "en": "Was it a fun trip?",
+     "groups": [
+      {
+       "label": "fue un viaje divertido",
+       "tokens": [
+        "fue",
+        "un",
+        "viaje",
+        "divertido"
+       ]
+      }
+     ],
+     "model": "Fue un viaje divertido."
+    },
+    {
+     "en": "Where did you stay?",
+     "groups": [
+      {
+       "label": "nos quedamos en un hotel",
+       "tokens": [
+        "nos",
+        "quedamos",
+        "en",
+        "un",
+        "hotel"
+       ]
+      }
+     ],
+     "model": "Nos quedamos en un hotel cerca de la playa."
+    },
+    {
+     "en": "What did you pack?",
+     "groups": [
+      {
+       "label": "llevé mi pasaporte",
+       "tokens": [
+        "lleve",
+        "mi",
+        "pasaporte"
+       ]
+      }
+     ],
+     "model": "Llevé mi pasaporte y mi boleto."
+    }
+   ],
+   "surprise": [
+    "Where did you go on your trip?",
+    "How did you travel there?",
+    "Was the trip fun?",
+    "Where did you stay on the trip?",
+    "What did you eat on the trip?",
+    "What did you buy in the market?",
+    "Was the hotel comfortable?",
+    "Tell me your trip in order."
+   ],
+   "part1": "Record a two minute story: tell the story of a real or imagined trip, from the airport to the end, in order.",
+   "check": null
+  }
+ },
+ {
+  "week": 15,
+  "mission": "Cuando era niño",
+  "title": "Cuando era niño",
+  "canDo": "Describe how life was when I was younger.",
+  "core": "Imperfect tense, childhood vocabulary",
+  "lessons": {
+   "l1": {
+    "title": "Cuando era niño",
+    "phrases": [
+     [
+      "Cuando era niño, jugaba en el patio.",
+      "When I was a child, I played in the yard."
+     ],
+     [
+      "Cuando era niña, tenía una bicicleta roja.",
+      "When I was a child, I had a red bicycle."
+     ],
+     [
+      "Vivía en una casa pequeña con mi familia.",
+      "I lived in a small house with my family."
+     ],
+     [
+      "Iba a la escuela en autobús.",
+      "I went to school by bus."
+     ],
+     [
+      "Mi abuela cocinaba comida rica.",
+      "My grandmother cooked tasty food."
+     ],
+     [
+      "Jugaba con mis juguetes todos los días.",
+      "I played with my toys every day."
+     ],
+     [
+      "Era feliz y tenía muchos amigos.",
+      "I was happy and I had many friends."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Cómo eras cuando eras niño?",
+      "stage": "Talking about childhood."
+     },
+     {
+      "who": "y",
+      "es": "Cuando era niño, jugaba en el patio."
+     },
+     {
+      "who": "p",
+      "es": "¿Tenías una bicicleta?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Cuando era niña, tenía una bicicleta roja."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde vivías?"
+     },
+     {
+      "who": "y",
+      "es": "Vivía en una casa pequeña con mi familia."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo ibas a la escuela?"
+     },
+     {
+      "who": "y",
+      "es": "Iba a la escuela en autobús."
+     },
+     {
+      "who": "p",
+      "es": "¡Qué bonitos recuerdos!"
+     }
+    ],
+    "prompts": [
+     [
+      "Say when you were a child you played in the yard.",
+      "Answer in Spanish. Use Cuando era niño, jugaba en el patio."
+     ],
+     [
+      "Say you had a red bicycle when you were a child.",
+      "Answer in Spanish. Use Cuando era niña, tenía una bicicleta roja."
+     ],
+     [
+      "Say you lived in a small house with your family.",
+      "Answer in Spanish. Use Vivía en una casa pequeña con mi familia."
+     ],
+     [
+      "Say you went to school by bus.",
+      "Answer in Spanish. Use Iba a la escuela en autobús."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "La escuela y los amigos",
+    "phrases": [
+     [
+      "En la escuela, aprendía muchas cosas nuevas.",
+      "At school, I learned many new things."
+     ],
+     [
+      "Mis amigos y yo jugábamos al fútbol.",
+      "My friends and I played soccer."
+     ],
+     [
+      "Mi maestro era amable y paciente.",
+      "My teacher was kind and patient."
+     ],
+     [
+      "Comía en la cafetería con mis amigos.",
+      "I ate in the cafeteria with my friends."
+     ],
+     [
+      "Leía libros de aventuras en la biblioteca.",
+      "I read adventure books in the library."
+     ],
+     [
+      "Después de la escuela, hacía mi tarea.",
+      "After school, I did my homework."
+     ],
+     [
+      "Los veranos eran largos y divertidos.",
+      "The summers were long and fun."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué hacías en la escuela?",
+      "stage": "School memories."
+     },
+     {
+      "who": "y",
+      "es": "En la escuela, aprendía muchas cosas nuevas."
+     },
+     {
+      "who": "p",
+      "es": "¿Jugabas con tus amigos?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Mis amigos y yo jugábamos al fútbol."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo era tu maestro?"
+     },
+     {
+      "who": "y",
+      "es": "Mi maestro era amable y paciente."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde comías?"
+     },
+     {
+      "who": "y",
+      "es": "Comía en la cafetería con mis amigos."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hacías después de la escuela?"
+     },
+     {
+      "who": "y",
+      "es": "Después de la escuela, hacía mi tarea."
+     }
+    ],
+    "prompts": [
+     [
+      "Say at school you learned many new things.",
+      "Answer in Spanish. Use En la escuela, aprendía muchas cosas nuevas."
+     ],
+     [
+      "Say your friends and you played soccer.",
+      "Answer in Spanish. Use Mis amigos y yo jugábamos al fútbol."
+     ],
+     [
+      "Say your teacher was kind and patient.",
+      "Answer in Spanish. Use Mi maestro era amable y paciente."
+     ],
+     [
+      "Say you ate in the cafeteria with your friends.",
+      "Answer in Spanish. Use Comía en la cafetería con mis amigos."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "En casa con mi familia",
+    "phrases": [
+     [
+      "En casa, ayudaba a mi mamá en la cocina.",
+      "At home, I helped my mom in the kitchen."
+     ],
+     [
+      "Mi papá trabajaba mucho, pero jugaba conmigo.",
+      "My dad worked a lot, but he played with me."
+     ],
+     [
+      "Por la noche, mirábamos la televisión juntos.",
+      "At night, we watched television together."
+     ],
+     [
+      "Los domingos, íbamos a casa de mis abuelos.",
+      "On Sundays, we went to my grandparents house."
+     ],
+     [
+      "Mi hermana cantaba y yo tocaba la guitarra.",
+      "My sister sang and I played the guitar."
+     ],
+     [
+      "Era una vida simple y bonita.",
+      "It was a simple and beautiful life."
+     ],
+     [
+      "Me llamo {name} y vivía en Pensacola.",
+      "My name is {name} and I lived in Pensacola."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué hacías en casa?",
+      "stage": "Family life as a child."
+     },
+     {
+      "who": "y",
+      "es": "En casa, ayudaba a mi mamá en la cocina."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hacía tu papá?"
+     },
+     {
+      "who": "y",
+      "es": "Mi papá trabajaba mucho, pero jugaba conmigo."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hacían por la noche?"
+     },
+     {
+      "who": "y",
+      "es": "Por la noche, mirábamos la televisión juntos."
+     },
+     {
+      "who": "p",
+      "es": "¿Iban a casa de tus abuelos?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Los domingos, íbamos a casa de mis abuelos."
+     },
+     {
+      "who": "p",
+      "es": "¡Qué vida tan bonita!"
+     }
+    ],
+    "prompts": [
+     [
+      "Say at home you helped your mom in the kitchen.",
+      "Answer in Spanish. Use En casa, ayudaba a mi mamá en la cocina."
+     ],
+     [
+      "Say your dad worked a lot but played with you.",
+      "Answer in Spanish. Use Mi papá trabajaba mucho, pero jugaba conmigo."
+     ],
+     [
+      "Say at night you watched television together.",
+      "Answer in Spanish. Use Por la noche, mirábamos la televisión juntos."
+     ],
+     [
+      "Say on Sundays you went to your grandparents house.",
+      "Answer in Spanish. Use Los domingos, íbamos a casa de mis abuelos."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Mi infancia",
+    "phrases": [
+     [
+      "Cuando era pequeño, tenía miedo de la oscuridad.",
+      "When I was little, I was afraid of the dark."
+     ],
+     [
+      "Me gustaba mucho el helado de chocolate.",
+      "I really liked chocolate ice cream."
+     ],
+     [
+      "Todos los veranos, nadaba en la piscina.",
+      "Every summer, I swam in the pool."
+     ],
+     [
+      "Mi lugar favorito era el parque.",
+      "My favorite place was the park."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "¿Cómo se dice toy en español?",
+      "How do you say toy in Spanish?"
+     ],
+     [
+      "Cuando era niño, era muy curioso.",
+      "When I was a child, I was very curious."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Me cuentas de tu infancia?",
+      "stage": "Sharing childhood memories."
+     },
+     {
+      "who": "y",
+      "es": "Cuando era niño, era muy curioso."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué te gustaba?"
+     },
+     {
+      "who": "y",
+      "es": "Me gustaba mucho el helado de chocolate."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hacías en verano?"
+     },
+     {
+      "who": "y",
+      "es": "Todos los veranos, nadaba en la piscina."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo se dice toy en español?",
+      "stage": "The partner needs a word."
+     },
+     {
+      "who": "y",
+      "es": "Se dice juguete."
+     },
+     {
+      "who": "p",
+      "es": "Gracias. ¿Cuál era tu lugar favorito?"
+     },
+     {
+      "who": "y",
+      "es": "Mi lugar favorito era el parque."
+     }
+    ],
+    "prompts": [
+     [
+      "Say when you were a child you were very curious.",
+      "Answer in Spanish. Use Cuando era niño, era muy curioso."
+     ],
+     [
+      "Say you really liked chocolate ice cream.",
+      "Answer in Spanish. Use Me gustaba mucho el helado de chocolate."
+     ],
+     [
+      "Say every summer you swam in the pool.",
+      "Answer in Spanish. Use Todos los veranos, nadaba en la piscina."
+     ],
+     [
+      "Say your favorite place was the park.",
+      "Answer in Spanish. Use Mi lugar favorito era el parque."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "What did you do when you were a child?",
+     "groups": [
+      {
+       "label": "cuando era niño jugaba",
+       "tokens": [
+        "cuando",
+        "era",
+        "nino",
+        "jugaba"
+       ]
+      }
+     ],
+     "model": "Cuando era niño, jugaba en el patio."
+    },
+    {
+     "en": "Where did you live as a child?",
+     "groups": [
+      {
+       "label": "vivía en una casa pequeña",
+       "tokens": [
+        "vivia",
+        "en",
+        "una",
+        "casa",
+        "pequena"
+       ]
+      }
+     ],
+     "model": "Vivía en una casa pequeña con mi familia."
+    },
+    {
+     "en": "How did you go to school?",
+     "groups": [
+      {
+       "label": "iba a la escuela",
+       "tokens": [
+        "iba",
+        "a",
+        "la",
+        "escuela"
+       ]
+      }
+     ],
+     "model": "Iba a la escuela en autobús."
+    },
+    {
+     "en": "What was your teacher like?",
+     "groups": [
+      {
+       "label": "mi maestro era amable",
+       "tokens": [
+        "mi",
+        "maestro",
+        "era",
+        "amable"
+       ]
+      }
+     ],
+     "model": "Mi maestro era amable y paciente."
+    },
+    {
+     "en": "What did you do on Sundays?",
+     "groups": [
+      {
+       "label": "los domingos íbamos",
+       "tokens": [
+        "los",
+        "domingos",
+        "ibamos"
+       ]
+      }
+     ],
+     "model": "Los domingos, íbamos a casa de mis abuelos."
+    }
+   ],
+   "surprise": [
+    "What did you do when you were a child?",
+    "Where did you live as a child?",
+    "How did you go to school?",
+    "What was your teacher like?",
+    "What did you do after school?",
+    "What did you do on Sundays?",
+    "What was your favorite place as a child?",
+    "What did you like to eat as a child?"
+   ],
+   "part1": "Record a two minute narration: describe how life was when you were younger, your home, your school, and your family.",
+   "check": null
+  }
+ },
+ {
+  "week": 16,
+  "mission": "Pasó mientras...",
+  "title": "Pasó mientras...",
+  "canDo": "Tell a story with background and interruptions.",
+  "core": "Preterite and imperfect together",
+  "lessons": {
+   "l1": {
+    "title": "Mientras yo cocinaba",
+    "phrases": [
+     [
+      "Mientras yo cocinaba, llegó mi hermano.",
+      "While I was cooking, my brother arrived."
+     ],
+     [
+      "Mientras caminaba al parque, empezó a llover.",
+      "While I was walking to the park, it started to rain."
+     ],
+     [
+      "Mientras estudiaba, sonó el teléfono.",
+      "While I was studying, the phone rang."
+     ],
+     [
+      "De repente, se apagó la luz.",
+      "Suddenly, the light went out."
+     ],
+     [
+      "Yo leía cuando llegó mi mamá.",
+      "I was reading when my mom arrived."
+     ],
+     [
+      "Estábamos en casa cuando sonó la puerta.",
+      "We were at home when the doorbell rang."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué pasó ayer en tu casa?",
+      "stage": "A story with background and interruption."
+     },
+     {
+      "who": "y",
+      "es": "Mientras yo cocinaba, llegó mi hermano."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó después?"
+     },
+     {
+      "who": "y",
+      "es": "Yo leía cuando llegó mi mamá."
+     },
+     {
+      "who": "p",
+      "es": "¿Estaban en casa?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Estábamos en casa cuando sonó la puerta."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó de repente?"
+     },
+     {
+      "who": "y",
+      "es": "De repente, se apagó la luz."
+     },
+     {
+      "who": "p",
+      "es": "¡Qué sorpresa!"
+     }
+    ],
+    "prompts": [
+     [
+      "Say while you were cooking your brother arrived.",
+      "Answer in Spanish. Use Mientras yo cocinaba, llegó mi hermano."
+     ],
+     [
+      "Say you were reading when your mom arrived.",
+      "Answer in Spanish. Use Yo leía cuando llegó mi mamá."
+     ],
+     [
+      "Say you were at home when the doorbell rang.",
+      "Answer in Spanish. Use Estábamos en casa cuando sonó la puerta."
+     ],
+     [
+      "Say suddenly the light went out.",
+      "Answer in Spanish. Use De repente, se apagó la luz."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "Un día de lluvia",
+    "phrases": [
+     [
+      "Hacía sol cuando salí de casa.",
+      "It was sunny when I left home."
+     ],
+     [
+      "Mientras jugábamos al fútbol, empezó a llover.",
+      "While we were playing soccer, it started to rain."
+     ],
+     [
+      "Corríamos a casa cuando salió el arcoíris.",
+      "We were running home when the rainbow came out."
+     ],
+     [
+      "Yo tenía mucho frío y estaba mojado.",
+      "I was very cold and I was wet."
+     ],
+     [
+      "Llegamos a casa y mamá hizo chocolate caliente.",
+      "We arrived home and mom made hot chocolate."
+     ],
+     [
+      "Fue un día divertido y diferente.",
+      "It was a fun and different day."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Me cuentas el día de lluvia?",
+      "stage": "Rainy day story."
+     },
+     {
+      "who": "y",
+      "es": "Hacía sol cuando salí de casa."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó mientras jugaban?"
+     },
+     {
+      "who": "y",
+      "es": "Mientras jugábamos al fútbol, empezó a llover."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hicieron?"
+     },
+     {
+      "who": "y",
+      "es": "Corríamos a casa cuando salió el arcoíris."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo estabas?"
+     },
+     {
+      "who": "y",
+      "es": "Yo tenía mucho frío y estaba mojado."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hizo tu mamá?"
+     },
+     {
+      "who": "y",
+      "es": "Llegamos a casa y mamá hizo chocolate caliente."
+     }
+    ],
+    "prompts": [
+     [
+      "Say it was sunny when you left home.",
+      "Answer in Spanish. Use Hacía sol cuando salí de casa."
+     ],
+     [
+      "Say while you were playing soccer it started to rain.",
+      "Answer in Spanish. Use Mientras jugábamos al fútbol, empezó a llover."
+     ],
+     [
+      "Say you were running home when the rainbow came out.",
+      "Answer in Spanish. Use Corríamos a casa cuando salió el arcoíris."
+     ],
+     [
+      "Say you were very cold and wet.",
+      "Answer in Spanish. Use Yo tenía mucho frío y estaba mojado."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "La fiesta sorpresa",
+    "phrases": [
+     [
+      "Era sábado y hacía buen tiempo.",
+      "It was Saturday and the weather was good."
+     ],
+     [
+      "Mientras yo dormía, mis amigos prepararon una fiesta.",
+      "While I was sleeping, my friends prepared a party."
+     ],
+     [
+      "Me desperté y encontré globos en mi cuarto.",
+      "I woke up and found balloons in my room."
+     ],
+     [
+      "Todos cantaban cuando entré a la sala.",
+      "Everyone was singing when I entered the living room."
+     ],
+     [
+      "Comimos pastel y bailamos toda la tarde.",
+      "We ate cake and danced all afternoon."
+     ],
+     [
+      "Fue la mejor sorpresa de mi vida.",
+      "It was the best surprise of my life."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué pasó en tu cumpleaños?",
+      "stage": "Surprise party story."
+     },
+     {
+      "who": "y",
+      "es": "Era sábado y hacía buen tiempo."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hacían tus amigos?"
+     },
+     {
+      "who": "y",
+      "es": "Mientras yo dormía, mis amigos prepararon una fiesta."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué encontraste al despertar?"
+     },
+     {
+      "who": "y",
+      "es": "Me desperté y encontré globos en mi cuarto."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó cuando entraste a la sala?"
+     },
+     {
+      "who": "y",
+      "es": "Todos cantaban cuando entré a la sala."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hicieron después?"
+     },
+     {
+      "who": "y",
+      "es": "Comimos pastel y bailamos toda la tarde."
+     }
+    ],
+    "prompts": [
+     [
+      "Say it was Saturday and the weather was good.",
+      "Answer in Spanish. Use Era sábado y hacía buen tiempo."
+     ],
+     [
+      "Say while you were sleeping your friends prepared a party.",
+      "Answer in Spanish. Use Mientras yo dormía, mis amigos prepararon una fiesta."
+     ],
+     [
+      "Say you woke up and found balloons in your room.",
+      "Answer in Spanish. Use Me desperté y encontré globos en mi cuarto."
+     ],
+     [
+      "Say everyone was singing when you entered the living room.",
+      "Answer in Spanish. Use Todos cantaban cuando entré a la sala."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Mi historia completa",
+    "phrases": [
+     [
+      "Al principio, todo era tranquilo.",
+      "At the beginning, everything was calm."
+     ],
+     [
+      "Mientras caminaba a casa, encontré a mi amigo.",
+      "While I was walking home, I met my friend."
+     ],
+     [
+      "De repente, empezó a llover muy fuerte.",
+      "Suddenly, it started to rain very hard."
+     ],
+     [
+      "Al final, llegamos a casa mojados pero felices.",
+      "At the end, we arrived home wet but happy."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "¿Cómo se dice suddenly en español?",
+      "How do you say suddenly in Spanish?"
+     ],
+     [
+      "Fue un día que nunca olvidé.",
+      "It was a day I never forgot."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Me cuentas tu historia completa?",
+      "stage": "Full story with background and interruption."
+     },
+     {
+      "who": "y",
+      "es": "Al principio, todo era tranquilo."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó mientras caminabas?"
+     },
+     {
+      "who": "y",
+      "es": "Mientras caminaba a casa, encontré a mi amigo."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó de repente?"
+     },
+     {
+      "who": "y",
+      "es": "De repente, empezó a llover muy fuerte."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo se dice suddenly en español?",
+      "stage": "The partner needs a word."
+     },
+     {
+      "who": "y",
+      "es": "Se dice de repente."
+     },
+     {
+      "who": "p",
+      "es": "Gracias. ¿Cómo terminó el día?"
+     },
+     {
+      "who": "y",
+      "es": "Al final, llegamos a casa mojados pero felices."
+     }
+    ],
+    "prompts": [
+     [
+      "Say at the beginning everything was calm.",
+      "Answer in Spanish. Use Al principio, todo era tranquilo."
+     ],
+     [
+      "Say while you were walking home you met your friend.",
+      "Answer in Spanish. Use Mientras caminaba a casa, encontré a mi amigo."
+     ],
+     [
+      "Say suddenly it started to rain very hard.",
+      "Answer in Spanish. Use De repente, empezó a llover muy fuerte."
+     ],
+     [
+      "Say at the end you arrived home wet but happy.",
+      "Answer in Spanish. Use Al final, llegamos a casa mojados pero felices."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "What were you doing when your brother arrived?",
+     "groups": [
+      {
+       "label": "mientras yo cocinaba",
+       "tokens": [
+        "mientras",
+        "yo",
+        "cocinaba"
+       ]
+      }
+     ],
+     "model": "Mientras yo cocinaba, llegó mi hermano."
+    },
+    {
+     "en": "What happened while you played soccer?",
+     "groups": [
+      {
+       "label": "mientras jugábamos empezó a llover",
+       "tokens": [
+        "mientras",
+        "jugabamos",
+        "empezo",
+        "a",
+        "llover"
+       ]
+      }
+     ],
+     "model": "Mientras jugábamos al fútbol, empezó a llover."
+    },
+    {
+     "en": "What was the weather when you left home?",
+     "groups": [
+      {
+       "label": "hacía sol cuando salí",
+       "tokens": [
+        "hacia",
+        "sol",
+        "cuando",
+        "sali"
+       ]
+      }
+     ],
+     "model": "Hacía sol cuando salí de casa."
+    },
+    {
+     "en": "What did your friends do while you slept?",
+     "groups": [
+      {
+       "label": "mientras yo dormía prepararon una fiesta",
+       "tokens": [
+        "mientras",
+        "yo",
+        "dormia",
+        "prepararon",
+        "una",
+        "fiesta"
+       ]
+      }
+     ],
+     "model": "Mientras yo dormía, mis amigos prepararon una fiesta."
+    },
+    {
+     "en": "How did the story start?",
+     "groups": [
+      {
+       "label": "al principio todo era tranquilo",
+       "tokens": [
+        "al",
+        "principio",
+        "todo",
+        "era",
+        "tranquilo"
+       ]
+      }
+     ],
+     "model": "Al principio, todo era tranquilo."
+    }
+   ],
+   "surprise": [
+    "What were you doing when your brother arrived?",
+    "What happened while you played soccer?",
+    "What was the weather when you left home?",
+    "What did your friends do while you slept?",
+    "What did you find when you woke up?",
+    "What were you doing when the phone rang?",
+    "What happened suddenly yesterday?",
+    "Tell me a story with background and an interruption."
+   ],
+   "part1": "Record a two minute story with background and an interruption: what was happening, what happened suddenly, and how it ended.",
+   "check": "conversation"
+  }
+ },
+ {
+  "week": 17,
+  "mission": "En la ciudad",
+  "title": "En la ciudad",
+  "canDo": "Give directions and instructions, run 3 errands in roleplay.",
+  "core": "Formal and informal commands, errands",
+  "lessons": {
+   "l1": {
+    "title": "Ve a la tienda",
+    "phrases": [
+     [
+      "Ve a la tienda, por favor.",
+      "Go to the store, please."
+     ],
+     [
+      "Compra pan y leche en la tienda.",
+      "Buy bread and milk at the store."
+     ],
+     [
+      "Vaya al banco, por favor.",
+      "Go to the bank, please."
+     ],
+     [
+      "Compre dos kilos de manzanas.",
+      "Buy two kilos of apples."
+     ],
+     [
+      "Ve a la farmacia y compra medicina.",
+      "Go to the pharmacy and buy medicine."
+     ],
+     [
+      "Paga en la caja, por favor.",
+      "Pay at the register, please."
+     ],
+     [
+      "No corras en la tienda.",
+      "Do not run in the store."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Necesito pan y leche. ¿Vas a la tienda?",
+      "stage": "Errands at home."
+     },
+     {
+      "who": "y",
+      "es": "Sí. Ve a la tienda, por favor."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué compro?",
+      "stage": "The partner asks what to buy, student gives the instruction."
+     },
+     {
+      "who": "y",
+      "es": "Compra pan y leche en la tienda."
+     },
+     {
+      "who": "p",
+      "es": "¿Voy al banco también?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Vaya al banco, por favor."
+     },
+     {
+      "who": "p",
+      "es": "¿Compro manzanas?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Compre dos kilos de manzanas."
+     },
+     {
+      "who": "p",
+      "es": "¿Pago en la caja?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Paga en la caja, por favor."
+     }
+    ],
+    "prompts": [
+     [
+      "Tell a friend to go to the store, please.",
+      "Answer in Spanish. Use Ve a la tienda, por favor."
+     ],
+     [
+      "Tell a friend to buy bread and milk at the store.",
+      "Answer in Spanish. Use Compra pan y leche en la tienda."
+     ],
+     [
+      "Tell someone formally to go to the bank, please.",
+      "Answer in Spanish. Use Vaya al banco, por favor."
+     ],
+     [
+      "Tell someone formally to buy two kilos of apples.",
+      "Answer in Spanish. Use Compre dos kilos de manzanas."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "A la derecha y a la izquierda",
+    "phrases": [
+     [
+      "Gira a la derecha en la esquina.",
+      "Turn right at the corner."
+     ],
+     [
+      "Gira a la izquierda en el semáforo.",
+      "Turn left at the traffic light."
+     ],
+     [
+      "Sigue derecho por dos cuadras.",
+      "Go straight for two blocks."
+     ],
+     [
+      "La farmacia está a la derecha.",
+      "The pharmacy is on the right."
+     ],
+     [
+      "El correo está a la izquierda del banco.",
+      "The post office is to the left of the bank."
+     ],
+     [
+      "Cruza la calle con cuidado.",
+      "Cross the street carefully."
+     ],
+     [
+      "Pregunta en la tienda si no sabes.",
+      "Ask in the store if you do not know."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Perdón, ¿dónde está la farmacia?",
+      "stage": "Asking for directions in the city."
+     },
+     {
+      "who": "y",
+      "es": "Sigue derecho por dos cuadras."
+     },
+     {
+      "who": "p",
+      "es": "¿Después giro a la derecha?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Gira a la derecha en la esquina."
+     },
+     {
+      "who": "p",
+      "es": "¿Está lejos?"
+     },
+     {
+      "who": "y",
+      "es": "No. La farmacia está a la derecha."
+     },
+     {
+      "who": "p",
+      "es": "¿Y el correo?"
+     },
+     {
+      "who": "y",
+      "es": "El correo está a la izquierda del banco."
+     },
+     {
+      "who": "p",
+      "es": "Muchas gracias."
+     },
+     {
+      "who": "y",
+      "es": "Cruza la calle con cuidado."
+     }
+    ],
+    "prompts": [
+     [
+      "Tell someone to turn right at the corner.",
+      "Answer in Spanish. Use Gira a la derecha en la esquina."
+     ],
+     [
+      "Tell someone to go straight for two blocks.",
+      "Answer in Spanish. Use Sigue derecho por dos cuadras."
+     ],
+     [
+      "Say the pharmacy is on the right.",
+      "Answer in Spanish. Use La farmacia está a la derecha."
+     ],
+     [
+      "Say the post office is to the left of the bank.",
+      "Answer in Spanish. Use El correo está a la izquierda del banco."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "Tres mandados",
+    "phrases": [
+     [
+      "Primero, ve al correo y manda esta carta.",
+      "First, go to the post office and mail this letter."
+     ],
+     [
+      "Después, ve al banco y saca dinero.",
+      "Then, go to the bank and take out money."
+     ],
+     [
+      "Por último, compra verduras en el mercado.",
+      "Finally, buy vegetables at the market."
+     ],
+     [
+      "Habla despacio, por favor.",
+      "Speak slowly, please."
+     ],
+     [
+      "Abre la puerta, por favor.",
+      "Open the door, please."
+     ],
+     [
+      "Escribe tu nombre aquí, por favor.",
+      "Write your name here, please."
+     ],
+     [
+      "Siéntate aquí, por favor.",
+      "Sit here, please."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Tengo tres mandados hoy. ¿Me ayudas?",
+      "stage": "Planning three errands."
+     },
+     {
+      "who": "y",
+      "es": "Sí. Primero, ve al correo y manda esta carta."
+     },
+     {
+      "who": "p",
+      "es": "¿Después qué hago?"
+     },
+     {
+      "who": "y",
+      "es": "Después, ve al banco y saca dinero."
+     },
+     {
+      "who": "p",
+      "es": "¿Y por último?"
+     },
+     {
+      "who": "y",
+      "es": "Por último, compra verduras en el mercado."
+     },
+     {
+      "who": "p",
+      "es": "¿Escribo mi nombre aquí?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Escribe tu nombre aquí, por favor."
+     },
+     {
+      "who": "p",
+      "es": "Gracias por tu ayuda."
+     },
+     {
+      "who": "y",
+      "es": "Siéntate aquí, por favor."
+     }
+    ],
+    "prompts": [
+     [
+      "Say first go to the post office and mail this letter.",
+      "Answer in Spanish. Use Primero, ve al correo y manda esta carta."
+     ],
+     [
+      "Say then go to the bank and take out money.",
+      "Answer in Spanish. Use Después, ve al banco y saca dinero."
+     ],
+     [
+      "Say finally buy vegetables at the market.",
+      "Answer in Spanish. Use Por último, compra verduras en el mercado."
+     ],
+     [
+      "Tell someone to write their name here, please.",
+      "Answer in Spanish. Use Escribe tu nombre aquí, por favor."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "En la ciudad, con calma",
+    "phrases": [
+     [
+      "Perdón, ¿me puede ayudar?",
+      "Excuse me, can you help me?"
+     ],
+     [
+      "Vaya derecho y gire a la izquierda.",
+      "Go straight and turn left."
+     ],
+     [
+      "Repite, por favor.",
+      "Repeat, please."
+     ],
+     [
+      "Más despacio, por favor.",
+      "More slowly, please."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "Lleva esta bolsa a casa, por favor.",
+      "Take this bag home, please."
+     ],
+     [
+      "Me llamo {name}. Vivo cerca de la tienda.",
+      "My name is {name}. I live near the store."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Perdón, ¿dónde está el mercado?",
+      "stage": "Directions with a repair moment."
+     },
+     {
+      "who": "y",
+      "es": "Vaya derecho y gire a la izquierda."
+     },
+     {
+      "who": "p",
+      "es": "¿Puede repetir?",
+      "stage": "The partner did not hear."
+     },
+     {
+      "who": "y",
+      "es": "Repite, por favor. Vaya derecho y gire a la izquierda."
+     },
+     {
+      "who": "p",
+      "es": "Más despacio, por favor."
+     },
+     {
+      "who": "y",
+      "es": "Más despacio, por favor. Vaya derecho."
+     },
+     {
+      "who": "p",
+      "es": "Gracias. ¿Llevo esta bolsa?",
+      "stage": "The partner asks about a bag."
+     },
+     {
+      "who": "y",
+      "es": "Sí. Lleva esta bolsa a casa, por favor."
+     },
+     {
+      "who": "p",
+      "es": "No entiendo una parte. ¿Giro a la izquierda?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Gira a la izquierda en la esquina."
+     }
+    ],
+    "prompts": [
+     [
+      "Tell someone formally to go straight and turn left.",
+      "Answer in Spanish. Use Vaya derecho y gire a la izquierda."
+     ],
+     [
+      "Say repeat, please.",
+      "Answer in Spanish. Use Repite, por favor."
+     ],
+     [
+      "Say more slowly, please.",
+      "Answer in Spanish. Use Más despacio, por favor."
+     ],
+     [
+      "Say take this bag home, please.",
+      "Answer in Spanish. Use Lleva esta bolsa a casa, por favor."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "Tell a friend to go to the store.",
+     "groups": [
+      {
+       "label": "ve a la tienda",
+       "tokens": [
+        "ve",
+        "a",
+        "la",
+        "tienda"
+       ]
+      }
+     ],
+     "model": "Ve a la tienda, por favor."
+    },
+    {
+     "en": "Tell a friend to buy bread and milk.",
+     "groups": [
+      {
+       "label": "compra pan y leche",
+       "tokens": [
+        "compra",
+        "pan",
+        "y",
+        "leche"
+       ]
+      }
+     ],
+     "model": "Compra pan y leche en la tienda."
+    },
+    {
+     "en": "Tell someone to turn right at the corner.",
+     "groups": [
+      {
+       "label": "gira a la derecha",
+       "tokens": [
+        "gira",
+        "a",
+        "la",
+        "derecha"
+       ]
+      }
+     ],
+     "model": "Gira a la derecha en la esquina."
+    },
+    {
+     "en": "Tell someone to go straight for two blocks.",
+     "groups": [
+      {
+       "label": "sigue derecho",
+       "tokens": [
+        "sigue",
+        "derecho"
+       ]
+      }
+     ],
+     "model": "Sigue derecho por dos cuadras."
+    },
+    {
+     "en": "Give the three errands in order, first step.",
+     "groups": [
+      {
+       "label": "primero ve al correo",
+       "tokens": [
+        "primero",
+        "ve",
+        "al",
+        "correo"
+       ]
+      }
+     ],
+     "model": "Primero, ve al correo y manda esta carta."
+    }
+   ],
+   "surprise": [
+    "Tell me to go to the store.",
+    "Tell me to buy bread and milk.",
+    "How do I get to the pharmacy?",
+    "Where is the post office?",
+    "Tell me to turn right at the corner.",
+    "Tell me to go straight for two blocks.",
+    "Give me three errands in order.",
+    "Tell me to speak more slowly, please."
+   ],
+   "part1": "Record a roleplay: run three errands in the city, give directions to the store, the bank, and the market, in order.",
+   "check": null
+  }
+ },
+ {
+  "week": 18,
+  "mission": "Consejos de salud",
+  "title": "Consejos de salud",
+  "canDo": "Give a friend advice about health, sleep, and training.",
+  "core": "Commands for advice, deber, tener que",
+  "lessons": {
+   "l1": {
+    "title": "Duerme y bebe agua",
+    "phrases": [
+     [
+      "Debes dormir ocho horas cada noche.",
+      "You should sleep eight hours every night."
+     ],
+     [
+      "Tienes que beber mucha agua.",
+      "You have to drink a lot of water."
+     ],
+     [
+      "Duerme temprano y levántate temprano.",
+      "Sleep early and get up early."
+     ],
+     [
+      "Bebe agua antes del entrenamiento.",
+      "Drink water before training."
+     ],
+     [
+      "No bebas refrescos todos los días.",
+      "Do not drink sodas every day."
+     ],
+     [
+      "Descansa cuando estás cansado.",
+      "Rest when you are tired."
+     ],
+     [
+      "Tienes que cuidar tu salud.",
+      "You have to take care of your health."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Estoy muy cansado. ¿Qué hago?",
+      "stage": "A tired friend asks for advice."
+     },
+     {
+      "who": "y",
+      "es": "Debes dormir ocho horas cada noche."
+     },
+     {
+      "who": "p",
+      "es": "¿Debo beber más agua?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Tienes que beber mucha agua."
+     },
+     {
+      "who": "p",
+      "es": "¿A qué hora duermo?"
+     },
+     {
+      "who": "y",
+      "es": "Duerme temprano y levántate temprano."
+     },
+     {
+      "who": "p",
+      "es": "¿Bebo refrescos?"
+     },
+     {
+      "who": "y",
+      "es": "No bebas refrescos todos los días."
+     },
+     {
+      "who": "p",
+      "es": "Gracias por el consejo."
+     },
+     {
+      "who": "y",
+      "es": "Descansa cuando estás cansado."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you should sleep eight hours every night.",
+      "Answer in Spanish. Use Debes dormir ocho horas cada noche."
+     ],
+     [
+      "Say you have to drink a lot of water.",
+      "Answer in Spanish. Use Tienes que beber mucha agua."
+     ],
+     [
+      "Say sleep early and get up early.",
+      "Answer in Spanish. Use Duerme temprano y levántate temprano."
+     ],
+     [
+      "Say do not drink sodas every day.",
+      "Answer in Spanish. Use No bebas refrescos todos los días."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "Come bien",
+    "phrases": [
+     [
+      "Debes comer verduras todos los días.",
+      "You should eat vegetables every day."
+     ],
+     [
+      "Come frutas en el desayuno.",
+      "Eat fruit at breakfast."
+     ],
+     [
+      "Tienes que comer arroz, pollo y ensalada.",
+      "You have to eat rice, chicken, and salad."
+     ],
+     [
+      "No comas mucha comida chatarra.",
+      "Do not eat a lot of junk food."
+     ],
+     [
+      "Cocina en casa más veces.",
+      "Cook at home more often."
+     ],
+     [
+      "Toma tu medicina a tiempo.",
+      "Take your medicine on time."
+     ],
+     [
+      "Debes comer despacio y sin prisa.",
+      "You should eat slowly and without rushing."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué debo comer para estar sano?",
+      "stage": "Food advice."
+     },
+     {
+      "who": "y",
+      "es": "Debes comer verduras todos los días."
+     },
+     {
+      "who": "p",
+      "es": "¿Como frutas?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Come frutas en el desayuno."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué como en el almuerzo?"
+     },
+     {
+      "who": "y",
+      "es": "Tienes que comer arroz, pollo y ensalada."
+     },
+     {
+      "who": "p",
+      "es": "¿Como comida chatarra?"
+     },
+     {
+      "who": "y",
+      "es": "No. No comas mucha comida chatarra."
+     },
+     {
+      "who": "p",
+      "es": "¿Cocino en casa?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Cocina en casa más veces."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you should eat vegetables every day.",
+      "Answer in Spanish. Use Debes comer verduras todos los días."
+     ],
+     [
+      "Say eat fruit at breakfast.",
+      "Answer in Spanish. Use Come frutas en el desayuno."
+     ],
+     [
+      "Say you have to eat rice, chicken, and salad.",
+      "Answer in Spanish. Use Tienes que comer arroz, pollo y ensalada."
+     ],
+     [
+      "Say do not eat a lot of junk food.",
+      "Answer in Spanish. Use No comas mucha comida chatarra."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "Entrena con cuidado",
+    "phrases": [
+     [
+      "Debes hacer ejercicio tres veces por semana.",
+      "You should exercise three times a week."
+     ],
+     [
+      "Calienta antes de correr.",
+      "Warm up before running."
+     ],
+     [
+      "Estira después del entrenamiento.",
+      "Stretch after training."
+     ],
+     [
+      "Tienes que escuchar a tu cuerpo.",
+      "You have to listen to your body."
+     ],
+     [
+      "No entrenes si tienes dolor.",
+      "Do not train if you have pain."
+     ],
+     [
+      "Habla con tu entrenador si estás enfermo.",
+      "Talk with your coach if you are sick."
+     ],
+     [
+      "Debes descansar un día cada semana.",
+      "You should rest one day each week."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Quiero entrenar más. ¿Qué me aconsejas?",
+      "stage": "Training advice."
+     },
+     {
+      "who": "y",
+      "es": "Debes hacer ejercicio tres veces por semana."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hago antes de correr?"
+     },
+     {
+      "who": "y",
+      "es": "Calienta antes de correr."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hago después del entrenamiento?"
+     },
+     {
+      "who": "y",
+      "es": "Estira después del entrenamiento."
+     },
+     {
+      "who": "p",
+      "es": "¿Entreno si tengo dolor?"
+     },
+     {
+      "who": "y",
+      "es": "No. No entrenes si tienes dolor."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hago si estoy enfermo?"
+     },
+     {
+      "who": "y",
+      "es": "Habla con tu entrenador si estás enfermo."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you should exercise three times a week.",
+      "Answer in Spanish. Use Debes hacer ejercicio tres veces por semana."
+     ],
+     [
+      "Say warm up before running.",
+      "Answer in Spanish. Use Calienta antes de correr."
+     ],
+     [
+      "Say stretch after training.",
+      "Answer in Spanish. Use Estira después del entrenamiento."
+     ],
+     [
+      "Say do not train if you have pain.",
+      "Answer in Spanish. Use No entrenes si tienes dolor."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Un buen consejo",
+    "phrases": [
+     [
+      "Mi consejo es simple: duerme, come bien y entrena.",
+      "My advice is simple: sleep, eat well, and train."
+     ],
+     [
+      "Debes tomar agua y comer frutas.",
+      "You should drink water and eat fruit."
+     ],
+     [
+      "No te preocupes tanto. Descansa.",
+      "Do not worry so much. Rest."
+     ],
+     [
+      "Repite, por favor.",
+      "Repeat, please."
+     ],
+     [
+      "Más despacio, por favor.",
+      "More slowly, please."
+     ],
+     [
+      "Me llamo {name} y cuido mi salud.",
+      "My name is {name} and I take care of my health."
+     ],
+     [
+      "Tienes que dormir ocho horas.",
+      "You have to sleep eight hours."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Dame un buen consejo de salud.",
+      "stage": "Giving full health advice."
+     },
+     {
+      "who": "y",
+      "es": "Mi consejo es simple: duerme, come bien y entrena."
+     },
+     {
+      "who": "p",
+      "es": "¿Puedes repetir?",
+      "stage": "The partner did not hear."
+     },
+     {
+      "who": "y",
+      "es": "Repite, por favor. Debes tomar agua y comer frutas."
+     },
+     {
+      "who": "p",
+      "es": "Más despacio, por favor."
+     },
+     {
+      "who": "y",
+      "es": "Más despacio, por favor. Tienes que dormir ocho horas."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hago si estoy cansado?"
+     },
+     {
+      "who": "y",
+      "es": "Descansa cuando estás cansado."
+     },
+     {
+      "who": "p",
+      "es": "¿Me preocupo mucho?"
+     },
+     {
+      "who": "y",
+      "es": "No te preocupes tanto. Descansa."
+     }
+    ],
+    "prompts": [
+     [
+      "Give your simple health advice in one sentence.",
+      "Answer in Spanish. Use Mi consejo es simple: duerme, come bien y entrena."
+     ],
+     [
+      "Say you should drink water and eat fruit.",
+      "Answer in Spanish. Use Debes tomar agua y comer frutas."
+     ],
+     [
+      "Say do not worry so much, rest.",
+      "Answer in Spanish. Use No te preocupes tanto. Descansa."
+     ],
+     [
+      "Say you have to sleep eight hours.",
+      "Answer in Spanish. Use Tienes que dormir ocho horas."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "How many hours should I sleep?",
+     "groups": [
+      {
+       "label": "debes dormir ocho horas",
+       "tokens": [
+        "debes",
+        "dormir",
+        "ocho",
+        "horas"
+       ]
+      }
+     ],
+     "model": "Debes dormir ocho horas cada noche."
+    },
+    {
+     "en": "What do I have to drink?",
+     "groups": [
+      {
+       "label": "tienes que beber agua",
+       "tokens": [
+        "tienes",
+        "que",
+        "beber",
+        "agua"
+       ]
+      }
+     ],
+     "model": "Tienes que beber mucha agua."
+    },
+    {
+     "en": "What should I eat every day?",
+     "groups": [
+      {
+       "label": "debes comer verduras",
+       "tokens": [
+        "debes",
+        "comer",
+        "verduras"
+       ]
+      }
+     ],
+     "model": "Debes comer verduras todos los días."
+    },
+    {
+     "en": "How often should I exercise?",
+     "groups": [
+      {
+       "label": "debes hacer ejercicio tres veces",
+       "tokens": [
+        "debes",
+        "hacer",
+        "ejercicio",
+        "tres",
+        "veces"
+       ]
+      }
+     ],
+     "model": "Debes hacer ejercicio tres veces por semana."
+    },
+    {
+     "en": "What do I do before running?",
+     "groups": [
+      {
+       "label": "calienta antes de correr",
+       "tokens": [
+        "calienta",
+        "antes",
+        "de",
+        "correr"
+       ]
+      }
+     ],
+     "model": "Calienta antes de correr."
+    }
+   ],
+   "surprise": [
+    "How many hours should I sleep?",
+    "What do I have to drink every day?",
+    "What should I eat every day?",
+    "How often should I exercise?",
+    "What do I do before running?",
+    "What do I do after training?",
+    "Should I train if I have pain?",
+    "Give me your best health advice."
+   ],
+   "part1": "Record a roleplay: a friend feels tired and asks for advice. Give advice about sleep, food, water, and training.",
+   "check": null
+  }
+ },
+ {
+  "week": 19,
+  "mission": "Mis planes y sueños",
+  "title": "Mis planes y sueños",
+  "canDo": "Talk about plans after graduation and dream job.",
+  "core": "Simple future, professions, goals language",
+  "lessons": {
+   "l1": {
+    "title": "Después de graduarme",
+    "phrases": [
+     [
+      "Después de graduarme, estudiaré en la universidad.",
+      "After I graduate, I will study at the university."
+     ],
+     [
+      "Estudiaré medicina y seré médico.",
+      "I will study medicine and I will be a doctor."
+     ],
+     [
+      "Trabajaré en un hospital en mi ciudad.",
+      "I will work in a hospital in my city."
+     ],
+     [
+      "Viviré cerca de mi familia.",
+      "I will live near my family."
+     ],
+     [
+      "Viajaré a otros países para aprender.",
+      "I will travel to other countries to learn."
+     ],
+     [
+      "Mi sueño es ayudar a muchas personas.",
+      "My dream is to help many people."
+     ],
+     [
+      "Seré un buen médico.",
+      "I will be a good doctor."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué harás después de graduarte?",
+      "stage": "Talking about after graduation."
+     },
+     {
+      "who": "y",
+      "es": "Después de graduarme, estudiaré en la universidad."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué estudiarás?"
+     },
+     {
+      "who": "y",
+      "es": "Estudiaré medicina y seré médico."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde trabajarás?"
+     },
+     {
+      "who": "y",
+      "es": "Trabajaré en un hospital en mi ciudad."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde vivirás?"
+     },
+     {
+      "who": "y",
+      "es": "Viviré cerca de mi familia."
+     },
+     {
+      "who": "p",
+      "es": "¿Cuál es tu sueño?"
+     },
+     {
+      "who": "y",
+      "es": "Mi sueño es ayudar a muchas personas."
+     }
+    ],
+    "prompts": [
+     [
+      "Say after you graduate you will study at the university.",
+      "Answer in Spanish. Use Después de graduarme, estudiaré en la universidad."
+     ],
+     [
+      "Say you will study medicine and be a doctor.",
+      "Answer in Spanish. Use Estudiaré medicina y seré médico."
+     ],
+     [
+      "Say you will work in a hospital in your city.",
+      "Answer in Spanish. Use Trabajaré en un hospital en mi ciudad."
+     ],
+     [
+      "Say your dream is to help many people.",
+      "Answer in Spanish. Use Mi sueño es ayudar a muchas personas."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "Profesiones y sueños",
+    "phrases": [
+     [
+      "Quiero ser maestro y enseñaré a los niños.",
+      "I want to be a teacher and I will teach children."
+     ],
+     [
+      "Seré entrenador de baloncesto.",
+      "I will be a basketball coach."
+     ],
+     [
+      "Trabajaré con jóvenes todos los días.",
+      "I will work with young people every day."
+     ],
+     [
+      "Seré ingeniero y construiré casas.",
+      "I will be an engineer and I will build houses."
+     ],
+     [
+      "Seré artista y pintaré cuadros bonitos.",
+      "I will be an artist and I will paint beautiful pictures."
+     ],
+     [
+      "Mi meta es estudiar mucho y trabajar con alegría.",
+      "My goal is to study hard and work with joy."
+     ],
+     [
+      "Tendré mi propio negocio un día.",
+      "I will have my own business one day."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué profesión quieres?",
+      "stage": "Dream jobs."
+     },
+     {
+      "who": "y",
+      "es": "Quiero ser maestro y enseñaré a los niños."
+     },
+     {
+      "who": "p",
+      "es": "¿Serás entrenador también?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Seré entrenador de baloncesto."
+     },
+     {
+      "who": "p",
+      "es": "¿Con quién trabajarás?"
+     },
+     {
+      "who": "y",
+      "es": "Trabajaré con jóvenes todos los días."
+     },
+     {
+      "who": "p",
+      "es": "¿Tendrás tu propio negocio?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Tendré mi propio negocio un día."
+     },
+     {
+      "who": "p",
+      "es": "¿Cuál es tu meta?"
+     },
+     {
+      "who": "y",
+      "es": "Mi meta es estudiar mucho y trabajar con alegría."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you want to be a teacher and will teach children.",
+      "Answer in Spanish. Use Quiero ser maestro y enseñaré a los niños."
+     ],
+     [
+      "Say you will be a basketball coach.",
+      "Answer in Spanish. Use Seré entrenador de baloncesto."
+     ],
+     [
+      "Say you will work with young people every day.",
+      "Answer in Spanish. Use Trabajaré con jóvenes todos los días."
+     ],
+     [
+      "Say you will have your own business one day.",
+      "Answer in Spanish. Use Tendré mi propio negocio un día."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "Mis planes para el año",
+    "phrases": [
+     [
+      "El año próximo, aprenderé a tocar la guitarra.",
+      "Next year, I will learn to play the guitar."
+     ],
+     [
+      "Practicaré español todos los días.",
+      "I will practice Spanish every day."
+     ],
+     [
+      "Leeré muchos libros en español.",
+      "I will read many books in Spanish."
+     ],
+     [
+      "Jugaré al baloncesto con mi equipo.",
+      "I will play basketball with my team."
+     ],
+     [
+      "Ahorraré dinero para mi viaje.",
+      "I will save money for my trip."
+     ],
+     [
+      "Hablaré español con mis amigos.",
+      "I will speak Spanish with my friends."
+     ],
+     [
+      "El año próximo será un buen año.",
+      "Next year will be a good year."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué harás el año próximo?",
+      "stage": "Plans for next year."
+     },
+     {
+      "who": "y",
+      "es": "El año próximo, aprenderé a tocar la guitarra."
+     },
+     {
+      "who": "p",
+      "es": "¿Practicarás español?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Practicaré español todos los días."
+     },
+     {
+      "who": "p",
+      "es": "¿Leerás libros en español?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Leeré muchos libros en español."
+     },
+     {
+      "who": "p",
+      "es": "¿Ahorrarás dinero?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Ahorraré dinero para mi viaje."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo será el año próximo?"
+     },
+     {
+      "who": "y",
+      "es": "El año próximo será un buen año."
+     }
+    ],
+    "prompts": [
+     [
+      "Say next year you will learn to play the guitar.",
+      "Answer in Spanish. Use El año próximo, aprenderé a tocar la guitarra."
+     ],
+     [
+      "Say you will practice Spanish every day.",
+      "Answer in Spanish. Use Practicaré español todos los días."
+     ],
+     [
+      "Say you will read many books in Spanish.",
+      "Answer in Spanish. Use Leeré muchos libros en español."
+     ],
+     [
+      "Say you will save money for your trip.",
+      "Answer in Spanish. Use Ahorraré dinero para mi viaje."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Mi futuro",
+    "phrases": [
+     [
+      "Mi futuro será bonito y lleno de trabajo.",
+      "My future will be beautiful and full of work."
+     ],
+     [
+      "Estudiaré, trabajaré y ayudaré a mi familia.",
+      "I will study, I will work, and I will help my family."
+     ],
+     [
+      "Viajaré, aprenderé y conoceré nuevas personas.",
+      "I will travel, I will learn, and I will meet new people."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "¿Cómo se dice dream en español?",
+      "How do you say dream in Spanish?"
+     ],
+     [
+      "Me llamo {name} y mi sueño es ser maestro.",
+      "My name is {name} and my dream is to be a teacher."
+     ],
+     [
+      "Seré feliz y trabajaré con alegría.",
+      "I will be happy and I will work with joy."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Cuéntame de tu futuro.",
+      "stage": "Sharing future plans."
+     },
+     {
+      "who": "y",
+      "es": "Mi futuro será bonito y lleno de trabajo."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué harás?"
+     },
+     {
+      "who": "y",
+      "es": "Estudiaré, trabajaré y ayudaré a mi familia."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo se dice dream en español?",
+      "stage": "The partner needs a word."
+     },
+     {
+      "who": "y",
+      "es": "Se dice sueño."
+     },
+     {
+      "who": "p",
+      "es": "¿Cuál es tu sueño?"
+     },
+     {
+      "who": "y",
+      "es": "Me llamo {name} y mi sueño es ser maestro."
+     },
+     {
+      "who": "p",
+      "es": "No entiendo. ¿Viajarás?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Viajaré, aprenderé y conoceré nuevas personas."
+     },
+     {
+      "who": "p",
+      "es": "¡Qué buen futuro!"
+     }
+    ],
+    "prompts": [
+     [
+      "Say your future will be beautiful and full of work.",
+      "Answer in Spanish. Use Mi futuro será bonito y lleno de trabajo."
+     ],
+     [
+      "Say you will study, work, and help your family.",
+      "Answer in Spanish. Use Estudiaré, trabajaré y ayudaré a mi familia."
+     ],
+     [
+      "Say you will travel, learn, and meet new people.",
+      "Answer in Spanish. Use Viajaré, aprenderé y conoceré nuevas personas."
+     ],
+     [
+      "Say your dream is to be a teacher.",
+      "Answer in Spanish. Use Me llamo {name} y mi sueño es ser maestro."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "What will you do after you graduate?",
+     "groups": [
+      {
+       "label": "después de graduarme estudiaré",
+       "tokens": [
+        "despues",
+        "de",
+        "graduarme",
+        "estudiare"
+       ]
+      }
+     ],
+     "model": "Después de graduarme, estudiaré en la universidad."
+    },
+    {
+     "en": "What will you study?",
+     "groups": [
+      {
+       "label": "estudiaré medicina",
+       "tokens": [
+        "estudiare",
+        "medicina"
+       ]
+      }
+     ],
+     "model": "Estudiaré medicina y seré médico."
+    },
+    {
+     "en": "Where will you work?",
+     "groups": [
+      {
+       "label": "trabajaré en un hospital",
+       "tokens": [
+        "trabajare",
+        "en",
+        "un",
+        "hospital"
+       ]
+      }
+     ],
+     "model": "Trabajaré en un hospital en mi ciudad."
+    },
+    {
+     "en": "What is your dream?",
+     "groups": [
+      {
+       "label": "mi sueño es ayudar",
+       "tokens": [
+        "mi",
+        "sueno",
+        "es",
+        "ayudar"
+       ]
+      }
+     ],
+     "model": "Mi sueño es ayudar a muchas personas."
+    },
+    {
+     "en": "What will you do next year?",
+     "groups": [
+      {
+       "label": "el año próximo aprenderé",
+       "tokens": [
+        "el",
+        "ano",
+        "proximo",
+        "aprendere"
+       ]
+      }
+     ],
+     "model": "El año próximo, aprenderé a tocar la guitarra."
+    }
+   ],
+   "surprise": [
+    "What will you do after you graduate?",
+    "What will you study?",
+    "Where will you work?",
+    "Where will you live?",
+    "What is your dream job?",
+    "What is your goal?",
+    "What will you do next year?",
+    "What will next year be like?"
+   ],
+   "part1": "Record a two minute talk: your plans after graduation, your dream job, and what you will do next year.",
+   "check": null
+  }
+ },
+ {
+  "week": 20,
+  "mission": "Si pudiera...",
+  "title": "Si pudiera...",
+  "canDo": "Make polite requests and say what I would do with a free month.",
+  "core": "Conditional (me gustaría, podría), polite requests",
+  "lessons": {
+   "l1": {
+    "title": "Me gustaría...",
+    "phrases": [
+     [
+      "Me gustaría viajar a España.",
+      "I would like to travel to Spain."
+     ],
+     [
+      "Me gustaría aprender a cocinar bien.",
+      "I would like to learn to cook well."
+     ],
+     [
+      "Me gustaría tener una casa cerca del mar.",
+      "I would like to have a house near the sea."
+     ],
+     [
+      "Me gustaría estudiar música.",
+      "I would like to study music."
+     ],
+     [
+      "Me gustaría hablar español todos los días.",
+      "I would like to speak Spanish every day."
+     ],
+     [
+      "Me gustaría ser entrenador un día.",
+      "I would like to be a coach one day."
+     ],
+     [
+      "¿Te gustaría ir al cine conmigo?",
+      "Would you like to go to the movies with me?"
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué te gustaría hacer?",
+      "stage": "Talking about wishes."
+     },
+     {
+      "who": "y",
+      "es": "Me gustaría viajar a España."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué más te gustaría?"
+     },
+     {
+      "who": "y",
+      "es": "Me gustaría aprender a cocinar bien."
+     },
+     {
+      "who": "p",
+      "es": "¿Te gustaría tener una casa cerca del mar?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Me gustaría tener una casa cerca del mar."
+     },
+     {
+      "who": "p",
+      "es": "¿Te gustaría estudiar música?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Me gustaría estudiar música."
+     },
+     {
+      "who": "p",
+      "es": "¿Te gustaría ir al cine conmigo?"
+     },
+     {
+      "who": "y",
+      "es": "Sí, me gustaría mucho."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you would like to travel to Spain.",
+      "Answer in Spanish. Use Me gustaría viajar a España."
+     ],
+     [
+      "Say you would like to learn to cook well.",
+      "Answer in Spanish. Use Me gustaría aprender a cocinar bien."
+     ],
+     [
+      "Say you would like to have a house near the sea.",
+      "Answer in Spanish. Use Me gustaría tener una casa cerca del mar."
+     ],
+     [
+      "Say you would like to study music.",
+      "Answer in Spanish. Use Me gustaría estudiar música."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "¿Podría ayudarme?",
+    "phrases": [
+     [
+      "¿Podría ayudarme, por favor?",
+      "Could you help me, please?"
+     ],
+     [
+      "¿Podría hablar más despacio, por favor?",
+      "Could you speak more slowly, please?"
+     ],
+     [
+      "¿Podría decirme la hora, por favor?",
+      "Could you tell me the time, please?"
+     ],
+     [
+      "¿Podría prestarme su libro, por favor?",
+      "Could you lend me your book, please?"
+     ],
+     [
+      "¿Podrías venir a mi casa mañana?",
+      "Could you come to my house tomorrow?"
+     ],
+     [
+      "Claro que sí, con mucho gusto.",
+      "Of course, with pleasure."
+     ],
+     [
+      "Lo siento, no puedo ahora.",
+      "I am sorry, I cannot now."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Necesitas ayuda?",
+      "stage": "Polite requests."
+     },
+     {
+      "who": "y",
+      "es": "Sí. ¿Podría ayudarme, por favor?"
+     },
+     {
+      "who": "p",
+      "es": "Claro que sí, con mucho gusto."
+     },
+     {
+      "who": "y",
+      "es": "¿Podría hablar más despacio, por favor?"
+     },
+     {
+      "who": "p",
+      "es": "Claro. ¿Qué más necesitas?"
+     },
+     {
+      "who": "y",
+      "es": "¿Podría decirme la hora, por favor?"
+     },
+     {
+      "who": "p",
+      "es": "Son las tres. ¿Necesitas mi libro?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. ¿Podría prestarme su libro, por favor?"
+     },
+     {
+      "who": "p",
+      "es": "Claro que sí."
+     }
+    ],
+    "prompts": [
+     [
+      "Ask politely if someone could help you.",
+      "Answer in Spanish. Use ¿Podría ayudarme, por favor?"
+     ],
+     [
+      "Ask politely if someone could speak more slowly.",
+      "Answer in Spanish. Use ¿Podría hablar más despacio, por favor?"
+     ],
+     [
+      "Ask politely if someone could tell you the time.",
+      "Answer in Spanish. Use ¿Podría decirme la hora, por favor?"
+     ],
+     [
+      "Ask politely if someone could lend you their book.",
+      "Answer in Spanish. Use ¿Podría prestarme su libro, por favor?"
+     ]
+    ]
+   },
+   "l3": {
+    "title": "Si pudiera, yo...",
+    "phrases": [
+     [
+      "Si pudiera, viajaría por todo el mundo.",
+      "If I could, I would travel all over the world."
+     ],
+     [
+      "Si pudiera, viviría cerca de la playa.",
+      "If I could, I would live near the beach."
+     ],
+     [
+      "Si pudiera, estudiaría medicina.",
+      "If I could, I would study medicine."
+     ],
+     [
+      "Si pudiera, compraría una casa grande.",
+      "If I could, I would buy a big house."
+     ],
+     [
+      "Si tuviera un mes libre, descansaría y leería mucho.",
+      "If I had a free month, I would rest and read a lot."
+     ],
+     [
+      "Si tuviera un mes libre, visitaría a mi familia.",
+      "If I had a free month, I would visit my family."
+     ],
+     [
+      "Sería muy feliz con un mes libre.",
+      "I would be very happy with a free month."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Si pudieras hacer lo que sea, ¿qué harías?",
+      "stage": "Imagining a free month."
+     },
+     {
+      "who": "y",
+      "es": "Si pudiera, viajaría por todo el mundo."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde vivirías?"
+     },
+     {
+      "who": "y",
+      "es": "Si pudiera, viviría cerca de la playa."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué harías con un mes libre?"
+     },
+     {
+      "who": "y",
+      "es": "Si tuviera un mes libre, descansaría y leería mucho."
+     },
+     {
+      "who": "p",
+      "es": "¿Visitarías a tu familia?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Si tuviera un mes libre, visitaría a mi familia."
+     },
+     {
+      "who": "p",
+      "es": "¿Serías feliz?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Sería muy feliz con un mes libre."
+     }
+    ],
+    "prompts": [
+     [
+      "Say if you could you would travel all over the world.",
+      "Answer in Spanish. Use Si pudiera, viajaría por todo el mundo."
+     ],
+     [
+      "Say if you could you would live near the beach.",
+      "Answer in Spanish. Use Si pudiera, viviría cerca de la playa."
+     ],
+     [
+      "Say if you had a free month you would rest and read a lot.",
+      "Answer in Spanish. Use Si tuviera un mes libre, descansaría y leería mucho."
+     ],
+     [
+      "Say if you had a free month you would visit your family.",
+      "Answer in Spanish. Use Si tuviera un mes libre, visitaría a mi familia."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Pide con cortesía",
+    "phrases": [
+     [
+      "¿Me podría dar un vaso de agua, por favor?",
+      "Could you give me a glass of water, please?"
+     ],
+     [
+      "¿Podrías pasarme la sal, por favor?",
+      "Could you pass me the salt, please?"
+     ],
+     [
+      "Me gustaría pedir una mesa para dos, por favor.",
+      "I would like to ask for a table for two, please."
+     ],
+     [
+      "Repite, por favor.",
+      "Repeat, please."
+     ],
+     [
+      "Más despacio, por favor.",
+      "More slowly, please."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "Sería un placer ayudarte.",
+      "It would be a pleasure to help you."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Estoy en un restaurante. ¿Qué pides?",
+      "stage": "Polite requests at a restaurant."
+     },
+     {
+      "who": "y",
+      "es": "Me gustaría pedir una mesa para dos, por favor."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué más pides?"
+     },
+     {
+      "who": "y",
+      "es": "¿Me podría dar un vaso de agua, por favor?"
+     },
+     {
+      "who": "p",
+      "es": "¿Puedes repetir?",
+      "stage": "The partner did not hear."
+     },
+     {
+      "who": "y",
+      "es": "Repite, por favor. ¿Podrías pasarme la sal, por favor?"
+     },
+     {
+      "who": "p",
+      "es": "Más despacio, por favor."
+     },
+     {
+      "who": "y",
+      "es": "Más despacio, por favor. Me gustaría viajar a España."
+     },
+     {
+      "who": "p",
+      "es": "No entiendo. ¿Te gustaría viajar?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Me gustaría viajar a España."
+     }
+    ],
+    "prompts": [
+     [
+      "Ask politely for a table for two.",
+      "Answer in Spanish. Use Me gustaría pedir una mesa para dos, por favor."
+     ],
+     [
+      "Ask politely for a glass of water.",
+      "Answer in Spanish. Use ¿Me podría dar un vaso de agua, por favor?"
+     ],
+     [
+      "Ask politely for someone to pass you the salt.",
+      "Answer in Spanish. Use ¿Podrías pasarme la sal, por favor?"
+     ],
+     [
+      "Say repeat, please.",
+      "Answer in Spanish. Use Repite, por favor."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "What would you like to do?",
+     "groups": [
+      {
+       "label": "me gustaría viajar",
+       "tokens": [
+        "me",
+        "gustaria",
+        "viajar"
+       ]
+      }
+     ],
+     "model": "Me gustaría viajar a España."
+    },
+    {
+     "en": "Ask politely for help.",
+     "groups": [
+      {
+       "label": "podría ayudarme",
+       "tokens": [
+        "podria",
+        "ayudarme"
+       ]
+      }
+     ],
+     "model": "¿Podría ayudarme, por favor?"
+    },
+    {
+     "en": "What would you do if you could?",
+     "groups": [
+      {
+       "label": "si pudiera viajaría",
+       "tokens": [
+        "si",
+        "pudiera",
+        "viajaria"
+       ]
+      }
+     ],
+     "model": "Si pudiera, viajaría por todo el mundo."
+    },
+    {
+     "en": "What would you do with a free month?",
+     "groups": [
+      {
+       "label": "si tuviera un mes libre descansaría",
+       "tokens": [
+        "si",
+        "tuviera",
+        "un",
+        "mes",
+        "libre",
+        "descansaria"
+       ]
+      }
+     ],
+     "model": "Si tuviera un mes libre, descansaría y leería mucho."
+    },
+    {
+     "en": "Ask politely for a table for two.",
+     "groups": [
+      {
+       "label": "me gustaría pedir una mesa",
+       "tokens": [
+        "me",
+        "gustaria",
+        "pedir",
+        "una",
+        "mesa"
+       ]
+      }
+     ],
+     "model": "Me gustaría pedir una mesa para dos, por favor."
+    }
+   ],
+   "surprise": [
+    "What would you like to do?",
+    "What would you like to learn?",
+    "Could you help me, please?",
+    "Could you speak more slowly, please?",
+    "What would you do if you could?",
+    "Where would you live if you could?",
+    "What would you do with a free month?",
+    "Ask me politely for a glass of water."
+   ],
+   "part1": "Record a two minute talk: what you would do with a free month, and three polite requests you would make.",
+   "check": null
+  }
+ },
+ {
+  "week": 21,
+  "mission": "Noticias e historias",
+  "title": "Noticias e historias",
+  "canDo": "Retell a news story or family story in my own words.",
+  "core": "Reporting verbs (dijo que, pasó), news vocabulary",
+  "lessons": {
+   "l1": {
+    "title": "Dijo que...",
+    "phrases": [
+     [
+      "Mi mamá dijo que viene mañana.",
+      "My mom said that she is coming tomorrow."
+     ],
+     [
+      "Mi papá dijo que el partido fue muy bueno.",
+      "My dad said that the game was very good."
+     ],
+     [
+      "Mi abuela dijo que hacía frío anoche.",
+      "My grandmother said that it was cold last night."
+     ],
+     [
+      "El maestro dijo que la tarea es para el viernes.",
+      "The teacher said that the homework is for Friday."
+     ],
+     [
+      "Mi amigo dijo que le gusta el baloncesto.",
+      "My friend said that he likes basketball."
+     ],
+     [
+      "Dijo que sí, con mucho gusto.",
+      "He said yes, with pleasure."
+     ],
+     [
+      "¿Qué dijo tu mamá?",
+      "What did your mom say?"
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué dijo tu mamá?",
+      "stage": "Reporting what someone said."
+     },
+     {
+      "who": "y",
+      "es": "Mi mamá dijo que viene mañana."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué dijo tu papá?"
+     },
+     {
+      "who": "y",
+      "es": "Mi papá dijo que el partido fue muy bueno."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué dijo tu abuela?"
+     },
+     {
+      "who": "y",
+      "es": "Mi abuela dijo que hacía frío anoche."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué dijo tu maestro?"
+     },
+     {
+      "who": "y",
+      "es": "El maestro dijo que la tarea es para el viernes."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué dijo tu amigo?"
+     },
+     {
+      "who": "y",
+      "es": "Mi amigo dijo que le gusta el baloncesto."
+     }
+    ],
+    "prompts": [
+     [
+      "Say your mom said she is coming tomorrow.",
+      "Answer in Spanish. Use Mi mamá dijo que viene mañana."
+     ],
+     [
+      "Say your dad said the game was very good.",
+      "Answer in Spanish. Use Mi papá dijo que el partido fue muy bueno."
+     ],
+     [
+      "Say your grandmother said it was cold last night.",
+      "Answer in Spanish. Use Mi abuela dijo que hacía frío anoche."
+     ],
+     [
+      "Say the teacher said the homework is for Friday.",
+      "Answer in Spanish. Use El maestro dijo que la tarea es para el viernes."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "Me contó que...",
+    "phrases": [
+     [
+      "Mi abuelo me contó que era pescador.",
+      "My grandfather told me that he was a fisherman."
+     ],
+     [
+      "Me contó que vivía cerca del mar.",
+      "He told me that he lived near the sea."
+     ],
+     [
+      "Me contó una historia muy divertida.",
+      "He told me a very funny story."
+     ],
+     [
+      "Escuché en las noticias que llovió mucho.",
+      "I heard on the news that it rained a lot."
+     ],
+     [
+      "Leí en el periódico que ganó nuestro equipo.",
+      "I read in the newspaper that our team won."
+     ],
+     [
+      "Según mi mamá, la fiesta fue bonita.",
+      "According to my mom, the party was pretty."
+     ],
+     [
+      "Me contó que viajó a muchos países.",
+      "He told me that he traveled to many countries."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué te contó tu abuelo?",
+      "stage": "Retelling a family story."
+     },
+     {
+      "who": "y",
+      "es": "Mi abuelo me contó que era pescador."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde vivía?"
+     },
+     {
+      "who": "y",
+      "es": "Me contó que vivía cerca del mar."
+     },
+     {
+      "who": "p",
+      "es": "¿Te contó una historia?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Me contó una historia muy divertida."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué escuchaste en las noticias?"
+     },
+     {
+      "who": "y",
+      "es": "Escuché en las noticias que llovió mucho."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué leíste en el periódico?"
+     },
+     {
+      "who": "y",
+      "es": "Leí en el periódico que ganó nuestro equipo."
+     }
+    ],
+    "prompts": [
+     [
+      "Say your grandfather told you he was a fisherman.",
+      "Answer in Spanish. Use Mi abuelo me contó que era pescador."
+     ],
+     [
+      "Say he told you he lived near the sea.",
+      "Answer in Spanish. Use Me contó que vivía cerca del mar."
+     ],
+     [
+      "Say he told you a very funny story.",
+      "Answer in Spanish. Use Me contó una historia muy divertida."
+     ],
+     [
+      "Say you heard on the news that it rained a lot.",
+      "Answer in Spanish. Use Escuché en las noticias que llovió mucho."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "Pasó que...",
+    "phrases": [
+     [
+      "Pasó que el tren llegó tarde.",
+      "It happened that the train arrived late."
+     ],
+     [
+      "Pasó que llovió y no jugamos.",
+      "It happened that it rained and we did not play."
+     ],
+     [
+      "Pasó algo increíble en la escuela.",
+      "Something amazing happened at school."
+     ],
+     [
+      "La noticia dice que el museo abre mañana.",
+      "The news says that the museum opens tomorrow."
+     ],
+     [
+      "Escuché que hay un concierto el sábado.",
+      "I heard that there is a concert on Saturday."
+     ],
+     [
+      "Mi hermana me contó que ganó un premio.",
+      "My sister told me that she won a prize."
+     ],
+     [
+      "En resumen, fue un día especial.",
+      "In short, it was a special day."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué pasó ayer?",
+      "stage": "Retelling news."
+     },
+     {
+      "who": "y",
+      "es": "Pasó que el tren llegó tarde."
+     },
+     {
+      "who": "p",
+      "es": "¿Jugaron al fútbol?"
+     },
+     {
+      "who": "y",
+      "es": "No. Pasó que llovió y no jugamos."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué dice la noticia?"
+     },
+     {
+      "who": "y",
+      "es": "La noticia dice que el museo abre mañana."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué escuchaste del concierto?"
+     },
+     {
+      "who": "y",
+      "es": "Escuché que hay un concierto el sábado."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué te contó tu hermana?"
+     },
+     {
+      "who": "y",
+      "es": "Mi hermana me contó que ganó un premio."
+     }
+    ],
+    "prompts": [
+     [
+      "Say it happened that the train arrived late.",
+      "Answer in Spanish. Use Pasó que el tren llegó tarde."
+     ],
+     [
+      "Say it happened that it rained and you did not play.",
+      "Answer in Spanish. Use Pasó que llovió y no jugamos."
+     ],
+     [
+      "Say the news says the museum opens tomorrow.",
+      "Answer in Spanish. Use La noticia dice que el museo abre mañana."
+     ],
+     [
+      "Say you heard there is a concert on Saturday.",
+      "Answer in Spanish. Use Escuché que hay un concierto el sábado."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Te cuento la historia",
+    "phrases": [
+     [
+      "Te cuento una historia de mi familia.",
+      "I will tell you a story about my family."
+     ],
+     [
+      "Primero, mi abuelo vivía en un pueblo pequeño.",
+      "First, my grandfather lived in a small town."
+     ],
+     [
+      "Después, viajó a la ciudad para trabajar.",
+      "Then, he traveled to the city to work."
+     ],
+     [
+      "Al final, tenía una familia grande y feliz.",
+      "At the end, he had a big and happy family."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "¿Cómo se dice newspaper en español?",
+      "How do you say newspaper in Spanish?"
+     ],
+     [
+      "Me llamo {name} y me gusta contar historias.",
+      "My name is {name} and I like to tell stories."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Cuéntame una historia de tu familia.",
+      "stage": "Retelling a family story in your own words."
+     },
+     {
+      "who": "y",
+      "es": "Te cuento una historia de mi familia."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo empezó?"
+     },
+     {
+      "who": "y",
+      "es": "Primero, mi abuelo vivía en un pueblo pequeño."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hizo después?"
+     },
+     {
+      "who": "y",
+      "es": "Después, viajó a la ciudad para trabajar."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo se dice newspaper en español?",
+      "stage": "The partner needs a word."
+     },
+     {
+      "who": "y",
+      "es": "Se dice periódico."
+     },
+     {
+      "who": "p",
+      "es": "Gracias. ¿Cómo terminó la historia?"
+     },
+     {
+      "who": "y",
+      "es": "Al final, tenía una familia grande y feliz."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you will tell a story about your family.",
+      "Answer in Spanish. Use Te cuento una historia de mi familia."
+     ],
+     [
+      "Say first your grandfather lived in a small town.",
+      "Answer in Spanish. Use Primero, mi abuelo vivía en un pueblo pequeño."
+     ],
+     [
+      "Say then he traveled to the city to work.",
+      "Answer in Spanish. Use Después, viajó a la ciudad para trabajar."
+     ],
+     [
+      "Say at the end he had a big and happy family.",
+      "Answer in Spanish. Use Al final, tenía una familia grande y feliz."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "What did your mom say?",
+     "groups": [
+      {
+       "label": "mi mamá dijo que viene",
+       "tokens": [
+        "mi",
+        "mama",
+        "dijo",
+        "que",
+        "viene"
+       ]
+      }
+     ],
+     "model": "Mi mamá dijo que viene mañana."
+    },
+    {
+     "en": "What did your grandfather tell you?",
+     "groups": [
+      {
+       "label": "mi abuelo me contó que era pescador",
+       "tokens": [
+        "mi",
+        "abuelo",
+        "me",
+        "conto",
+        "que",
+        "era",
+        "pescador"
+       ]
+      }
+     ],
+     "model": "Mi abuelo me contó que era pescador."
+    },
+    {
+     "en": "What did you hear on the news?",
+     "groups": [
+      {
+       "label": "escuché en las noticias que llovió",
+       "tokens": [
+        "escuche",
+        "en",
+        "las",
+        "noticias",
+        "que",
+        "llovio"
+       ]
+      }
+     ],
+     "model": "Escuché en las noticias que llovió mucho."
+    },
+    {
+     "en": "What happened with the train?",
+     "groups": [
+      {
+       "label": "pasó que el tren llegó tarde",
+       "tokens": [
+        "paso",
+        "que",
+        "el",
+        "tren",
+        "llego",
+        "tarde"
+       ]
+      }
+     ],
+     "model": "Pasó que el tren llegó tarde."
+    },
+    {
+     "en": "Tell a family story, first step.",
+     "groups": [
+      {
+       "label": "primero mi abuelo vivía",
+       "tokens": [
+        "primero",
+        "mi",
+        "abuelo",
+        "vivia"
+       ]
+      }
+     ],
+     "model": "Primero, mi abuelo vivía en un pueblo pequeño."
+    }
+   ],
+   "surprise": [
+    "What did your mom say?",
+    "What did your dad say about the game?",
+    "What did your grandfather tell you?",
+    "What did you hear on the news?",
+    "What did you read in the newspaper?",
+    "What happened with the train?",
+    "What did your sister tell you?",
+    "Retell a family story in your own words."
+   ],
+   "part1": "Record a two minute retelling: retell a news story or a family story in your own words, from beginning to end.",
+   "check": null
+  }
+ },
+ {
+  "week": 22,
+  "mission": "Hay un problema",
+  "title": "Hay un problema",
+  "canDo": "Handle a wrong order, a lost item, and a changed plan calmly.",
+  "core": "Complaints, apologies, problem-solving phrases",
+  "lessons": {
+   "l1": {
+    "title": "Lo siento, hay un problema",
+    "phrases": [
+     [
+      "Lo siento, hay un problema con mi pedido.",
+      "I am sorry, there is a problem with my order."
+     ],
+     [
+      "Perdón, pedí pollo y me dieron pescado.",
+      "Excuse me, I ordered chicken and they gave me fish."
+     ],
+     [
+      "No es lo que pedí.",
+      "It is not what I ordered."
+     ],
+     [
+      "¿Me puede ayudar, por favor?",
+      "Can you help me, please?"
+     ],
+     [
+      "Tranquilo, vamos a resolverlo.",
+      "Calm down, we will solve it."
+     ],
+     [
+      "No hay problema, gracias por ayudarme.",
+      "No problem, thank you for helping me."
+     ],
+     [
+      "Lo siento mucho.",
+      "I am very sorry."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Buenas tardes. ¿Todo bien con su pedido?",
+      "stage": "Wrong order at a restaurant."
+     },
+     {
+      "who": "y",
+      "es": "Lo siento, hay un problema con mi pedido."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó?"
+     },
+     {
+      "who": "y",
+      "es": "Perdón, pedí pollo y me dieron pescado."
+     },
+     {
+      "who": "p",
+      "es": "Lo siento mucho. ¿Qué quiere?"
+     },
+     {
+      "who": "y",
+      "es": "No es lo que pedí. Quiero pollo, por favor."
+     },
+     {
+      "who": "p",
+      "es": "Claro. Tranquilo, vamos a resolverlo."
+     },
+     {
+      "who": "y",
+      "es": "Gracias. ¿Me puede ayudar, por favor?"
+     },
+     {
+      "who": "p",
+      "es": "Sí, ahora mismo."
+     },
+     {
+      "who": "y",
+      "es": "No hay problema, gracias por ayudarme."
+     }
+    ],
+    "prompts": [
+     [
+      "Say sorry, there is a problem with your order.",
+      "Answer in Spanish. Use Lo siento, hay un problema con mi pedido."
+     ],
+     [
+      "Say you ordered chicken and they gave you fish.",
+      "Answer in Spanish. Use Perdón, pedí pollo y me dieron pescado."
+     ],
+     [
+      "Say it is not what you ordered.",
+      "Answer in Spanish. Use No es lo que pedí."
+     ],
+     [
+      "Say calm down, we will solve it.",
+      "Answer in Spanish. Use Tranquilo, vamos a resolverlo."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "Perdí mi maleta",
+    "phrases": [
+     [
+      "Perdí mi maleta en el aeropuerto.",
+      "I lost my suitcase at the airport."
+     ],
+     [
+      "Perdí mi teléfono en el autobús.",
+      "I lost my phone on the bus."
+     ],
+     [
+      "¿Dónde puedo buscar mi maleta?",
+      "Where can I look for my suitcase?"
+     ],
+     [
+      "Mi maleta es negra y grande.",
+      "My suitcase is black and big."
+     ],
+     [
+      "¿Me puede ayudar a buscarla, por favor?",
+      "Can you help me look for it, please?"
+     ],
+     [
+      "No se preocupe, vamos a buscarla juntos.",
+      "Do not worry, we will look for it together."
+     ],
+     [
+      "Gracias por su ayuda.",
+      "Thank you for your help."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué pasó en el aeropuerto?",
+      "stage": "Lost suitcase."
+     },
+     {
+      "who": "y",
+      "es": "Perdí mi maleta en el aeropuerto."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo es su maleta?"
+     },
+     {
+      "who": "y",
+      "es": "Mi maleta es negra y grande."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde puede buscarla?"
+     },
+     {
+      "who": "y",
+      "es": "¿Dónde puedo buscar mi maleta?"
+     },
+     {
+      "who": "p",
+      "es": "No se preocupe, vamos a buscarla juntos."
+     },
+     {
+      "who": "y",
+      "es": "¿Me puede ayudar a buscarla, por favor?"
+     },
+     {
+      "who": "p",
+      "es": "Sí, claro."
+     },
+     {
+      "who": "y",
+      "es": "Gracias por su ayuda."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you lost your suitcase at the airport.",
+      "Answer in Spanish. Use Perdí mi maleta en el aeropuerto."
+     ],
+     [
+      "Say your suitcase is black and big.",
+      "Answer in Spanish. Use Mi maleta es negra y grande."
+     ],
+     [
+      "Ask where you can look for your suitcase.",
+      "Answer in Spanish. Use ¿Dónde puedo buscar mi maleta?"
+     ],
+     [
+      "Ask someone to help you look for it, please.",
+      "Answer in Spanish. Use ¿Me puede ayudar a buscarla, por favor?"
+     ]
+    ]
+   },
+   "l3": {
+    "title": "Cambió el plan",
+    "phrases": [
+     [
+      "El plan cambió porque llovió.",
+      "The plan changed because it rained."
+     ],
+     [
+      "No podemos ir a la playa hoy.",
+      "We cannot go to the beach today."
+     ],
+     [
+      "¿Podemos ir mañana en vez de hoy?",
+      "Can we go tomorrow instead of today?"
+     ],
+     [
+      "Está bien, vamos al museo.",
+      "That is fine, let us go to the museum."
+     ],
+     [
+      "Propongo que comamos en casa hoy.",
+      "I suggest that we eat at home today."
+     ],
+     [
+      "No pasa nada, mañana será mejor.",
+      "It is nothing, tomorrow will be better."
+     ],
+     [
+      "Gracias por entender.",
+      "Thank you for understanding."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Vamos a la playa hoy?",
+      "stage": "A changed plan."
+     },
+     {
+      "who": "y",
+      "es": "El plan cambió porque llovió."
+     },
+     {
+      "who": "p",
+      "es": "¿No podemos ir hoy?"
+     },
+     {
+      "who": "y",
+      "es": "No. No podemos ir a la playa hoy."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hacemos?"
+     },
+     {
+      "who": "y",
+      "es": "¿Podemos ir mañana en vez de hoy?"
+     },
+     {
+      "who": "p",
+      "es": "Sí. ¿Y hoy qué hacemos?"
+     },
+     {
+      "who": "y",
+      "es": "Está bien, vamos al museo."
+     },
+     {
+      "who": "p",
+      "es": "¿Comemos en casa?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Propongo que comamos en casa hoy."
+     }
+    ],
+    "prompts": [
+     [
+      "Say the plan changed because it rained.",
+      "Answer in Spanish. Use El plan cambió porque llovió."
+     ],
+     [
+      "Say we cannot go to the beach today.",
+      "Answer in Spanish. Use No podemos ir a la playa hoy."
+     ],
+     [
+      "Ask if you can go tomorrow instead of today.",
+      "Answer in Spanish. Use ¿Podemos ir mañana en vez de hoy?"
+     ],
+     [
+      "Say that is fine, let us go to the museum.",
+      "Answer in Spanish. Use Está bien, vamos al museo."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Con calma se resuelve",
+    "phrases": [
+     [
+      "Hay un problema, pero lo resolvemos con calma.",
+      "There is a problem, but we solve it calmly."
+     ],
+     [
+      "Lo siento por la confusión.",
+      "I am sorry for the confusion."
+     ],
+     [
+      "¿Cómo podemos resolver este problema?",
+      "How can we solve this problem?"
+     ],
+     [
+      "Repite, por favor.",
+      "Repeat, please."
+     ],
+     [
+      "Más despacio, por favor.",
+      "More slowly, please."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "Gracias por su paciencia.",
+      "Thank you for your patience."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Hay un problema con mi pedido. ¿Qué hacemos?",
+      "stage": "Solving a problem calmly."
+     },
+     {
+      "who": "y",
+      "es": "Hay un problema, pero lo resolvemos con calma."
+     },
+     {
+      "who": "p",
+      "es": "¿Puede repetir?",
+      "stage": "The partner did not hear."
+     },
+     {
+      "who": "y",
+      "es": "Repite, por favor. Lo siento por la confusión."
+     },
+     {
+      "who": "p",
+      "es": "Más despacio, por favor."
+     },
+     {
+      "who": "y",
+      "es": "Más despacio, por favor. ¿Cómo podemos resolver este problema?"
+     },
+     {
+      "who": "p",
+      "es": "Vamos a hablar con el mesero."
+     },
+     {
+      "who": "y",
+      "es": "Gracias por su paciencia."
+     },
+     {
+      "who": "p",
+      "es": "No entiendo. ¿Vamos al museo mañana?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. ¿Podemos ir mañana en vez de hoy?"
+     }
+    ],
+    "prompts": [
+     [
+      "Say there is a problem but we solve it calmly.",
+      "Answer in Spanish. Use Hay un problema, pero lo resolvemos con calma."
+     ],
+     [
+      "Say sorry for the confusion.",
+      "Answer in Spanish. Use Lo siento por la confusión."
+     ],
+     [
+      "Ask how we can solve this problem.",
+      "Answer in Spanish. Use ¿Cómo podemos resolver este problema?"
+     ],
+     [
+      "Say thank you for your patience.",
+      "Answer in Spanish. Use Gracias por su paciencia."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "What is the problem with your order?",
+     "groups": [
+      {
+       "label": "hay un problema con mi pedido",
+       "tokens": [
+        "hay",
+        "un",
+        "problema",
+        "con",
+        "mi",
+        "pedido"
+       ]
+      }
+     ],
+     "model": "Lo siento, hay un problema con mi pedido."
+    },
+    {
+     "en": "What did you order?",
+     "groups": [
+      {
+       "label": "pedí pollo",
+       "tokens": [
+        "pedi",
+        "pollo"
+       ]
+      }
+     ],
+     "model": "Perdón, pedí pollo y me dieron pescado."
+    },
+    {
+     "en": "What did you lose at the airport?",
+     "groups": [
+      {
+       "label": "perdí mi maleta",
+       "tokens": [
+        "perdi",
+        "mi",
+        "maleta"
+       ]
+      }
+     ],
+     "model": "Perdí mi maleta en el aeropuerto."
+    },
+    {
+     "en": "Why did the plan change?",
+     "groups": [
+      {
+       "label": "el plan cambió porque llovió",
+       "tokens": [
+        "el",
+        "plan",
+        "cambio",
+        "porque",
+        "llovio"
+       ]
+      }
+     ],
+     "model": "El plan cambió porque llovió."
+    },
+    {
+     "en": "How do we solve it calmly?",
+     "groups": [
+      {
+       "label": "lo resolvemos con calma",
+       "tokens": [
+        "lo",
+        "resolvemos",
+        "con",
+        "calma"
+       ]
+      }
+     ],
+     "model": "Hay un problema, pero lo resolvemos con calma."
+    }
+   ],
+   "surprise": [
+    "What is the problem with your order?",
+    "What did you order?",
+    "What did you lose at the airport?",
+    "What does your suitcase look like?",
+    "Why did the plan change?",
+    "Can we go tomorrow instead of today?",
+    "How can we solve this problem?",
+    "Say sorry for the confusion."
+   ],
+   "part1": "Record a roleplay: handle a wrong order, a lost item, and a changed plan, calmly, in Spanish.",
+   "check": null
+  }
+ },
+ {
+  "week": 23,
+  "mission": "Comparando",
+  "title": "Comparando",
+  "canDo": "Compare places, products, and options and justify my pick.",
+  "core": "Comparatives and superlatives in speech",
+  "lessons": {
+   "l1": {
+    "title": "Más grande que...",
+    "phrases": [
+     [
+      "Mi casa es más grande que tu casa.",
+      "My house is bigger than your house."
+     ],
+     [
+      "Este libro es más interesante que ese libro.",
+      "This book is more interesting than that book."
+     ],
+     [
+      "El baloncesto es más divertido que el fútbol para mí.",
+      "Basketball is more fun than soccer for me."
+     ],
+     [
+      "Mi ciudad es más pequeña que tu ciudad.",
+      "My city is smaller than your city."
+     ],
+     [
+      "Este restaurante es más caro que ese restaurante.",
+      "This restaurant is more expensive than that restaurant."
+     ],
+     [
+      "Hoy hace más calor que ayer.",
+      "Today it is hotter than yesterday."
+     ],
+     [
+      "Mi hermano es más alto que yo.",
+      "My brother is taller than me."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Tu casa es grande?",
+      "stage": "Comparing houses and books."
+     },
+     {
+      "who": "y",
+      "es": "Sí. Mi casa es más grande que tu casa."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué libro es más interesante?"
+     },
+     {
+      "who": "y",
+      "es": "Este libro es más interesante que ese libro."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué deporte es más divertido?"
+     },
+     {
+      "who": "y",
+      "es": "El baloncesto es más divertido que el fútbol para mí."
+     },
+     {
+      "who": "p",
+      "es": "¿Tu ciudad es grande?"
+     },
+     {
+      "who": "y",
+      "es": "No. Mi ciudad es más pequeña que tu ciudad."
+     },
+     {
+      "who": "p",
+      "es": "¿Tu hermano es alto?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Mi hermano es más alto que yo."
+     }
+    ],
+    "prompts": [
+     [
+      "Say your house is bigger than your house, talking to a friend.",
+      "Answer in Spanish. Use Mi casa es más grande que tu casa."
+     ],
+     [
+      "Say this book is more interesting than that book.",
+      "Answer in Spanish. Use Este libro es más interesante que ese libro."
+     ],
+     [
+      "Say basketball is more fun than soccer for you.",
+      "Answer in Spanish. Use El baloncesto es más divertido que el fútbol para mí."
+     ],
+     [
+      "Say your city is smaller than your city, talking to a friend.",
+      "Answer in Spanish. Use Mi ciudad es más pequeña que tu ciudad."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "Menos y tan... como",
+    "phrases": [
+     [
+      "Este hotel es menos caro que ese hotel.",
+      "This hotel is less expensive than that hotel."
+     ],
+     [
+      "Mi clase es menos difícil que tu clase.",
+      "My class is less difficult than your class."
+     ],
+     [
+      "Este café es tan bueno como ese café.",
+      "This coffee is as good as that coffee."
+     ],
+     [
+      "Mi hermana es tan alta como yo.",
+      "My sister is as tall as me."
+     ],
+     [
+      "Esta película es menos larga que esa película.",
+      "This movie is less long than that movie."
+     ],
+     [
+      "El tren es tan rápido como el avión para este viaje.",
+      "The train is as fast as the plane for this trip."
+     ],
+     [
+      "Este parque es menos grande que ese parque.",
+      "This park is less big than that park."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué hotel es menos caro?",
+      "stage": "Comparing hotels and classes."
+     },
+     {
+      "who": "y",
+      "es": "Este hotel es menos caro que ese hotel."
+     },
+     {
+      "who": "p",
+      "es": "¿Tu clase es difícil?"
+     },
+     {
+      "who": "y",
+      "es": "No. Mi clase es menos difícil que tu clase."
+     },
+     {
+      "who": "p",
+      "es": "¿Este café es bueno?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Este café es tan bueno como ese café."
+     },
+     {
+      "who": "p",
+      "es": "¿Tu hermana es alta?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Mi hermana es tan alta como yo."
+     },
+     {
+      "who": "p",
+      "es": "¿Esta película es larga?"
+     },
+     {
+      "who": "y",
+      "es": "No. Esta película es menos larga que esa película."
+     }
+    ],
+    "prompts": [
+     [
+      "Say this hotel is less expensive than that hotel.",
+      "Answer in Spanish. Use Este hotel es menos caro que ese hotel."
+     ],
+     [
+      "Say your class is less difficult than your class, talking to a friend.",
+      "Answer in Spanish. Use Mi clase es menos difícil que tu clase."
+     ],
+     [
+      "Say this coffee is as good as that coffee.",
+      "Answer in Spanish. Use Este café es tan bueno como ese café."
+     ],
+     [
+      "Say your sister is as tall as you.",
+      "Answer in Spanish. Use Mi hermana es tan alta como yo."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "El mejor y la mejor",
+    "phrases": [
+     [
+      "Este es el mejor restaurante de la ciudad.",
+      "This is the best restaurant in the city."
+     ],
+     [
+      "Ella es la mejor jugadora del equipo.",
+      "She is the best player on the team."
+     ],
+     [
+      "Este es el libro más interesante que tengo.",
+      "This is the most interesting book I have."
+     ],
+     [
+      "Ese es el peor día de la semana para mí.",
+      "That is the worst day of the week for me."
+     ],
+     [
+      "Mi abuela cocina la comida más rica del mundo.",
+      "My grandmother cooks the tastiest food in the world."
+     ],
+     [
+      "Este es mi lugar favorito, el más bonito de todos.",
+      "This is my favorite place, the prettiest of all."
+     ],
+     [
+      "El verano es la mejor estación del año.",
+      "Summer is the best season of the year."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Cuál es el mejor restaurante de la ciudad?",
+      "stage": "Superlatives."
+     },
+     {
+      "who": "y",
+      "es": "Este es el mejor restaurante de la ciudad."
+     },
+     {
+      "who": "p",
+      "es": "¿Quién es la mejor jugadora?"
+     },
+     {
+      "who": "y",
+      "es": "Ella es la mejor jugadora del equipo."
+     },
+     {
+      "who": "p",
+      "es": "¿Cuál es el libro más interesante?"
+     },
+     {
+      "who": "y",
+      "es": "Este es el libro más interesante que tengo."
+     },
+     {
+      "who": "p",
+      "es": "¿Quién cocina la comida más rica?"
+     },
+     {
+      "who": "y",
+      "es": "Mi abuela cocina la comida más rica del mundo."
+     },
+     {
+      "who": "p",
+      "es": "¿Cuál es la mejor estación?"
+     },
+     {
+      "who": "y",
+      "es": "El verano es la mejor estación del año."
+     }
+    ],
+    "prompts": [
+     [
+      "Say this is the best restaurant in the city.",
+      "Answer in Spanish. Use Este es el mejor restaurante de la ciudad."
+     ],
+     [
+      "Say she is the best player on the team.",
+      "Answer in Spanish. Use Ella es la mejor jugadora del equipo."
+     ],
+     [
+      "Say this is the most interesting book you have.",
+      "Answer in Spanish. Use Este es el libro más interesante que tengo."
+     ],
+     [
+      "Say your grandmother cooks the tastiest food in the world.",
+      "Answer in Spanish. Use Mi abuela cocina la comida más rica del mundo."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Mi pick: lo justifico",
+    "phrases": [
+     [
+      "Prefiero este hotel porque es más barato y más cómodo.",
+      "I prefer this hotel because it is cheaper and more comfortable."
+     ],
+     [
+      "Elijo este restaurante porque la comida es la mejor.",
+      "I choose this restaurant because the food is the best."
+     ],
+     [
+      "Prefiero el tren porque es menos caro que el avión.",
+      "I prefer the train because it is less expensive than the plane."
+     ],
+     [
+      "No entiendo.",
+      "I do not understand."
+     ],
+     [
+      "¿Cómo se dice best en español?",
+      "How do you say best in Spanish?"
+     ],
+     [
+      "Me llamo {name} y prefiero la playa.",
+      "My name is {name} and I prefer the beach."
+     ],
+     [
+      "Mi pick es la playa porque es más divertida.",
+      "My pick is the beach because it is more fun."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "¿Qué hotel prefieres y por qué?",
+      "stage": "Comparing and justifying a pick."
+     },
+     {
+      "who": "y",
+      "es": "Prefiero este hotel porque es más barato y más cómodo."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué restaurante eliges?"
+     },
+     {
+      "who": "y",
+      "es": "Elijo este restaurante porque la comida es la mejor."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo se dice best en español?",
+      "stage": "The partner needs a word."
+     },
+     {
+      "who": "y",
+      "es": "Se dice mejor."
+     },
+     {
+      "who": "p",
+      "es": "Gracias. ¿Prefieres el tren o el avión?"
+     },
+     {
+      "who": "y",
+      "es": "Prefiero el tren porque es menos caro que el avión."
+     },
+     {
+      "who": "p",
+      "es": "No entiendo. ¿Prefieres la playa o la montaña?"
+     },
+     {
+      "who": "y",
+      "es": "Me llamo {name} y prefiero la playa."
+     }
+    ],
+    "prompts": [
+     [
+      "Say you prefer this hotel because it is cheaper and more comfortable.",
+      "Answer in Spanish. Use Prefiero este hotel porque es más barato y más cómodo."
+     ],
+     [
+      "Say you choose this restaurant because the food is the best.",
+      "Answer in Spanish. Use Elijo este restaurante porque la comida es la mejor."
+     ],
+     [
+      "Say you prefer the train because it is less expensive than the plane.",
+      "Answer in Spanish. Use Prefiero el tren porque es menos caro que el avión."
+     ],
+     [
+      "Say your pick is the beach because it is more fun.",
+      "Answer in Spanish. Use Mi pick es la playa porque es más divertida."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "Is your house bigger than mine?",
+     "groups": [
+      {
+       "label": "mi casa es más grande",
+       "tokens": [
+        "mi",
+        "casa",
+        "es",
+        "mas",
+        "grande"
+       ]
+      }
+     ],
+     "model": "Mi casa es más grande que tu casa."
+    },
+    {
+     "en": "Which book is more interesting?",
+     "groups": [
+      {
+       "label": "este libro es más interesante",
+       "tokens": [
+        "este",
+        "libro",
+        "es",
+        "mas",
+        "interesante"
+       ]
+      }
+     ],
+     "model": "Este libro es más interesante que ese libro."
+    },
+    {
+     "en": "Which hotel is less expensive?",
+     "groups": [
+      {
+       "label": "este hotel es menos caro",
+       "tokens": [
+        "este",
+        "hotel",
+        "es",
+        "menos",
+        "caro"
+       ]
+      }
+     ],
+     "model": "Este hotel es menos caro que ese hotel."
+    },
+    {
+     "en": "Which is the best restaurant?",
+     "groups": [
+      {
+       "label": "este es el mejor restaurante",
+       "tokens": [
+        "este",
+        "es",
+        "el",
+        "mejor",
+        "restaurante"
+       ]
+      }
+     ],
+     "model": "Este es el mejor restaurante de la ciudad."
+    },
+    {
+     "en": "Which hotel do you prefer and why?",
+     "groups": [
+      {
+       "label": "prefiero este hotel porque",
+       "tokens": [
+        "prefiero",
+        "este",
+        "hotel",
+        "porque"
+       ]
+      }
+     ],
+     "model": "Prefiero este hotel porque es más barato y más cómodo."
+    }
+   ],
+   "surprise": [
+    "Is your house bigger than mine?",
+    "Which book is more interesting?",
+    "Is basketball more fun than soccer for you?",
+    "Which hotel is less expensive?",
+    "Is your sister as tall as you?",
+    "Which is the best restaurant in the city?",
+    "Who is the best player on the team?",
+    "Which do you prefer, and why?"
+   ],
+   "part1": "Record a two minute comparison: compare two places, two products, and two options, and justify your pick for each.",
+   "check": null
+  }
+ },
+ {
+  "week": 24,
+  "mission": "Cuéntalo todo",
+  "title": "Cuéntalo todo",
+  "canDo": "Tell a complete story and hold a conversation about the past, present, and future.",
+  "core": "Full review, story connectors",
+  "lessons": {
+   "l1": {
+    "title": "Primero, después, al final",
+    "phrases": [
+     [
+      "Al principio, todo era tranquilo.",
+      "At the beginning, everything was calm."
+     ],
+     [
+      "Primero, fui al mercado con mi mamá.",
+      "First, I went to the market with my mom."
+     ],
+     [
+      "Después, comimos en un restaurante bonito.",
+      "Then, we ate in a pretty restaurant."
+     ],
+     [
+      "Luego, caminamos por la ciudad.",
+      "Later, we walked around the city."
+     ],
+     [
+      "Al final, fuimos a casa cansados pero felices.",
+      "At the end, we went home tired but happy."
+     ],
+     [
+      "En resumen, fue un día perfecto.",
+      "In short, it was a perfect day."
+     ],
+     [
+      "Mientras caminábamos, empezó a llover.",
+      "While we were walking, it started to rain."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Cuéntame tu día con conectores.",
+      "stage": "Telling a full day story."
+     },
+     {
+      "who": "y",
+      "es": "Al principio, todo era tranquilo."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hiciste primero?"
+     },
+     {
+      "who": "y",
+      "es": "Primero, fui al mercado con mi mamá."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó después?"
+     },
+     {
+      "who": "y",
+      "es": "Después, comimos en un restaurante bonito."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó mientras caminaban?"
+     },
+     {
+      "who": "y",
+      "es": "Mientras caminábamos, empezó a llover."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo terminó el día?"
+     },
+     {
+      "who": "y",
+      "es": "Al final, fuimos a casa cansados pero felices."
+     }
+    ],
+    "prompts": [
+     [
+      "Start a story: at the beginning everything was calm.",
+      "Answer in Spanish. Use Al principio, todo era tranquilo."
+     ],
+     [
+      "Say first you went to the market with your mom.",
+      "Answer in Spanish. Use Primero, fui al mercado con mi mamá."
+     ],
+     [
+      "Say then you ate in a pretty restaurant.",
+      "Answer in Spanish. Use Después, comimos en un restaurante bonito."
+     ],
+     [
+      "Say at the end you went home tired but happy.",
+      "Answer in Spanish. Use Al final, fuimos a casa cansados pero felices."
+     ]
+    ]
+   },
+   "l2": {
+    "title": "Mi historia favorita",
+    "phrases": [
+     [
+      "Mi historia favorita pasó el verano pasado.",
+      "My favorite story happened last summer."
+     ],
+     [
+      "Cuando era niño, vivía cerca de la playa.",
+      "When I was a child, I lived near the beach."
+     ],
+     [
+      "Un día, mientras jugaba, encontré a un amigo viejo.",
+      "One day, while I was playing, I met an old friend."
+     ],
+     [
+      "Hablamos mucho y jugamos toda la tarde.",
+      "We talked a lot and played all afternoon."
+     ],
+     [
+      "Fue un día que nunca olvidaré.",
+      "It was a day I will never forget."
+     ],
+     [
+      "Me gustaría vivir ese día otra vez.",
+      "I would like to live that day again."
+     ],
+     [
+      "Seré feliz si lo recuerdo siempre.",
+      "I will be happy if I remember it always."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Cuéntame tu historia favorita.",
+      "stage": "Favorite story review."
+     },
+     {
+      "who": "y",
+      "es": "Mi historia favorita pasó el verano pasado."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde vivías cuando eras niño?"
+     },
+     {
+      "who": "y",
+      "es": "Cuando era niño, vivía cerca de la playa."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué pasó un día?"
+     },
+     {
+      "who": "y",
+      "es": "Un día, mientras jugaba, encontré a un amigo viejo."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hicieron?"
+     },
+     {
+      "who": "y",
+      "es": "Hablamos mucho y jugamos toda la tarde."
+     },
+     {
+      "who": "p",
+      "es": "¿Fue un buen día?"
+     },
+     {
+      "who": "y",
+      "es": "Sí. Fue un día que nunca olvidaré."
+     }
+    ],
+    "prompts": [
+     [
+      "Say your favorite story happened last summer.",
+      "Answer in Spanish. Use Mi historia favorita pasó el verano pasado."
+     ],
+     [
+      "Say when you were a child you lived near the beach.",
+      "Answer in Spanish. Use Cuando era niño, vivía cerca de la playa."
+     ],
+     [
+      "Say one day while you were playing you met an old friend.",
+      "Answer in Spanish. Use Un día, mientras jugaba, encontré a un amigo viejo."
+     ],
+     [
+      "Say you talked a lot and played all afternoon.",
+      "Answer in Spanish. Use Hablamos mucho y jugamos toda la tarde."
+     ]
+    ]
+   },
+   "l3": {
+    "title": "Pasado, presente y futuro",
+    "phrases": [
+     [
+      "Ayer hablé con mi familia y hoy estudio español.",
+      "Yesterday I talked with my family and today I study Spanish."
+     ],
+     [
+      "Antes vivía en una casa pequeña, ahora vivo en Pensacola.",
+      "Before I lived in a small house, now I live in Pensacola."
+     ],
+     [
+      "Mañana practicaré español y hablaré con mis amigos.",
+      "Tomorrow I will practice Spanish and talk with my friends."
+     ],
+     [
+      "El año próximo estudiaré mucho y viajaré.",
+      "Next year I will study hard and travel."
+     ],
+     [
+      "Si pudiera, viajaría a España con mi familia.",
+      "If I could, I would travel to Spain with my family."
+     ],
+     [
+      "Me gustaría ser maestro y ayudar a los niños.",
+      "I would like to be a teacher and help children."
+     ],
+     [
+      "Mi sueño es grande y trabajaré para lograrlo.",
+      "My dream is big and I will work to achieve it."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Cuéntame de tu pasado, presente y futuro.",
+      "stage": "Past, present, and future review."
+     },
+     {
+      "who": "y",
+      "es": "Ayer hablé con mi familia y hoy estudio español."
+     },
+     {
+      "who": "p",
+      "es": "¿Dónde vivías antes?"
+     },
+     {
+      "who": "y",
+      "es": "Antes vivía en una casa pequeña, ahora vivo en Pensacola."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué harás mañana?"
+     },
+     {
+      "who": "y",
+      "es": "Mañana practicaré español y hablaré con mis amigos."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué harás el año próximo?"
+     },
+     {
+      "who": "y",
+      "es": "El año próximo estudiaré mucho y viajaré."
+     },
+     {
+      "who": "p",
+      "es": "¿Cuál es tu sueño?"
+     },
+     {
+      "who": "y",
+      "es": "Me gustaría ser maestro y ayudar a los niños."
+     }
+    ],
+    "prompts": [
+     [
+      "Say yesterday you talked with your family and today you study Spanish.",
+      "Answer in Spanish. Use Ayer hablé con mi familia y hoy estudio español."
+     ],
+     [
+      "Say before you lived in a small house, now you live in Pensacola.",
+      "Answer in Spanish. Use Antes vivía en una casa pequeña, ahora vivo en Pensacola."
+     ],
+     [
+      "Say tomorrow you will practice Spanish and talk with friends.",
+      "Answer in Spanish. Use Mañana practicaré español y hablaré con mis amigos."
+     ],
+     [
+      "Say if you could you would travel to Spain with your family.",
+      "Answer in Spanish. Use Si pudiera, viajaría a España con mi familia."
+     ]
+    ]
+   },
+   "l4": {
+    "title": "Cuéntalo todo",
+    "phrases": [
+     [
+      "Me llamo {name} y te cuento mi historia.",
+      "My name is {name} and I will tell you my story."
+     ],
+     [
+      "Al principio era un día normal, pero pasó algo especial.",
+      "At the beginning it was a normal day, but something special happened."
+     ],
+     [
+      "Primero fui a la escuela, después jugué, y al final descansé.",
+      "First I went to school, then I played, and at the end I rested."
+     ],
+     [
+      "Si pudiera, viviría ese día otra vez.",
+      "If I could, I would live that day again."
+     ],
+     [
+      "Repite, por favor.",
+      "Repeat, please."
+     ],
+     [
+      "Más despacio, por favor.",
+      "More slowly, please."
+     ],
+     [
+      "En resumen, mi historia es simple y bonita.",
+      "In short, my story is simple and beautiful."
+     ]
+    ],
+    "dialogue": [
+     {
+      "who": "p",
+      "es": "Cuéntalo todo, de principio a fin.",
+      "stage": "Full review story for the gate."
+     },
+     {
+      "who": "y",
+      "es": "Me llamo {name} y te cuento mi historia."
+     },
+     {
+      "who": "p",
+      "es": "¿Cómo empezó?"
+     },
+     {
+      "who": "y",
+      "es": "Al principio era un día normal, pero pasó algo especial."
+     },
+     {
+      "who": "p",
+      "es": "¿Qué hiciste?"
+     },
+     {
+      "who": "y",
+      "es": "Primero fui a la escuela, después jugué, y al final descansé."
+     },
+     {
+      "who": "p",
+      "es": "¿Puedes repetir?",
+      "stage": "The partner did not hear."
+     },
+     {
+      "who": "y",
+      "es": "Repite, por favor. Primero fui a la escuela, después jugué."
+     },
+     {
+      "who": "p",
+      "es": "Más despacio, por favor."
+     },
+     {
+      "who": "y",
+      "es": "Más despacio, por favor. Si pudiera, viviría ese día otra vez."
+     }
+    ],
+    "prompts": [
+     [
+      "Introduce yourself and say you will tell your story.",
+      "Answer in Spanish. Use Me llamo {name} y te cuento mi historia."
+     ],
+     [
+      "Say at the beginning it was a normal day but something special happened.",
+      "Answer in Spanish. Use Al principio era un día normal, pero pasó algo especial."
+     ],
+     [
+      "Say first you went to school, then you played, and at the end you rested.",
+      "Answer in Spanish. Use Primero fui a la escuela, después jugué, y al final descansé."
+     ],
+     [
+      "Say if you could you would live that day again.",
+      "Answer in Spanish. Use Si pudiera, viviría ese día otra vez."
+     ]
+    ]
+   }
+  },
+  "test": {
+   "review": [
+    {
+     "en": "Tell a story in order, first step.",
+     "groups": [
+      {
+       "label": "primero fui al mercado",
+       "tokens": [
+        "primero",
+        "fui",
+        "al",
+        "mercado"
+       ]
+      }
+     ],
+     "model": "Primero, fui al mercado con mi mamá."
+    },
+    {
+     "en": "How did the story end?",
+     "groups": [
+      {
+       "label": "al final fuimos a casa",
+       "tokens": [
+        "al",
+        "final",
+        "fuimos",
+        "a",
+        "casa"
+       ]
+      }
+     ],
+     "model": "Al final, fuimos a casa cansados pero felices."
+    },
+    {
+     "en": "What happened last summer?",
+     "groups": [
+      {
+       "label": "mi historia favorita pasó",
+       "tokens": [
+        "mi",
+        "historia",
+        "favorita",
+        "paso"
+       ]
+      }
+     ],
+     "model": "Mi historia favorita pasó el verano pasado."
+    },
+    {
+     "en": "What will you do tomorrow?",
+     "groups": [
+      {
+       "label": "mañana practicaré español",
+       "tokens": [
+        "manana",
+        "practicare",
+        "espanol"
+       ]
+      }
+     ],
+     "model": "Mañana practicaré español y hablaré con mis amigos."
+    },
+    {
+     "en": "What would you do if you could?",
+     "groups": [
+      {
+       "label": "si pudiera viajaría a españa",
+       "tokens": [
+        "si",
+        "pudiera",
+        "viajaria",
+        "a",
+        "espana"
+       ]
+      }
+     ],
+     "model": "Si pudiera, viajaría a España con mi familia."
+    }
+   ],
+   "surprise": [
+    "Tell me a story in order, from beginning to end.",
+    "What did you do yesterday?",
+    "What was life like when you were a child?",
+    "What will you do tomorrow?",
+    "What would you do with a free month?",
+    "What did your mom say yesterday?",
+    "Which do you prefer, and why?",
+    "How do you solve a problem calmly?"
+   ],
+   "part1": "LEVEL GATE 2: Record an eight minute conversation and a three minute past narration. Tell a complete story with background, interruption, and ending, then talk about your present and your future plans.",
+   "check": "gate"
+  }
+ }
+]
