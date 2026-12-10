@@ -1,0 +1,180 @@
+{
+ "testId": "eoc-ush-2027-04",
+ "title": "EOC U.S. History Practice, April 2027",
+ "grade": "10th",
+ "subject": "us-history",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 8,
+ "items": [
+  {
+   "n": 1,
+   "stem": "\u25cf The increased automation of production \u25cf The beginning of national advertising campaigns \u25cf The rise of installment plans and buying on credit \u25cf The spread of chain stores What conclusion can be made about the effect these changes had on U.S. society?",
+   "passage": "The list below describes changes that occurred in the United States during the 1920s.",
+   "choices": [
+    "They led to the passage of consumer protection laws.",
+    "They helped create an unequal distribution of wealth.",
+    "They helped create a mass consumer culture.",
+    "They led to the rejection of traditional norms."
+   ],
+   "answer": "C",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.5.4",
+   "itemType": "mc",
+   "sourcePage": 32,
+   "renderNote": null,
+   "sourceItem": 28,
+   "pctCorrect": 72,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940"
+  },
+  {
+   "n": 2,
+   "stem": "How was the 1963 March on Washington important to furthering civil rights legislation?",
+   "passage": null,
+   "choices": [
+    "by demonstrating the high degree of personal sacrifice by civil rights activists",
+    "by revealing the broad range of public support for civil rights reforms",
+    "by demonstrating the public speaking skills of civil rights leaders",
+    "by revealing the economic potential of civil rights associations"
+   ],
+   "answer": "B",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.7.7",
+   "itemType": "mc",
+   "sourcePage": 33,
+   "renderNote": null,
+   "sourceItem": 29,
+   "pctCorrect": 60,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 3,
+   "stem": "Based on this information, which headline would be appropriate for this excerpt?",
+   "passage": "The excerpt below appeared in the Ocala Evening Star in 1905. The transportation world is deeply interested in the proposed undertaking of Henry M. Flagler, to build a railroad to Key West... . His road will prove of great value, not only to Florida, but to the whole country... . Into almost wilderness he penetrated, and today what was then one of the most thinly settled portions of the state, contains thousands of prosperous citizens and numerous progressive towns... Source: Public Domain / Library of Congress / Chronicling America",
+   "choices": [
+    "Flagler\u2019s Railroad Will Improve Travel Safety",
+    "Flagler\u2019s Efforts Will Add to National Security",
+    "Flagler\u2019s Railroad Will Invigorate Steel Industry",
+    "Flagler\u2019s Efforts Will Contribute to National Economy"
+   ],
+   "answer": "D",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.13",
+   "itemType": "mc",
+   "sourcePage": 34,
+   "renderNote": null,
+   "sourceItem": 30,
+   "pctCorrect": 67,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 4,
+   "stem": "Based on this poster, which activity would have been discouraged during the war?",
+   "passage": "The poster below was published during World War I. Source: Public Domain / Library of Congress",
+   "choices": [
+    "women laborers seeking factory assembly jobs",
+    "union leaders promoting factory work stoppages",
+    "government officials conducting factory safety inspections",
+    "minority activists encouraging factory integration programs"
+   ],
+   "answer": "B",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.4.6",
+   "itemType": "mc",
+   "sourcePage": 35,
+   "renderNote": null,
+   "sourceItem": 31,
+   "pctCorrect": 62,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-31-poster-wwi.png",
+   "imageAlt": "World War I poster: TEAM WORK WILL WIN THE WAR! Every loyal worker is a soldier in a uniform of overalls. Every loyal employer is an officer in our industrial army. Co-operation is the harness by which our muscle, brain and money will DRIVE AMERICA TO VICTORY!"
+  },
+  {
+   "n": 5,
+   "stem": "How did the Radical Republicans and moderate Republicans differ during the early years of post\u2013Civil War Reconstruction?",
+   "passage": null,
+   "choices": [
+    "Radical Republicans supported state control of programs for former slaves in the South, while moderate Republicans favored federal control of programs for former slaves in the South.",
+    "Radical Republicans supported the resettlement of former slaves in the West, while moderate Republicans favored general economic improvements for former slaves in the South.",
+    "Radical Republicans favored limited land redistribution to former slaves, while moderate Republicans supported wholesale land confiscation for former slaves.",
+    "Radical Republicans favored full citizenship rights for former slaves, while moderate Republicans supported limited civil equality for former slaves."
+   ],
+   "answer": "D",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.2.3",
+   "itemType": "mc",
+   "sourcePage": 36,
+   "renderNote": null,
+   "sourceItem": 32,
+   "pctCorrect": 44,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 6,
+   "stem": "Based on this description, which role did the Mosquito Fleet perform during the war?",
+   "passage": "The information below describes activities in Florida during World War II. During World War II, the Coast Guard Auxiliary established a Coastal Picket Patrol consisting of private vessels either loaned, purchased, or requisitioned by the U.S. government. These ships, which in Florida were part of Coast Guard Auxiliary Flotilla No. 2, were popularly called, among other names, the \u201cMosquito Fleet.\u201d This group was operated by individuals who would serve on ships capable of spending at least 48 hours at sea. These ships operated around the coastal waters of Jacksonville, Key West, Sarasota, and Pensacola.",
+   "choices": [
+    "charting reefs",
+    "searching for smugglers",
+    "escorting merchant ships",
+    "monitoring for enemy submarines"
+   ],
+   "answer": "D",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.6.15",
+   "itemType": "mc",
+   "sourcePage": 37,
+   "renderNote": null,
+   "sourceItem": 33,
+   "pctCorrect": 63,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 7,
+   "stem": "Which connection does the political cartoon make between President Theodore Roosevelt and the Panama Canal?",
+   "passage": "The political cartoon below was published in a New York newspaper in 1903.",
+   "choices": [
+    "Roosevelt\u2019s willingness to establish a naval base in Panama to protect the canal",
+    "Roosevelt\u2019s determination to build the canal despite Panamanian alliances",
+    "Roosevelt\u2019s determination to build the canal despite Colombian objections",
+    "Roosevelt\u2019s willingness to defend the rights of Colombia to use the canal"
+   ],
+   "answer": "C",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.4.4",
+   "itemType": "mc",
+   "sourcePage": 38,
+   "renderNote": null,
+   "sourceItem": 34,
+   "pctCorrect": 48,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-34-cartoon-1903.png",
+   "imageAlt": "Political cartoon titled The First Spadeful: President Theodore Roosevelt, holding a large spade, digs at a mountain while a small figure waves a flag reading NEW TREATY; Bogota is labeled in the distance and ships wait below."
+  },
+  {
+   "n": 8,
+   "stem": "Which development in the 1880s affected the Chinese-immigrant population in the United States?",
+   "passage": null,
+   "choices": [
+    "Chinese workers began earning lower wages than union workers.",
+    "Federal law granted voting rights to existing Chinese residents.",
+    "Chinese residents gained protection from discriminatory laws.",
+    "Federal law banned the arrival of additional Chinese workers."
+   ],
+   "answer": "D",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.7",
+   "itemType": "mc",
+   "sourcePage": 40,
+   "renderNote": null,
+   "sourceItem": 35,
+   "pctCorrect": 58,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2025 U.S. History EOC Test Release Support Document). Released items 28-35. 8 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [4, 7]."
+}
