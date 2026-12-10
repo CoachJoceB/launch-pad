@@ -1,0 +1,202 @@
+{
+ "testId": "eoc-ush-2027-03",
+ "title": "EOC U.S. History Practice, March 2027",
+ "grade": "10th",
+ "subject": "us-history",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 9,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Which was a purpose of the Nuremberg Trials held from 1945 to 1946?",
+   "passage": null,
+   "choices": [
+    "to prevent countries from building weapons of mass destruction in the future",
+    "to prevent countries from committing crimes against humanity in the future",
+    "to prevent countries from establishing powerful militaries in the future",
+    "to prevent countries from empowering radical leaders in the future"
+   ],
+   "answer": "B",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.6.7",
+   "itemType": "mc",
+   "sourcePage": 23,
+   "renderNote": null,
+   "sourceItem": 19,
+   "pctCorrect": 52,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 2,
+   "stem": "What was the purpose of the Thirteenth, Fourteenth, and Fifteenth Amendments?",
+   "passage": null,
+   "choices": [
+    "to extend civil rights to former slaves",
+    "to offer economic protection to former slaves",
+    "to guarantee equal treatment for former Confederates",
+    "to secure political representation for former Confederates"
+   ],
+   "answer": "A",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.2.4",
+   "itemType": "mc",
+   "sourcePage": 24,
+   "renderNote": null,
+   "sourceItem": 20,
+   "pctCorrect": 79,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 3,
+   "stem": "Which 1964 congressional action gave the U.S. President nearly unlimited authority to oppose communist aggression in Southeast Asia?",
+   "passage": null,
+   "choices": [
+    "Congress passed the Tonkin Gulf Resolution.",
+    "Congress passed the War Powers Act.",
+    "Congress ratified the Treaty of Manila.",
+    "Congress ratified the Paris Accords."
+   ],
+   "answer": "A",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.6.14",
+   "itemType": "mc",
+   "sourcePage": 25,
+   "renderNote": null,
+   "sourceItem": 21,
+   "pctCorrect": 34,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 4,
+   "stem": "Which statement completes the diagram?",
+   "passage": "The diagram below describes events related to the attacks that occurred on September 11, 2001.",
+   "choices": [
+    "State governments assume responsibility for border security.",
+    "The federal government assumes responsibility for aviation security.",
+    "State governments cooperate with the federal government in forming foreign policy.",
+    "The federal government cooperates with state governments in gathering foreign intelligence."
+   ],
+   "answer": "B",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.7.15",
+   "itemType": "mc",
+   "sourcePage": 26,
+   "renderNote": null,
+   "sourceItem": 22,
+   "pctCorrect": 37,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present",
+   "image": "fast-tests/figures/ush-22-911-diagram.png",
+   "imageAlt": "Diagram: an oval reading Terrorist attacks on the World Trade Center and the Pentagon points to three boxes: Congress passes the Patriot Act; Congress creates the Department of Homeland Security; and a box marked with a question mark."
+  },
+  {
+   "n": 5,
+   "stem": "Why did the population of these three major U.S. cities change during the period shown in the table?",
+   "passage": "The table below shows the population of three major U.S. cities in the late nineteenth century. POPULATION OF THREE MAJOR U.S. CITIES, 1870-1900. New York, NY: 1870: 942,292; 1880: 1,206,299; 1890: 1,515,301; 1900: 3,437,202. Chicago, IL: 1870: 298,977; 1880: 503,185; 1890: 1,099,850; 1900: 1,698,575. Philadelphia, PA: 1870: 674,022; 1880: 847,170; 1890: 1,046,964; 1900: 1,293,697. Source: U.S. Census Bureau/Public Domain",
+   "choices": [
+    "Immigrants came for industrial employment.",
+    "Immigrants came for educational opportunities.",
+    "Western settlers came to escape wars on the plains.",
+    "Western pioneers came to escape debt from farming."
+   ],
+   "answer": "A",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.6",
+   "itemType": "mc",
+   "sourcePage": 27,
+   "renderNote": null,
+   "sourceItem": 23,
+   "pctCorrect": 78,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 6,
+   "stem": "Which event influenced the perspective illustrated in this cartoon?",
+   "passage": "The political cartoon below was published in a Washington, D.C., newspaper in 1917. Source: Public Domain/Library of Congress\u2013Chronicling America",
+   "choices": [
+    "the raid of a U.S. border town by Pancho Villa",
+    "the promise of the Sussex Pledge by the German government",
+    "the release of the Zimmermann Telegram by the U.S. government",
+    "the publication of a Spanish ambassador\u2019s letter by William Randolph Hearst"
+   ],
+   "answer": "C",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.4.5",
+   "itemType": "mc",
+   "sourcePage": 28,
+   "renderNote": null,
+   "sourceItem": 24,
+   "pctCorrect": 36,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-24-cartoon-1917.png",
+   "imageAlt": "Political cartoon: a large German hand carves the words For Myself and For Mexico into a map of the southwestern United States, including Arizona, New Mexico, and Texas, above Mexico and the Pacific Ocean."
+  },
+  {
+   "n": 7,
+   "stem": "In 1946, why did many people in the United States disagree with President Truman\u2019s opinion about nuclear technology?",
+   "passage": "The press release below was written the year after President Harry Truman\u2019s decision to use the atomic bomb against Japan... . it has not been as fully appreciated perhaps that a great mass of scientific and technical information has been accumulated during the course of the research and developmental work on the bomb and that this is of enormous potential value to the peacetime science and industry of the country, not only in the fields of nuclear science but in many other fields, if it can be made available. Source: Public Domain/Truman Library",
+   "choices": [
+    "They feared how other countries would use nuclear technology.",
+    "They recognized the economic costs associated with nuclear energy.",
+    "They dreaded how other countries would protest nuclear technology.",
+    "They acknowledged the environmental hazards associated with nuclear energy."
+   ],
+   "answer": "A",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.6.11",
+   "itemType": "mc",
+   "sourcePage": 29,
+   "renderNote": null,
+   "sourceItem": 25,
+   "pctCorrect": 66,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 8,
+   "stem": "In the years immediately following World War I, what conclusion about demobilization can be made from the unemployment rates?",
+   "passage": "The graph below shows unemployment rates in the United States following World War I.",
+   "choices": [
+    "Factories failed to produce consumer goods for veterans.",
+    "The government failed to provide economic opportunities for veterans.",
+    "Factories failed to complete government contracts for industrial goods.",
+    "The government failed to support economic protections for business investments."
+   ],
+   "answer": "B",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.5.1",
+   "itemType": "mc",
+   "sourcePage": 30,
+   "renderNote": null,
+   "sourceItem": 26,
+   "pctCorrect": 62,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-26-unemployment-graph.png",
+   "imageAlt": "Bar graph, United States unemployment 1918-1922, percent unemployed: 1918 about 1.5%, 1919 about 1.5%, 1920 about 5.3%, 1921 about 11.7%, 1922 about 6.8%."
+  },
+  {
+   "n": 9,
+   "stem": "In the 1970s, how were organizations for Hispanics, such as the National Council for La Raza, similar to the women\u2019s movement?",
+   "passage": null,
+   "choices": [
+    "Both sought to achieve equal voting rights in America.",
+    "Both sought to fight continuing discriminatory practices.",
+    "Both demanded a government settlement to address past injustices.",
+    "Both demanded a Constitutional amendment to safeguard individual rights."
+   ],
+   "answer": "B",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.7.9",
+   "itemType": "mc",
+   "sourcePage": 31,
+   "renderNote": null,
+   "sourceItem": 27,
+   "pctCorrect": 44,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2025 U.S. History EOC Test Release Support Document). Released items 19-27. 9 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [4, 6, 8]."
+}
