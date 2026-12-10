@@ -1,0 +1,202 @@
+{
+ "testId": "eoc-ush-2027-01",
+ "title": "EOC U.S. History Practice, January 2027",
+ "grade": "10th",
+ "subject": "us-history",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2025%20Test%20Release%20Support%20Document%20U.S.%20History%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 9,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Why did the U.S. government promote the type of practice featured on this poster during wartime?",
+   "passage": "The poster below was printed by the U.S. government during World War II. Source: National Archives and Records Administration/Public Domain",
+   "choices": [
+    "to reduce the effects of shortages caused by severe drought",
+    "to reduce the effects of shortages caused by mandatory rationing",
+    "to increase the physical fitness of the public by stressing outdoor activities",
+    "to increase the physical fitness of the public by emphasizing proper nutrition"
+   ],
+   "answer": "B",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.6.5",
+   "itemType": "mc",
+   "sourcePage": 3,
+   "renderNote": null,
+   "sourceItem": 1,
+   "pctCorrect": 66,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present",
+   "image": "fast-tests/figures/ush-01-poster.png",
+   "imageAlt": "World War II poster: YOUR VICTORY GARDEN counts more than ever! It shows a large pea pod, tomatoes, onions, carrots, cabbage, and other vegetables, with a garden in the background."
+  },
+  {
+   "n": 2,
+   "stem": "What was the primary purpose of the Woman\u2019s Christian Temperance Union when it was founded in 1874?",
+   "passage": null,
+   "choices": [
+    "to promote racial equality",
+    "to limit foreign immigration",
+    "to ban alcoholic consumption",
+    "to ensure economic opportunity"
+   ],
+   "answer": "C",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.12",
+   "itemType": "mc",
+   "sourcePage": 5,
+   "renderNote": null,
+   "sourceItem": 2,
+   "pctCorrect": 48,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  },
+  {
+   "n": 3,
+   "stem": "Which characteristic of the Vietnam War was central to changing public opinion about the war?",
+   "passage": null,
+   "choices": [
+    "financial costs of the war",
+    "television images of the war",
+    "communist forces entering the war",
+    "presidential speeches discussing the war"
+   ],
+   "answer": "B",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.7.10",
+   "itemType": "mc",
+   "sourcePage": 6,
+   "renderNote": null,
+   "sourceItem": 3,
+   "pctCorrect": 53,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 4,
+   "stem": "Why did President Woodrow Wilson initially oppose this provision of the treaty?",
+   "passage": "The excerpt below is from the 1919 Treaty of Versailles. Article 232 The Allied and Associated Governments, however, require, and Germany undertakes, that she will make compensation for all damage done to the civilian population of the Allied and Associated Powers and to their property during the period of the belligerency of each as an Allied or Associated Power against Germany by such aggression by land, by sea and from the air...... . Germany undertakes, in addition to the compensation for damage elsewhere... , to make reimbursement of all sums which Belgium has borrowed from the Allied and Associated Governments up to November 11, 1918, together with interest at the rate of five per cent. Source: Library of Congress/Public Domain",
+   "choices": [
+    "It would weaken German economic recovery.",
+    "German property was also damaged by enemy action.",
+    "It would give European allied nations excessive power.",
+    "European allied nations were also responsible for wartime damage."
+   ],
+   "answer": "A",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.4.10",
+   "itemType": "mc",
+   "sourcePage": 7,
+   "renderNote": null,
+   "sourceItem": 4,
+   "pctCorrect": 40,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940"
+  },
+  {
+   "n": 5,
+   "stem": "Why did the U.S. government pursue this foreign policy with the leading world powers in 1899?",
+   "passage": "The excerpt below is from a diplomatic note sent by U.S. Secretary of State John Hay in 1899. The Government of the United States would be pleased to see His German Majesty\u2019s Government give formal assurances, and lend its cooperation in securing like assurances from the other interested powers, that each, within its respective sphere of whatever influence: First. Will in no way interfere with any treaty port or any vested interest within any so-called \u201csphere of interest\u201d or leased territory it may have in China. Second. That the Chinese treaty tariff of the time being shall apply to all merchandise landed or shipped to all such ports as are within said \u201csphere of interest\u201d... , no matter to what nationality it may belong, and that duties so leviable shall be collected by the Chinese Government. Third. That it will levy no higher harbor dues on vessels of another nationality frequenting any port in such \u201csphere\u201d than shall be levied on vessels of its own nationality. Source: Library of Congress/Public Domain",
+   "choices": [
+    "The United States wanted to deter military conflicts between European powers in China.",
+    "The United States hoped to prevent territorial expansion by Japanese forces in China.",
+    "The United States hoped to secure equal economic opportunities in China.",
+    "The United States wanted to build new naval bases in China."
+   ],
+   "answer": "C",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.4.1",
+   "itemType": "mc",
+   "sourcePage": 8,
+   "renderNote": null,
+   "sourceItem": 5,
+   "pctCorrect": 49,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940"
+  },
+  {
+   "n": 6,
+   "stem": "What change in society can be identified from the events in the timeline?",
+   "passage": "The timeline below describes some events of the 1930s. 1933: The federal government begins the Public Works of Art Project. 1934: Murals chronicling African-American life are painted on a New York City library. 1935: The Museum of Modern Art in New York City opens an exhibit of African-American art.",
+   "choices": [
+    "The Harlem Renaissance broadened interest in African-American culture.",
+    "The Harlem Renaissance funded programs for African-American writers.",
+    "The Great Migration integrated northern communities.",
+    "The Great Migration furthered economic equality."
+   ],
+   "answer": "A",
+   "domain": "1890-1940",
+   "standard": "SS.912.A.5.6",
+   "itemType": "mc",
+   "sourcePage": 9,
+   "renderNote": null,
+   "sourceItem": 6,
+   "pctCorrect": 79,
+   "reportingCategory": "Global Military, Political, and Economic Challenges, 1890\u20131940",
+   "image": "fast-tests/figures/ush-06-timeline.png",
+   "imageAlt": "Timeline: 1933, the federal government begins the Public Works of Art Project; 1934, murals chronicling African-American life are painted on a New York City library; 1935, the Museum of Modern Art in New York City opens an exhibit of African-American art."
+  },
+  {
+   "n": 7,
+   "stem": "Which change occurred to the status of U.S. women immediately after World War II?",
+   "passage": null,
+   "choices": [
+    "Most women were expected to learn new skills for employment.",
+    "Most women were able to use their financial resources to start businesses.",
+    "Many women were expected to leave their jobs and return to homemaking.",
+    "Many women were able to exercise political power and participate in government."
+   ],
+   "answer": "C",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.7.3",
+   "itemType": "mc",
+   "sourcePage": 10,
+   "renderNote": null,
+   "sourceItem": 7,
+   "pctCorrect": 52,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present"
+  },
+  {
+   "n": 8,
+   "stem": "Which outcome completes this diagram?",
+   "passage": "The diagram below describes events associated with the Yalta Conference in February 1945. President Franklin Roosevelt, Prime Minister Winston Churchill, and Premier Joseph Stalin met at Yalta in 1945. Agreements were reached on the division of Germany, the postwar structure of Europe, and the structure of the United Nations.",
+   "choices": [
+    "The United States established a long-term presence in Western Europe.",
+    "The United States established multiparty governments in Western Europe.",
+    "The United States agreed to station conventional and nuclear weapons in Europe.",
+    "The United States agreed to conduct long-term industrial research and development in Europe."
+   ],
+   "answer": "A",
+   "domain": "1940-Present",
+   "standard": "SS.912.A.6.1",
+   "itemType": "mc",
+   "sourcePage": 11,
+   "renderNote": null,
+   "sourceItem": 8,
+   "pctCorrect": 45,
+   "reportingCategory": "The United States and the Defense of International Peace, 1940\u2013Present",
+   "image": "fast-tests/figures/ush-08-yalta-diagram.png",
+   "imageAlt": "Diagram: a box reading Agreements were reached on the division of Germany, the postwar structure of Europe, and the structure of the United Nations, with an arrow pointing down to a box marked with a question mark."
+  },
+  {
+   "n": 9,
+   "stem": "How did George Westinghouse\u2019s invention of air brakes in 1868 change transportation in the United States?",
+   "passage": null,
+   "choices": [
+    "by limiting the demand for steel rails",
+    "by expanding the number of railroad routes",
+    "by reducing the number of railroad accidents",
+    "by increasing the demand for refrigerated boxcars"
+   ],
+   "answer": "C",
+   "domain": "1860-1910",
+   "standard": "SS.912.A.3.5",
+   "itemType": "mc",
+   "sourcePage": 12,
+   "renderNote": null,
+   "sourceItem": 9,
+   "pctCorrect": 66,
+   "reportingCategory": "Late Nineteenth and Early Twentieth Century, 1860\u20131910"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2025 U.S. History EOC Test Release Support Document). Released items 1-9. 9 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [1, 6, 8]."
+}
