@@ -1,0 +1,180 @@
+{
+ "testId": "eoc-bio-2027-05",
+ "title": "EOC Biology Practice, May 2027",
+ "grade": "10th",
+ "subject": "biology",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 8,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Between 1945 and 1952, the brown tree snake was accidentally introduced to Guam, a small island in the Pacific Ocean. This snake population has increased rapidly since its introduction. With a growing number of these snakes on Guam, many native bird species have become extinct and other native organisms are threatened. Which of the following inferences can best be supported by these observations?",
+   "passage": null,
+   "choices": [
+    "The number of nonnative predators may decrease when competition between predatory species is absent in an ecosystem.",
+    "Introducing a nonnative species to an isolated island may increase the biodiversity of natural predators found on that island.",
+    "Introducing a nonnative species into an ecosystem may cause a decrease in biodiversity of other species that are without natural predators.",
+    "The number of native predators may increase when nonnative species compete with natural predators for resources on an isolated island."
+   ],
+   "answer": "C",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.N.1.6",
+   "itemType": "mc",
+   "sourcePage": 46,
+   "renderNote": null,
+   "sourceItem": 37,
+   "pctCorrect": 70,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 2,
+   "stem": "Which of the following describes the most significant flaw in this investigation?",
+   "passage": "Groups of students investigated the effect of detergents on algal growth. Each group used the procedure listed below to compare detergents with and without phosphates. 1. Label two 1000-milliliter (mL) beakers 1 and 2, then add 500 mL of pond water that contains algae to each beaker. 2. Use separate, clean pipettes to collect a 1 mL sample from each beaker, then place each sample on a separate slide. 3. Use a compound microscope to observe the algae, then shade in how much of the field of view has algal growth. 4. Add 10 drops of detergent containing phosphate to beaker 1. Mix gently. 5. Add 10 drops of detergent that does not contain phosphate to beaker 2. Mix gently. 6. Place both beakers near a sunny window. 7. Each day for 5 days, collect a 1 mL sample from each beaker, then shade in the field of view to indicate the estimated final algal growth. 8. Compare the results with those of other groups of students.",
+   "choices": [
+    "In the investigation, the beakers were not kept near a sunny window for a long enough time period.",
+    "The investigation does not include a beaker that contains pond water without any detergent.",
+    "The investigation does not include a beaker that contains different types of algae.",
+    "In the investigation, the beakers were not maintained at the same temperature."
+   ],
+   "answer": "B",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.N.1.1",
+   "itemType": "mc",
+   "sourcePage": 47,
+   "renderNote": null,
+   "sourceItem": 38,
+   "pctCorrect": 61,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 3,
+   "stem": "How should this claim be evaluated?",
+   "passage": "In the African grass frog, the expression of multiple genes, including a gene called ASIP, is responsible for three different spinal stripe phenotypes. The illustration below shows frogs with the three observed phenotypes. AFRICAN GRASS FROG SPINAL STRIPE PHENOTYPES Wide Stripe Thin Stripe No Stripe Scientists observed and counted frogs living on land surfaces and frogs living in trees. The scientists claim that the spinal stripe may be selected for when frogs live on land surfaces and selected against when frogs live in trees.",
+   "choices": [
+    "Scientists should measure the spinal stripe width and calculate the average width for land-dwelling frogs and for tree-dwelling frogs.",
+    "Scientists should confirm that the frogs living on land surfaces and the frogs living in trees express the ASIP gene from the same chromosomal location.",
+    "Scientists should determine whether there is a difference in the frequency of expression of the ASIP gene between land-dwelling frogs and tree-dwelling frogs.",
+    "Scientists should compare species of frogs living on land surfaces and species of frogs living in trees to determine whether other populations have a spinal stripe."
+   ],
+   "answer": "C",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.N.1.3",
+   "itemType": "mc",
+   "sourcePage": 49,
+   "renderNote": null,
+   "sourceItem": 39,
+   "pctCorrect": 46,
+   "reportingCategory": "Classification, Heredity, and Evolution",
+   "image": "fast-tests/figures/bio-39-frog-stripes.png",
+   "imageAlt": "Three frog drawings labeled Wide Stripe, Thin Stripe, and No Stripe, showing the stripe down the center of the back."
+  },
+  {
+   "n": 4,
+   "stem": "Genetic drift can result in fewer types of phenotypes among a species. Which of the following describes how genetic drift can result in this change?",
+   "passage": null,
+   "choices": [
+    "It reduces genetic variation.",
+    "It decreases the size of the chromosomes.",
+    "It reduces the number of genes translated on the ribosomes.",
+    "It decreases the number of genes transcribed in the nucleus."
+   ],
+   "answer": "A",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.L.15.14",
+   "itemType": "mc",
+   "sourcePage": 50,
+   "renderNote": null,
+   "sourceItem": 40,
+   "pctCorrect": 60,
+   "reportingCategory": "Classification, Heredity, and Evolution"
+  },
+  {
+   "n": 5,
+   "stem": "How is the structure of part X related to its function?",
+   "passage": "Shown below is a cross section of a flower with one part labeled X.",
+   "choices": [
+    "Encasing the egg, it provides protective storage.",
+    "Its green color provides for efficient light absorption.",
+    "Its oval shape attracts birds searching for bugs or seeds.",
+    "Protruding from the surface, it is accessible to pollinators."
+   ],
+   "answer": "D",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.14.7",
+   "itemType": "mc",
+   "sourcePage": 51,
+   "renderNote": null,
+   "sourceItem": 41,
+   "pctCorrect": 78,
+   "reportingCategory": "Organisms, Populations, and Ecosystems",
+   "image": "fast-tests/figures/bio-41-flower-x.png",
+   "imageAlt": "Cross section of a flower: part X labels the stigma at the tip of the central stalk (pistil), which sticks up above the petals."
+  },
+  {
+   "n": 6,
+   "stem": "After fertilization occurs, a human embryo requires multiple months to complete fetal development. Which statement describes an important function of the amniotic fluid during fetal development?",
+   "passage": null,
+   "choices": [
+    "It supplies oxygen to the fetus.",
+    "It protects the fetus from injury.",
+    "It transfers nutrients to the fetus.",
+    "It separates the fetus from waste."
+   ],
+   "answer": "B",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.16.13",
+   "itemType": "mc",
+   "sourcePage": 52,
+   "renderNote": null,
+   "sourceItem": 42,
+   "pctCorrect": 33,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 7,
+   "stem": "Which of the following is a correct analysis of these data?",
+   "passage": "Some people have classified human earlobes as either being free or attached. Two sets of researchers investigated the inheritance of earlobe type by categorizing a large number of offspring from many sets of parents. The earlobe types and the results of the two investigations are shown below. FREE vs. ATTACHED EARLOBES. Investigation 1, Free/Free parents: 13 offspring with free earlobes, 1 with attached, 93% with free earlobes. Investigation 1, Free/Attached parents: 9 free, 9 attached, 50%. Investigation 1, Attached/Attached parents: 8 free, 34 attached, 19%. Investigation 2, Free/Free parents: 11 free, 21 attached, 34%. Investigation 2, Free/Attached parents: 68 free, 111 attached, 38%. Investigation 2, Attached/Attached parents: 35 free, 90 attached, 28%.",
+   "choices": [
+    "The percentage of offspring with free earlobes is similar for all sets of parents in the investigations.",
+    "A comparison of Investigation 1 and Investigation 2 shows that offspring of two parents with attached earlobes are most likely to have free earlobes.",
+    "A comparison of the investigations shows that the largest difference in the percentage of offspring with free earlobes occurs when both parents have free earlobes.",
+    "The percentage difference between offspring having free earlobes in the investigations is greater when the parents have different types of earlobes than when they have the same type of earlobes."
+   ],
+   "answer": "C",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.N.1.1",
+   "itemType": "mc",
+   "sourcePage": 53,
+   "renderNote": null,
+   "sourceItem": 43,
+   "pctCorrect": 51,
+   "reportingCategory": "Classification, Heredity, and Evolution"
+  },
+  {
+   "n": 8,
+   "stem": "Which statement best explains why patients who carry this kind of virus are prescribed a long-term treatment of more than one type of the listed medications?",
+   "passage": "Some viruses enter the human body and attack the immune system. The immune system is then unable to remove these viruses, so they remain active in the body for a long time. Scientists have developed treatments using different types of medications to remove a particular virus from the body. The chart below describes the actions of five types of these medications. ACTIONS OF MEDICATIONS. Type 1: Turns off a protein that the virus needs to make copies of itself. Type 2: Blocks the virus from entering some types of human immune cells. Type 3: Interrupts the function of a protein that the virus needs to make copies of itself. Type 4: Provides nonfunctional pieces of the building blocks that the virus uses to make copies of itself. Type 5: Disables a protein that the virus uses to insert genetic material into some types of human immune cells.",
+   "choices": [
+    "Using more than one type of these medications causes the virus to rearrange its genetic material before it is replicated.",
+    "Using more than one type of these medications prevents the virus from copying its genetic material at a faster rate than normal.",
+    "Using more than one type of these medications helps the virus enter the parts of the body that are resistant to one type of medication.",
+    "Using more than one type of these medications prevents the formation of versions of the virus that are resistant to any specific type of medication."
+   ],
+   "answer": "D",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.16.10",
+   "itemType": "mc",
+   "sourcePage": 55,
+   "renderNote": null,
+   "sourceItem": 44,
+   "pctCorrect": 49,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2026 Biology 1 EOC Test Release Support Document). Released items 37-44. 8 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [3, 5]."
+}
