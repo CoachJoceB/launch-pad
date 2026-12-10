@@ -1,0 +1,198 @@
+{
+ "testId": "eoc-bio-2027-01",
+ "title": "EOC Biology Practice, January 2027",
+ "grade": "10th",
+ "subject": "biology",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 9,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Which analysis of these data can be made?",
+   "passage": "Cancer research involves the investigation of many cell factors. One factor is the stage of the cell cycle the cancer cells are in. A scientist conducted an investigation using various forms of cancer cells to compare the percentage of cells that are in each stage of the cell cycle. The graph below shows a summary of the data from one study.",
+   "choices": [
+    "The cancer cells spend less time in the G2 stage than the control cells do.",
+    "There is a greater percentage of Cancer Y cells than Cancer X cells in the M stage.",
+    "There is a lower percentage of any type of cancer cells than the control cells in the G1 stage.",
+    "The control and Cancer Y cells spend more time in the S stage than Cancer X and Cancer Z cells do."
+   ],
+   "answer": "C",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.N.1.1",
+   "itemType": "mc",
+   "sourcePage": 3,
+   "renderNote": null,
+   "sourceItem": 1,
+   "pctCorrect": 75,
+   "reportingCategory": "Molecular and Cellular Biology",
+   "image": "fast-tests/figures/bio-01-cancer-graph.png",
+   "imageAlt": "Grouped bar graph, Cancer Cell Stages: percent of cells in stages G1, S, G2, M for Control, Cancer X, Cancer Y, and Cancer Z. In G1: Control about 80%, Cancer X about 65%, Cancer Y about 72%, Cancer Z about 45%. In S: Control about 8%, Cancer X about 17%, Cancer Y about 14%, Cancer Z about 33%. In G2: Control near 0%, Cancer X about 6%, Cancer Y about 3%, Cancer Z about 16%. In M: Control about 2%, Cancer X about 8%, Cancer Y about 3%, Cancer Z about 2%."
+  },
+  {
+   "n": 2,
+   "stem": "The process of meiosis is one way the cells of organisms prepare to divide. Which of the following is a characteristic of meiosis that results in genetic variation?",
+   "passage": null,
+   "choices": [
+    "division of somatic cells",
+    "formation of spindle fibers",
+    "replication of genetic material",
+    "crossing over of chromosomes"
+   ],
+   "answer": "D",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.16.16",
+   "itemType": "mc",
+   "sourcePage": 5,
+   "renderNote": null,
+   "sourceItem": 2,
+   "pctCorrect": 56,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 3,
+   "stem": "In 1995, scientists transferred a gene from wild rice into a type of cultivated rice. The expression of the transferred gene resulted in the cultivated rice being resistant to a specific bacterium that causes a deadly disease in rice plants. Which of the following best describes a benefit to society of this example of biotechnology?",
+   "passage": null,
+   "choices": [
+    "a reduction in the amount of nutrients removed from rice fields",
+    "a reduction in the need to apply fertilizers to rice fields",
+    "an increase in tolerance of rice for drought conditions",
+    "an increase in the production of rice for food"
+   ],
+   "answer": "D",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.16.10",
+   "itemType": "mc",
+   "sourcePage": 6,
+   "renderNote": null,
+   "sourceItem": 3,
+   "pctCorrect": 44,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 4,
+   "stem": "Three varieties of mangroves are found along the coastal regions of Florida. The red and the white mangroves inhabit the eastern and western coastal areas as far north as 29\u00b0 latitude. The black mangrove overlaps with the other two varieties and grows even farther north, up to 30\u00b0 latitude. Which of the following factors most likely contributes to the more northern aquatic range of the black mangrove?",
+   "passage": null,
+   "choices": [
+    "The black mangrove survives in colder water temperatures.",
+    "The black mangrove prefers the shallower coastal waters in the north.",
+    "The Gulf Stream provides nutrient-rich waters for the black mangrove.",
+    "The more northern waters provide the black mangrove with proper salinity levels."
+   ],
+   "answer": "A",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.17.2",
+   "itemType": "mc",
+   "sourcePage": 7,
+   "renderNote": null,
+   "sourceItem": 4,
+   "pctCorrect": 44,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 5,
+   "stem": "A patient visits a physician because of a sore throat. The physician diagnoses the patient with an infection and determines that antibiotics will not be effective. Which of these is the most likely cause of this infection?",
+   "passage": null,
+   "choices": [
+    "bacteria",
+    "fungi",
+    "protozoans",
+    "viruses"
+   ],
+   "answer": "D",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.14.52",
+   "itemType": "mc",
+   "sourcePage": 8,
+   "renderNote": null,
+   "sourceItem": 5,
+   "pctCorrect": 51,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 6,
+   "stem": "Which statement best describes the potential long-term effects on people who live in locations where these types of environmental conditions occur consistently throughout the year?",
+   "passage": "In December of 1952, the amount of smoke and sulfur dioxide in the air of London, England, dramatically increased. A thick layer of smog covered the city as a result of a lack of wind and of an increase in burning coal to provide heat. The table below shows some of the data collected during the first half of the month. AIR POLLUTANT LEVELS AND NUMBER OF DEATHS, December 1952. December 1: sulfur dioxide 98 parts per billion, smoke 257 micrograms per cubic meter, 257 deaths per day. December 3: 148, 445, 327. December 5: 375, 1096, 410. December 7: 655, 1595, 905. December 9: 452, 1212, 800. December 11: 127, 305, 545. December 13: 130, 394, 508. December 15: 135, 352, 454.",
+   "choices": [
+    "Sulfur dioxide and smoke levels that rise quickly result in more respiratory illnesses than if the levels rise slowly.",
+    "Repeated exposure to greater levels of smoke and sulfur dioxide may lead to an increased risk of respiratory problems.",
+    "The elevation of sulfur dioxide levels occurs when smoke levels are also high, leading to illnesses in younger individuals.",
+    "The most harmful level of pollutants affecting human health occurs when the amount of smoke and sulfur dioxide reach the same level."
+   ],
+   "answer": "B",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.14.6",
+   "itemType": "mc",
+   "sourcePage": 9,
+   "renderNote": null,
+   "sourceItem": 6,
+   "pctCorrect": 65,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 7,
+   "stem": "In the 1830s, Matthias Schleiden examined the structure of plant cells and Theodor Schwann examined the structure of animal cells. After discussing their findings, they proposed an early version of the cell theory. Which of the following statements best describes why developing the cell theory was a scientific process?",
+   "passage": null,
+   "choices": [
+    "They created a hypothesis that was believed by other scientists.",
+    "They provided procedures that were approved by other scientists.",
+    "They made observations that could be repeated by other scientists.",
+    "They formed a conclusion that was immediately accepted by other scientists."
+   ],
+   "answer": "C",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.N.2.1",
+   "itemType": "mc",
+   "sourcePage": 11,
+   "renderNote": null,
+   "sourceItem": 7,
+   "pctCorrect": 65,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 8,
+   "stem": "Students are asked to classify an unknown organism into the appropriate kingdom. The organism is multicellular with eukaryotic cells arranged into tissues. The cells of the organism do not have cell walls, and the organism is heterotrophic. In which of the following kingdoms should this organism most likely be placed?",
+   "passage": null,
+   "choices": [
+    "Animalia",
+    "Fungi",
+    "Plantae",
+    "Protista"
+   ],
+   "answer": "A",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.L.15.6",
+   "itemType": "mc",
+   "sourcePage": 12,
+   "renderNote": null,
+   "sourceItem": 8,
+   "pctCorrect": 55,
+   "reportingCategory": "Classification, Heredity, and Evolution"
+  },
+  {
+   "n": 9,
+   "stem": "Students are investigating the types of fish that live at different ocean depths. Which of the following describes characteristics of a fish that is best suited to live in deep ocean environments?",
+   "passage": null,
+   "choices": [
+    "a fish that is blue on the top and white on the bottom to reduce predation from above and below",
+    "a dark-colored fish that is adapted to cold water and uses a chemical light source to attract food",
+    "a blue-colored fish that feeds heavily on the types of algae that could damage a coral-reef system",
+    "a fish that relies on low-light conditions, on water with a high oxygen level, and on the use of a gas-filled chamber"
+   ],
+   "answer": "B",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.17.2",
+   "itemType": "mc",
+   "sourcePage": 13,
+   "renderNote": null,
+   "sourceItem": 9,
+   "pctCorrect": 68,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2026 Biology 1 EOC Test Release Support Document). Released items 1-9. 9 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [1]."
+}
