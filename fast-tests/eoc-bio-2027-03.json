@@ -1,0 +1,204 @@
+{
+ "testId": "eoc-bio-2027-03",
+ "title": "EOC Biology Practice, March 2027",
+ "grade": "10th",
+ "subject": "biology",
+ "source": {
+  "testPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "keyPdfUrl": "https://flfast.org/content/contentresources/en/2026%20Test%20Release%20Support%20Document%20Biology%201%20EOC_508.pdf",
+  "retrieved": "2026-12-10"
+ },
+ "itemCount": 9,
+ "items": [
+  {
+   "n": 1,
+   "stem": "Which of the following would most contribute to the increase in the amount of genetic variation that begins at point X?",
+   "passage": null,
+   "choices": [
+    "The amount of gene flow between populations of different organisms decreases.",
+    "The number of chromosomes in gametes of the remaining organisms increases.",
+    "The amount of random mating within the population of organisms decreases.",
+    "The number of DNA mutations that are beneficial to the organisms increases."
+   ],
+   "answer": "D",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.L.15.15",
+   "itemType": "mc",
+   "sourcePage": 25,
+   "renderNote": null,
+   "sourceItem": 19,
+   "pctCorrect": 51,
+   "reportingCategory": "Classification, Heredity, and Evolution",
+   "image": "fast-tests/figures/bio-19-variation-graph.png",
+   "imageAlt": "Graph over time: both population size (solid line) and genetic variation (dashed line) fall sharply, then population size rises again while genetic variation stays low; point X marks where genetic variation begins to rise."
+  },
+  {
+   "n": 2,
+   "stem": "Vacuoles are membrane-bound sacs found within the cytoplasm of both plant and animal cells. Which of the following best describes how the vacuoles in plant cells differ from the vacuoles in animal cells?",
+   "passage": null,
+   "choices": [
+    "Vacuoles in plant cells are larger than vacuoles in animal cells because they contain greater amounts of water that help support the cells.",
+    "Vacuoles in plant cells are larger than vacuoles in animal cells because they contain pigments that are vital to the process of photosynthesis.",
+    "Vacuoles in plant cells are smaller and more numerous than vacuoles in animal cells because they contain molecules that fight off foreign invaders.",
+    "Vacuoles in plant cells are smaller and stacked closer together than vacuoles in animal cells because they have proteins that transport materials throughout the cells."
+   ],
+   "answer": "A",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.14.3",
+   "itemType": "mc",
+   "sourcePage": 26,
+   "renderNote": null,
+   "sourceItem": 20,
+   "pctCorrect": 49,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 3,
+   "stem": "The heat of lava from an erupting volcano melts the remaining snow and ice on its slopes. This results in massive flows of mud and water that erode riverbanks and remove many plant species near the riverbanks. Which of the following is the most likely immediate consequence of this type of local loss of biodiversity?",
+   "passage": null,
+   "choices": [
+    "The rate of nutrient recycling would increase along riverbanks.",
+    "Secondary consumers would begin to move into areas near riverbanks.",
+    "Herbivores that feed along riverbanks would need to find food in other places.",
+    "The amount of energy available to consumers along riverbanks would increase."
+   ],
+   "answer": "C",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.17.8",
+   "itemType": "mc",
+   "sourcePage": 27,
+   "renderNote": null,
+   "sourceItem": 21,
+   "pctCorrect": 77,
+   "reportingCategory": "Organisms, Populations, and Ecosystems"
+  },
+  {
+   "n": 4,
+   "stem": "Which statement describes how the structure of the rough endoplasmic reticulum aids overall cell function?",
+   "passage": "The illustration below shows the structure of the rough endoplasmic reticulum.",
+   "choices": [
+    "The wide layers provide a site for the synthesis of spindle fibers.",
+    "The multiple folds provide ample surface area for protein synthesis.",
+    "The irregular shape allows for the engulfing of waste products for excretion.",
+    "The interconnecting membrane allows for the transport of DNA to other cell organelles."
+   ],
+   "answer": "B",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.14.2",
+   "itemType": "mc",
+   "sourcePage": 28,
+   "renderNote": null,
+   "sourceItem": 22,
+   "pctCorrect": 42,
+   "reportingCategory": "Molecular and Cellular Biology",
+   "image": "fast-tests/figures/bio-22-rough-er.png",
+   "imageAlt": "Illustration of the rough endoplasmic reticulum: stacked, folded membranes covered with small dots (ribosomes)."
+  },
+  {
+   "n": 5,
+   "stem": "Which of the following statements best relates the carrying capacity of each ecosystem to the long-term growth patterns of these two populations?",
+   "passage": "The graph below represents the growth of two different populations of a grazing vertebrate herbivore species. These populations inhabit two different ecosystems that are of similar size.",
+   "choices": [
+    "Competition for access to water is less in the ecosystem of population Y, resulting in a lower carrying capacity than the ecosystem of population X.",
+    "The ecosystem of population Y contains fewer predators that consume less prey than the ecosystem of population X, resulting in a lower carrying capacity.",
+    "Additional members of the species are more able to migrate into the ecosystem of population X, resulting in a greater carrying capacity than the ecosystem of population Y.",
+    "The ecosystem of population X receives more rain that produces greater amounts of plant growth than the ecosystem of population Y, resulting in a greater carrying capacity."
+   ],
+   "answer": "D",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.17.5",
+   "itemType": "mc",
+   "sourcePage": 29,
+   "renderNote": null,
+   "sourceItem": 23,
+   "pctCorrect": 49,
+   "reportingCategory": "Organisms, Populations, and Ecosystems",
+   "image": "fast-tests/figures/bio-23-population-graph.png",
+   "imageAlt": "Graph of population size over time: Population X (dashed line) levels off at a higher size than Population Y (solid line)."
+  },
+  {
+   "n": 6,
+   "stem": "Animals feed on plants that contain starch, which is broken down into glucose. Which of the following is the primary function glucose serves in an animal\u2019s body?",
+   "passage": null,
+   "choices": [
+    "facilitating cellular transport",
+    "providing a source of energy",
+    "regulating chemical reactions",
+    "transmitting signals between cells"
+   ],
+   "answer": "B",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.18.1",
+   "itemType": "mc",
+   "sourcePage": 31,
+   "renderNote": null,
+   "sourceItem": 24,
+   "pctCorrect": 82,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 7,
+   "stem": "Rochelle observes a slide of an onion root tip through a microscope. She wants to identify the number of cells in each phase of mitosis. Which of the following does Rochelle observe in the cells that are in metaphase?",
+   "passage": null,
+   "choices": [
+    "chromosomes that are at opposite poles of the cell",
+    "chromosomes that are aligned in the middle of the cell",
+    "chromosomes that are surrounded by the nuclear membrane of the cell",
+    "chromosomes that are located between the equator and the poles of the cell"
+   ],
+   "answer": "B",
+   "domain": "Molecular and Cellular Biology",
+   "standard": "SC.912.L.16.14",
+   "itemType": "mc",
+   "sourcePage": 32,
+   "renderNote": null,
+   "sourceItem": 25,
+   "pctCorrect": 55,
+   "reportingCategory": "Molecular and Cellular Biology"
+  },
+  {
+   "n": 8,
+   "stem": "Early scientists observed that flies developed from food sources. They formed the idea that organisms can grow from nonliving matter. Later scientists showed that organisms did not grow in sterilized food that was covered, but they did grow if the sterilized food was uncovered. These scientists formed the idea that living organisms can only be reproduced from other living organisms. Which of the following best describes why the work of these later scientists meets the criteria to be considered science?",
+   "passage": null,
+   "choices": [
+    "The later scientists controlled the variables of an experiment instead of relying on observations.",
+    "The later scientists were trained in how to make an observation instead of how to form a hypothesis.",
+    "The later scientists based their conclusion on logic and reasoning instead of gathering additional evidence.",
+    "The later scientists presented a specific set of evidence instead of forming a valid conclusion for a wide range of situations."
+   ],
+   "answer": "A",
+   "domain": "Classification, Heredity, and Evolution",
+   "standard": "SC.912.N.2.1",
+   "itemType": "mc",
+   "sourcePage": 33,
+   "renderNote": null,
+   "sourceItem": 26,
+   "pctCorrect": 42,
+   "reportingCategory": "Classification, Heredity, and Evolution"
+  },
+  {
+   "n": 9,
+   "stem": "Which label in this food web represents the transfer of the greatest amount of the original energy?",
+   "passage": "The food web below shows different energy pathways. Food Web Mouse 4 1 Spider Praying Mantis 3 Grasshopper 2 Vegetation Four of the pathways are labeled.",
+   "choices": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "domain": "Organisms, Populations, and Ecosystems",
+   "standard": "SC.912.L.17.9",
+   "itemType": "mc",
+   "sourcePage": 34,
+   "renderNote": null,
+   "sourceItem": 27,
+   "pctCorrect": 65,
+   "reportingCategory": "Organisms, Populations, and Ecosystems",
+   "image": "fast-tests/figures/bio-27-food-web.png",
+   "imageAlt": "Food web: arrows point from Vegetation to Grasshopper (label 2) and to Mouse; from Grasshopper to Praying Mantis, to Spider (label 3), and to Mouse (label 1); from Spider to Praying Mantis and to Mouse (label 4); from Praying Mantis to Mouse."
+  }
+ ],
+ "unrendered": [],
+ "notes": "Monthly timed stimulus set from the official FLDOE released EOC items (2026 Biology 1 EOC Test Release Support Document). Released items 19-27. 9 questions, 40-minute soft timer (warning only, never auto-submit). Tutor available during the set via the existing FAST tutor box; the timer does not pause for tutor use. Figure items in this set (images in fast-tests/figures/): [1, 4, 5, 9]."
+}
