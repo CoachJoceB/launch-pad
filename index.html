@@ -3359,11 +3359,18 @@ async function renderBoardInner(){
         devo.wordSyn = devoWord.syn;
         devo.wordAnt = devoWord.ant;
       } else if(wd === 5){
-        // Friday: review all 4 theme words
+        // Friday: review all 4 theme words. Compose the whole card from
+        // this week so reflection/prayer/intention/scripture match the
+        // review words instead of the legacy Friday entry.
         const week = (typeof MM_DEVOTIONAL_52 !== 'undefined') ? MM_DEVOTIONAL_52.find(w => w.w === weekNum) : null;
         if(week && week.words){
           const words = week.words.map(w=>w.word).join(', ');
           devo.wordOfDay = 'Review: ' + words;
+          devo.reflection = "Which of this week's words did you live out best: " + words + "?";
+          devo.prayer = "Lord, help me finish this week strong and carry what I learned into the week ahead. Amen.";
+          devo.intention = "Today I finish the week as strong as I started it.";
+          const thu = week.days && week.days[3];
+          if(thu && thu.scripture) devo.scripture = thu.scripture + (thu.scriptureText ? ' — "' + thu.scriptureText + '"' : '');
         }
       }
       // 52-week devotional content (Mon-Thu)
@@ -10415,8 +10422,18 @@ function buildFullDayHTML(dateObj, content, checks, weekWords, wsResponses, ceRe
         devo.wordSyn = devoWord.syn;
         devo.wordAnt = devoWord.ant;
       } else if(wd === 5){
+        // Friday: review all 4 theme words; whole card from this week
+        // (matches the live board) so nothing mismatches the review words.
         const week = (typeof MM_DEVOTIONAL_52 !== 'undefined') ? MM_DEVOTIONAL_52.find(w => w.w === eraWeek) : null;
-        if(week && week.words) devo.wordOfDay = 'Review: ' + week.words.map(w=>w.word).join(', ');
+        if(week && week.words){
+          const words = week.words.map(w=>w.word).join(', ');
+          devo.wordOfDay = 'Review: ' + words;
+          devo.reflection = "Which of this week's words did you live out best: " + words + "?";
+          devo.prayer = "Lord, help me finish this week strong and carry what I learned into the week ahead. Amen.";
+          devo.intention = "Today I finish the week as strong as I started it.";
+          const thu = week.days && week.days[3];
+          if(thu && thu.scripture) devo.scripture = thu.scripture + (thu.scriptureText ? ' — "' + thu.scriptureText + '"' : '');
+        }
       }
       const devDay = mm52Devotional(eraWeek, wd);
       if(devDay){
@@ -14419,7 +14436,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261211a';
+const APP_VERSION = '20261211b';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
