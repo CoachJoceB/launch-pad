@@ -2441,7 +2441,14 @@ function spSchoolDayIndex(date){
   }
   return Math.max(0, idx);
 }
-function spCurrentWeek(){ return Math.min(36, Math.floor(spSchoolDayIndex(spBoardDate()) / 5) + 1); }
+function spCurrentWeek(){
+  let w = Math.floor(spSchoolDayIndex(spBoardDate()) / 5) + 1;
+  // Week 1 repeated Dec 7-11, 2026: Week 2 content launched Dec 10, so
+  // that week's lessons were still Week 1. Spanish runs one week behind
+  // from Dec 7 onward so each Friday test matches the week's lessons.
+  if(spBoardDate() >= new Date(2026, 11, 7)) w = Math.max(1, w - 1);
+  return Math.min(36, w);
+}
 function spWeekData(w){ return (w && w > 1 && SP_WEEKS[w]) ? SP_WEEKS[w] : null; }
 function spWeekLabel(w){
   const d = spWeekData(w);
@@ -3616,7 +3623,7 @@ async function renderBoardInner(){
       const status = t && t.graded ? 'Graded · Rubric average ' + t.rubricAvg + ' of 3' : (t && t.status === 'submitted' ? 'Submitted · grading pending' : 'Not submitted yet');
       spRows.push('<div class="info-line" style="align-items:center;gap:8px;"><span style="font-weight:600;">' + esc(firstName(s.name)) + '</span><span style="display:flex;gap:8px;align-items:center;"><span style="font-size:13px;color:var(--ink-soft);">' + esc(status) + '</span><button type="button" class="btn btn-primary" data-openspanish="' + escAttr(s.id) + '" style="padding:7px 14px;">Open Spanish test</button></span></div>');
     }
-    spanishTestCardHTML = '<div class="card" style="margin-bottom:16px;"><div class="word-badge">Spanish · Week 1 Speaking Test</div><p style="font-size:14px;line-height:1.5;margin-top:8px;">Recorded introduction, four surprise questions heard in English and answered in Spanish, and a numbers listening check. Submitted tests are graded automatically.</p>' + spRows.join('') + '</div>';
+    spanishTestCardHTML = '<div class="card" style="margin-bottom:16px;"><div class="word-badge">Spanish · Week ' + spCurrentWeek() + ' Speaking Test</div><p style="font-size:14px;line-height:1.5;margin-top:8px;">Recorded introduction, four surprise questions heard in English and answered in Spanish, and a numbers listening check. Submitted tests are graded automatically.</p>' + spRows.join('') + '</div>';
   }
 
   let fridayTodoHTML = '';
@@ -14436,7 +14443,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261211b';
+const APP_VERSION = '20261211c';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
