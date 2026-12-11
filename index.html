@@ -3943,8 +3943,7 @@ async function renderBoardInner(){
       ${statesHTML ? `<div style="margin-bottom:16px;">${statesHTML}</div>` : ''}
       <div class="students-grid" style="margin-bottom:16px;">${studentsHTML}</div>
       `}
-      ${boardStudents.some(function(s){ return s.id === 's3'; }) ? '<div id="sat-log-slot"></div>' : ''}
-      ${boardStudents.some(function(s){ return s.id === 's2'; }) ? '<div id="psat89-log-slot"></div>' : ''}
+      <!-- SAT/PSAT practice logs removed from main board (Jocelyn, Dec 10, 2026); scores still recorded, not shown to kids here -->
     </section>
 
     <footer class="buzzer-strip" style="flex-wrap:wrap;gap:10px;">
@@ -14418,7 +14417,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261210b';
+const APP_VERSION = '20261210c';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
