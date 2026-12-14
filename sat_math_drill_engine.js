@@ -186,6 +186,9 @@ function satMathDrillCardForStudent(dateStr, student){
   var band = student.band || '';
   if(!band && typeof mm52BandForGrade === 'function' && student.grade) band = mm52BandForGrade(student.grade);
   if(band && band !== '912') return '';
+  /* Phase 1 Week 1 replaces this slot for Daniel on Jan 6, 2027
+     (see SAT_PHASE1_REPLACED_SLOTS in sat-phase1-week1.js). */
+  if(typeof satPhase1ReplacesSlot === 'function' && satPhase1ReplacesSlot(student.id, dateStr, 'math')) return '';
   var drill = satMathDrillForDate(dateStr);
   if(!drill) return '';
   return satMathDrillCardHTML(drill, student);
