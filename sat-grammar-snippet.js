@@ -65,6 +65,9 @@ function satGrammarDrillCardHTML(studentId){
   var dateStr = (typeof state !== 'undefined' && state.dateStr) ? state.dateStr : '';
   var drill = satGrammarDrillForDate(dateStr);
   if(!drill) return '';
+  /* Phase 1 Week 1 replaces this slot for Daniel on Jan 5 and 7, 2027
+     (see SAT_PHASE1_REPLACED_SLOTS in sat-phase1-week1.js). */
+  if(typeof satPhase1ReplacesSlot === 'function' && satPhase1ReplacesSlot(studentId, dateStr, 'grammar')) return '';
   var student = null;
   if(typeof state !== 'undefined' && state.students){
     for(var i = 0; i < state.students.length; i++){
@@ -150,6 +153,7 @@ function openSatGrammarDrill(drillId, studentId){
     }
   }
   if(!drill){ satGrToast('This drill is not loaded yet.'); return; }
+  if(typeof satPhase1ReplacesSlot === 'function' && satPhase1ReplacesSlot(studentId, drill.date, 'grammar')) return;
   var overlay = document.getElementById('satGrammarOverlay');
   if(!overlay){
     overlay = document.createElement('div');
