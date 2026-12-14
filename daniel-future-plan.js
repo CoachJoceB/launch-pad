@@ -38,7 +38,11 @@ var FUTURE_PLAN_WEEKS = [
   ]},
   { week: '2027-01-04', label: 'Jan 4-10, 2027', items: [
     { date: '2027-01-04', key: 'log-scores', label: 'Log your practice SAT and ACT scores on My Future' },
-    { date: '2027-01-06', key: 'first-hours', label: 'Pick one service project and log your first 2 hours' }
+    { date: '2027-01-04', key: 'sat-p1-mon', label: 'SAT Phase 1 drill: Reading and Writing pacing, grammar first, 70 sec cap, zero blanks' },
+    { date: '2027-01-05', key: 'sat-p1-tue', label: 'SAT Phase 1 drill: Math geometry block, 95 sec cap, Desmos allowed' },
+    { date: '2027-01-06', key: 'first-hours', label: 'Pick one service project and log your first 2 hours' },
+    { date: '2027-01-06', key: 'sat-p1-wed', label: 'SAT Phase 1 drill: Vocabulary in context and purpose/claims, 60 and 90 sec caps' },
+    { date: '2027-01-07', key: 'sat-p1-thu', label: 'SAT Phase 1 drill: Math timed skills, two-pass method, 95 sec cap' }
   ]},
   { week: '2027-01-11', label: 'Jan 11-17, 2027', items: [
     { date: '2027-01-11', key: 'hours-jan', label: 'Log 3 more service hours (January total: 5)' },
