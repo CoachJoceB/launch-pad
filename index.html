@@ -422,6 +422,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
 <script src="mm_weeks_912.js"></script>
 <script src="sat_grammar_drills_912.js"></script>
 <script src="sat-grammar-snippet.js"></script>
+<script src="sat-phase1-week1.js"></script>
 <script src="denison-data.js"></script>
 <script src="denison-snippet.js"></script>
 <script src="mm_devotional_52.js"></script>
@@ -3842,6 +3843,7 @@ async function renderBoardInner(){
     const studentSeuHTML = (s.showSeu && seuGroups.length) ? seuCardsHTML(seuGroups) : '';
     const studentLessonHTML = buildLessonCardHTML(s.id);
     const studentGrammarHTML = satGrammarDrillCardHTML(s.id);
+    const studentPhase1HTML = (typeof satPhase1CardHTML === 'function') ? satPhase1CardHTML(s.id) : '';
     const studentDenisonHTML = denisonMathCardHTML(s.id);
     const ceResp = currentEventResponses[s.id] || {headline:'', summary:''};
     const currentEventFieldsHTML = isTestDay ? '' : `
@@ -3855,6 +3857,7 @@ async function renderBoardInner(){
     const academicsHTML = isTestDay ? '' : `
         ${studentLessonHTML ? `<div style="margin-top:12px;">${studentLessonHTML}</div>` : ''}
         ${studentGrammarHTML ? `<div style="margin-top:12px;">${studentGrammarHTML}</div>` : ''}
+        ${studentPhase1HTML ? `<div style="margin-top:12px;">${studentPhase1HTML}</div>` : ''}
         ${studentDenisonHTML ? `<div style="margin-top:12px;">${studentDenisonHTML}</div>` : ''}
         <div class="mini-lbl" style="margin-top:12px;">Academics</div>
         <div class="subjects-grid" style="grid-template-columns:1fr;margin-top:6px;">
@@ -3978,6 +3981,10 @@ async function renderBoardInner(){
     if(!daniel) return;
     var drill = satMathDrillForDate(toDateStr(state.schoolDate));
     if(!drill) return;
+    // Phase 1 Week 1 replaces the Mon Jan 4 and Wed Jan 6, 2027 math
+    // slots for Daniel (SAT_PHASE1_REPLACED_SLOTS in sat-phase1-week1.js).
+    // Fri Jan 8 is not listed, so it still renders.
+    if(typeof satPhase1ReplacesSlot === 'function' && satPhase1ReplacesSlot(daniel.id, drill.date, 'math')) return;
     var sections = board.querySelectorAll('section.qtr');
     var q2 = sections[1]; // Q2 section: Life Skills & Drills (Mon-Thu) / Weekly Test (Fri)
     if(!q2) return;
@@ -14443,7 +14450,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261211c';
+const APP_VERSION = '20261214a';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
