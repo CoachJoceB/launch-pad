@@ -423,6 +423,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
 <script src="sat_grammar_drills_912.js"></script>
 <script src="sat-grammar-snippet.js"></script>
 <script src="sat-phase1-week1.js"></script>
+<script src="dj-review-day.js"></script>
 <script src="denison-data.js"></script>
 <script src="denison-snippet.js"></script>
 <script src="mm_devotional_52.js"></script>
@@ -3193,7 +3194,7 @@ function testingDayHTML(dateObj){
     '2026-12-16': {
       '35':  { name:'Statewide Science, Grade 5', detail:'Florida Statewide Science Assessment, Grade 5. Take it right here with the Start button below. The 2025 released test is linked below.', link:FAST_2025_URL, linkLabel:'Open 2025 released tests', testId:'fast-g5-science' },
       '68':  { name:'Make-up / review', detail:'Finish any unfinished FAST section, then review missed items with the answer key.', link:FAST_HUB_URL, linkLabel:'Open FAST practice tests', testId:null, makeupTestIds:['fast-g8-math','fast-g8-ela'] },
-      '912': { name:'Review / buffer', detail:'Review your SAT and ACT results and redo the questions you missed.', link:PRINCETON_URL, linkLabel:'Open Princeton Review account' }
+      '912': { name:'Curated SAT and ACT review day', detail:'Six review blocks in priority order below, about 70 minutes plus breaks. Princeton Review redo is optional after the blocks.', link:PRINCETON_URL, linkLabel:'Open Princeton Review account (optional redo)' }
     }
   }[ds];
   const cards = visibleStudents().map(function(s){
@@ -3207,7 +3208,8 @@ function testingDayHTML(dateObj){
       + (t.makeupTestIds ? '<div data-fasttest-makeup="' + escAttr(s.id) + '" style="margin-top:10px;"></div>' : '')
       + (t.princetonKind ? '<div style="margin-top:8px;"><button type="button" class="btn btn-primary" data-princeton="' + escAttr(t.princetonKind) + '" data-student="' + escAttr(s.id) + '" data-date="' + escAttr(ds) + '" style="padding:8px 16px;">' + esc(t.linkLabel) + '</button></div>' : '')
       + (!t.princetonKind && t.link ? '<div style="margin-top:8px;"><a href="' + escAttr(t.link) + '" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">' + esc(t.linkLabel) + '</a></div>' : '')
-      + '</div>';
+      + '</div>'
+      + ((typeof djReviewDayCardHTML === 'function') ? djReviewDayCardHTML(s.id, ds) : '');
   }).join('');
   return '<div class="weekend-card" style="max-width:800px;margin:0 auto;">'
     + '<h2>📝 Testing Day</h2>'
@@ -14450,7 +14452,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261214a';
+const APP_VERSION = '20261215a';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
