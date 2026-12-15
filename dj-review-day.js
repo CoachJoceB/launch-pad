@@ -2,7 +2,7 @@
    Jocelyn Dec 15, 2026: redo the EXACT Princeton Review questions.
    No Princeton question text is copied here. He answers each exact
    question inside his Princeton Review account review, then checks it
-   off here, records his new answer first, marks right or wrong, and
+   off here, covers Princeton's immediately shown answers, records his new answer, uncovers, marks right or wrong, and
    tags the error type. About 80 minutes of caps plus breaks.
    SAT Dec 14: 670, 44 blanks, writing never attempted.
    ACT Dec 15: composite 17, 2 blanks, guessing tails.
@@ -17,7 +17,7 @@ function djRvItems(prefix, list){
 }
 var DJ_REVIEW_BLOCKS = [
   { id: 'rv-sat-writing', title: 'Block 1: SAT writing, first attempt', cap: 70, report: DJ_SAT_REPORT, reportLabel: 'Open SAT report in Princeton Review',
-    teach: 'You never reached these on Monday. This is a timed first attempt, not a redo. Open the SAT report, go to Reading and Writing Module 1, questions 14 to 27. Grammar and transitions first, 70 seconds each. Write your answer here before you look at the correct answer or explanation.',
+    teach: 'You never reached these on Monday. This is a timed first attempt, not a redo. Open the SAT report, go to Reading and Writing Module 1, questions 14 to 27. Grammar and transitions first, 70 seconds each. Princeton shows the correct answer (green), your old answer (red), and the explanation the moment a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters too, so do not hover. Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong.',
     items: djRvItems('satw', [
       ['SAT R&W Module 1 Q14','Transitions'],['SAT R&W Module 1 Q15','Transitions'],['SAT R&W Module 1 Q16','Transitions'],
       ['SAT R&W Module 1 Q17','Pronouns'],['SAT R&W Module 1 Q18','Complete sentences'],['SAT R&W Module 1 Q19','Connecting clauses'],
@@ -26,7 +26,7 @@ var DJ_REVIEW_BLOCKS = [
       ['SAT R&W Module 1 Q26','Transitions'],['SAT R&W Module 1 Q27','Transitions']
     ]) },
   { id: 'rv-sat-rw', title: 'Block 2: SAT Reading and Writing misses, redo cold', cap: 70, report: DJ_SAT_REPORT, reportLabel: 'Open SAT report in Princeton Review',
-    teach: 'Exact questions you missed Monday. Cover or scroll past the correct answer and explanation. Redo cold, write your new answer here first, then reveal and mark right or wrong. Vocabulary: predict your own word before the choices.',
+    teach: 'Exact questions you missed Monday. Princeton shows the correct answer (green), your old answer (red), and the explanation the moment a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters too, so do not hover. Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong. Vocabulary: predict your own word before the choices.',
     items: djRvItems('satrw', [
       ['SAT R&W Module 1 Q3','Vocabulary'],['SAT R&W Module 1 Q4','Vocabulary'],['SAT R&W Module 1 Q5','Vocabulary'],
       ['SAT R&W Module 1 Q6','Vocabulary'],['SAT R&W Module 1 Q7','Purpose'],['SAT R&W Module 1 Q11','Claims'],
@@ -34,7 +34,7 @@ var DJ_REVIEW_BLOCKS = [
       ['SAT R&W Module 2 Q12','Claims']
     ]) },
   { id: 'rv-sat-math', title: 'Block 3: SAT Math misses, redo cold', cap: 95, report: DJ_SAT_REPORT, reportLabel: 'Open SAT report in Princeton Review',
-    teach: 'Exact Math questions you missed Monday, geometry first in your head: angles, triangles, circles. Use Desmos where it helps. 95 seconds each. Write your new answer here before revealing the explanation. Then take a 5 minute break.',
+    teach: 'Exact Math questions you missed Monday, geometry first in your head: angles, triangles, circles. Use Desmos where it helps. 95 seconds each. Princeton shows the correct answer (green), your old answer (red), and the explanation the moment a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters too, so do not hover. Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong. Then take a 5 minute break.',
     items: djRvItems('satm', [
       ['SAT Math Module 1 Q11','Geometry'],['SAT Math Module 1 Q12','Geometry'],['SAT Math Module 1 Q13','Geometry'],
       ['SAT Math Module 1 Q14','Geometry'],['SAT Math Module 2 Q3','Geometry'],['SAT Math Module 2 Q7','Geometry'],
@@ -44,7 +44,7 @@ var DJ_REVIEW_BLOCKS = [
       ['SAT Math Module 2 Q17','Working with data']
     ]) },
   { id: 'rv-act-english', title: 'Block 4: ACT English misses, redo cold', cap: 45, report: DJ_ACT_REPORT, reportLabel: 'Open ACT report in Princeton Review',
-    teach: 'Exact English questions you missed Tuesday. Clauses and commas first. Shortest correct answer usually wins. 45 seconds each. Write your new answer here before revealing.',
+    teach: 'Exact English questions you missed Tuesday. Clauses and commas first. Shortest correct answer usually wins. 45 seconds each. Princeton shows the correct answer (green), your old answer (red), and the explanation the moment a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters too, so do not hover. Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong.',
     items: djRvItems('acte', [
       ['ACT English Q8','Clauses: conjunctions'],['ACT English Q27','Clauses: conjunctions'],['ACT English Q30','Clauses: conjunctions'],
       ['ACT English Q10','Commas: unnecessary info'],['ACT English Q28','Commas: unnecessary info'],
@@ -52,7 +52,7 @@ var DJ_REVIEW_BLOCKS = [
       ['ACT English Q19','Subject-verb agreement'],['ACT English Q29','Diction']
     ]) },
   { id: 'rv-act-math', title: 'Block 5: ACT Math misses, functions and coordinate geometry', cap: 67, report: DJ_ACT_REPORT, reportLabel: 'Open ACT report in Princeton Review',
-    teach: 'Functions were 0 of 6 and coordinate geometry 0 of 5. Exact questions, redo cold. Plug in step by step, graph when stuck. About 67 seconds each. Write your new answer here before revealing. Then take a 5 minute break.',
+    teach: 'Functions were 0 of 6 and coordinate geometry 0 of 5. Exact questions, redo cold. Plug in step by step, graph when stuck. About 67 seconds each. Princeton shows the correct answer (green), your old answer (red), and the explanation the moment a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters too, so do not hover. Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong. Then take a 5 minute break.',
     items: djRvItems('actm', [
       ['ACT Math Q5','Functions'],['ACT Math Q8','Functions'],['ACT Math Q24','Functions'],
       ['ACT Math Q27','Functions'],['ACT Math Q36','Functions'],['ACT Math Q42','Functions'],
@@ -60,7 +60,7 @@ var DJ_REVIEW_BLOCKS = [
       ['ACT Math Q38','Conics'],['ACT Math Q44','Lines']
     ]) },
   { id: 'rv-act-reading', title: 'Block 6: ACT Reading, locating details', cap: 90, report: DJ_ACT_REPORT, reportLabel: 'Open ACT report in Princeton Review',
-    teach: 'Locating details was 2 of 10. Keyword hunt: find the exact words in the passage, read that sentence only, answer from it. 90 seconds each. Write your new answer here before revealing.',
+    teach: 'Locating details was 2 of 10. Keyword hunt: find the exact words in the passage, read that sentence only, answer from it. 90 seconds each. Princeton shows the correct answer (green), your old answer (red), and the explanation the moment a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters too, so do not hover. Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong.',
     items: djRvItems('actr', [
       ['ACT Reading Q6','Locating significant details'],['ACT Reading Q8','Locating significant details'],
       ['ACT Reading Q15','Locating significant details'],['ACT Reading Q16','Locating significant details'],
@@ -68,7 +68,7 @@ var DJ_REVIEW_BLOCKS = [
       ['ACT Reading Q31','Locating significant details'],['ACT Reading Q33','Locating significant details']
     ]) },
   { id: 'rv-sat-writing2', title: 'Bonus Block: SAT Module 2 writing, if time', cap: 70, report: DJ_SAT_REPORT, reportLabel: 'Open SAT report in Princeton Review',
-    teach: 'Only if you finish the six blocks with time and energy left. Same rules: timed first attempt, answer written here before revealing.',
+    teach: 'Only if you finish the six blocks with time and energy left. Same rules: timed first attempt, Princeton shows the correct answer (green), your old answer (red), and the explanation the moment a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters too, so do not hover. Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong.',
     items: djRvItems('satw2', [
       ['SAT R&W Module 2 Q14','Claims and conclusions'],['SAT R&W Module 2 Q15','Conclusions'],['SAT R&W Module 2 Q16','Conclusions'],
       ['SAT R&W Module 2 Q17','Pronouns'],['SAT R&W Module 2 Q18','Complete sentences'],['SAT R&W Module 2 Q19','Connecting clauses'],
@@ -102,9 +102,10 @@ function djReviewDayCardHTML(studentId, dateStr){
     + '<div class="word-badge">Curated redo day &middot; ' + totalQ + ' exact questions &middot; about 80 minutes plus breaks</div>'
     + '<h3 style="margin:8px 0 4px;">Redo the exact Princeton questions</h3>'
     + '<p style="font-size:13.5px;line-height:1.5;margin:0;"><strong>How you answer:</strong> open the block here, then open the Princeton report link inside it. '
-    + 'Find the exact question listed. <strong>Cover or scroll past the correct answer and explanation. Redo it cold.</strong> '
-    + 'Type your new answer in the launch pad box for that question <strong>before</strong> you reveal the explanation. '
-    + 'Then reveal, mark Right or Wrong here, tag the error type if you missed, and check it off. '
+    + 'Princeton shows the correct answer in green, your old answer in red, and the explanation as soon as a question opens. There is no hide or redo mode. '
+    + 'Hovering a question number shows the answer letters too, so <strong>do not hover</strong>. '
+    + '<strong>Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo it cold.</strong> '
+    + 'Type your new answer in the launch pad box for that question, <strong>then uncover</strong>, mark Right or Wrong here, tag the error type if you missed, and check it off. '
     + 'Work blocks in order. Break 5 minutes after Block 3 and after Block 5.</p>'
     + rows + '</div>';
 }
@@ -156,7 +157,7 @@ function openDjReviewBlock(blockId, studentId){
         + '<input type="checkbox" data-dj-rv-done="' + djRvEscAttr(it.id) + '"' + (r.done ? ' checked' : '') + ' style="margin-top:3px;">'
         + '<span><strong>' + djRvEsc(it.label) + '</strong> <span style="color:var(--ink-soft);font-size:13px;">' + djRvEsc(it.skill) + ' &middot; ' + block.cap + ' sec cap</span></span></label>'
         + '<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;align-items:center;">'
-        + '<input type="text" data-dj-rv-answer="' + djRvEscAttr(it.id) + '" value="' + djRvEscAttr(r.answer || '') + '" placeholder="Your new answer, before revealing" aria-label="Your new answer for ' + djRvEscAttr(it.label) + '" style="flex:1;min-width:200px;padding:8px;border:1.5px solid var(--line-light);border-radius:8px;font-size:14px;">'
+        + '<input type="text" data-dj-rv-answer="' + djRvEscAttr(it.id) + '" value="' + djRvEscAttr(r.answer || '') + '" placeholder="Your new answer, before uncovering" aria-label="Your new answer for ' + djRvEscAttr(it.label) + '" style="flex:1;min-width:200px;padding:8px;border:1.5px solid var(--line-light);border-radius:8px;font-size:14px;">'
         + '<button type="button" class="btn btn-ghost" data-dj-rv-result="' + djRvEscAttr(it.id) + ':right" style="padding:6px 12px;' + (r.result === 'right' ? 'font-weight:800;' : '') + '">Right</button>'
         + '<button type="button" class="btn btn-ghost" data-dj-rv-result="' + djRvEscAttr(it.id) + ':wrong" style="padding:6px 12px;' + (r.result === 'wrong' ? 'font-weight:800;' : '') + '">Wrong</button>'
         + '<span data-dj-rv-result-slot="' + djRvEscAttr(it.id) + '" style="font-weight:700;font-size:13px;">' + (r.result ? djRvEsc(r.result) : '') + '</span></div>'
@@ -173,8 +174,8 @@ function openDjReviewBlock(blockId, studentId){
       + '<div id="dj-rv-progress" style="font-size:13px;color:var(--ink-soft);"></div></div>'
       + '<button type="button" class="btn btn-ghost" data-dj-rv-close="1">Close</button></div>'
       + '<p style="font-size:14.5px;line-height:1.55;margin:10px 0 0;">' + djRvEsc(block.teach) + '</p>'
-      + '<p style="font-size:13.5px;line-height:1.5;margin:8px 0 0;"><strong>Warning:</strong> Princeton review shows your old answer, the correct answer, and the explanation. '
-      + 'Cover them or scroll past. Type your new answer here first, then reveal.</p>'
+      + '<p style="font-size:13.5px;line-height:1.5;margin:8px 0 0;"><strong>Warning:</strong> Princeton shows the correct answer (green), your old answer (red), and the explanation immediately when a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters, so do not hover. '
+      + 'Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong.</p>'
       + '<div style="margin-top:12px;"><a class="btn btn-primary" href="' + djRvEscAttr(block.report) + '" target="_blank" rel="noopener" style="display:inline-block;">' + djRvEsc(block.reportLabel) + '</a></div>'
       + rows;
     drawProgress();
