@@ -88,6 +88,181 @@ function djRvEscAttr(s){
 }
 function djRvKey(blockId, studentId){ return 'dj-review-day:' + DJ_REVIEW_DATE + ':' + blockId + ':' + studentId; }
 
+
+var DJ_RV_TAGS = ['rule','concept','setup','arithmetic','time','guess'];
+function djRvReportKey(studentId){ return 'dj-review-day:' + DJ_REVIEW_DATE + ':report:' + (studentId || 's3'); }
+function djRvPct(r, n){ return n ? Math.round(100 * r / n) + '%' : 'n/a'; }
+function djRvBuildReport(records){
+  var report = { date: DJ_REVIEW_DATE, generatedAt: new Date().toISOString(),
+    totals: { total: 0, done: 0, right: 0, wrong: 0, unmarked: 0 },
+    blocks: [], skills: {}, tags: {}, stillWrong: [], incomplete: [] };
+  DJ_RV_TAGS.forEach(function(t){ report.tags[t] = 0; });
+  report.tags.untagged = 0;
+  DJ_REVIEW_BLOCKS.forEach(function(b, bi){
+    var rec = records[b.id] || { items: {} };
+    var br = { id: b.id, title: b.title, capSeconds: b.cap, bonus: bi >= 6,
+      total: b.items.length, done: 0, right: 0, wrong: 0, unmarked: 0, skills: {}, tags: {}, stillWrong: [] };
+    DJ_RV_TAGS.forEach(function(t){ br.tags[t] = 0; });
+    br.tags.untagged = 0;
+    b.items.forEach(function(it){
+      var r = (rec.items && rec.items[it.id]) || {};
+      if(!report.skills[it.skill]) report.skills[it.skill] = { total: 0, done: 0, right: 0, wrong: 0 };
+      if(!br.skills[it.skill]) br.skills[it.skill] = { total: 0, done: 0, right: 0, wrong: 0 };
+      report.totals.total++; br.total = b.items.length;
+      report.skills[it.skill].total++; br.skills[it.skill].total++;
+      if(r.done){ report.totals.done++; br.done++; report.skills[it.skill].done++; br.skills[it.skill].done++; }
+      if(r.result === 'right'){ report.totals.right++; br.right++; report.skills[it.skill].right++; br.skills[it.skill].right++; }
+      else if(r.result === 'wrong'){
+        report.totals.wrong++; br.wrong++; report.skills[it.skill].wrong++; br.skills[it.skill].wrong++;
+        var tag = (r.tag && report.tags.hasOwnProperty(r.tag)) ? r.tag : 'untagged';
+        report.tags[tag]++; br.tags[tag]++;
+        var entry = { question: it.label, skill: it.skill, block: b.title, capSeconds: b.cap, tag: tag, newAnswer: r.answer || '' };
+        report.stillWrong.push(entry); br.stillWrong.push(entry);
+      } else {
+        report.totals.unmarked++; br.unmarked++;
+        report.incomplete.push({ question: it.label, skill: it.skill, block: b.title });
+      }
+    });
+    br.accuracy = djRvPct(br.right, br.right + br.wrong);
+    report.blocks.push(br);
+  });
+  report.totals.accuracy = djRvPct(report.totals.right, report.totals.right + report.totals.wrong);
+  Object.keys(report.skills).forEach(function(k){
+    var v = report.skills[k]; v.accuracy = djRvPct(v.right, v.right + v.wrong);
+  });
+  report.text = djRvReportText(report);
+  return report;
+}
+function djRvReportText(report){
+  var L = [];
+  L.push('DJ Review Day Report, ' + report.date);
+  L.push('Generated ' + report.generatedAt);
+  L.push('Overall: ' + report.totals.right + ' right, ' + report.totals.wrong + ' wrong, ' +
+    report.totals.done + ' checked off of ' + report.totals.total + ', accuracy ' + report.totals.accuracy +
+    ' on marked questions, ' + report.totals.unmarked + ' unmarked.');
+  L.push('');
+  L.push('By block:');
+  report.blocks.forEach(function(b){
+    L.push('- ' + b.title + ' (' + b.capSeconds + ' sec cap): ' + b.right + ' right, ' + b.wrong +
+      ' wrong, ' + b.done + '/' + b.total + ' checked off, accuracy ' + b.accuracy + '.');
+  });
+  L.push('');
+  L.push('By skill:');
+  Object.keys(report.skills).sort().forEach(function(k){
+    var v = report.skills[k];
+    L.push('- ' + k + ': ' + v.right + ' right, ' + v.wrong + ' wrong of ' + v.total + ', accuracy ' + v.accuracy + '.');
+  });
+  L.push('');
+  L.push('Error tags on wrong answers: ' + DJ_RV_TAGS.concat(['untagged']).map(function(t){
+    return t + ' ' + report.tags[t];
+  }).join(', ') + '.');
+  L.push('');
+  L.push('Still wrong, redo next (' + report.stillWrong.length + '):');
+  if(!report.stillWrong.length) L.push('- None marked wrong.');
+  report.stillWrong.forEach(function(e){
+    L.push('- ' + e.question + ' (' + e.skill + ', ' + e.capSeconds + ' sec cap, tag: ' + e.tag +
+      (e.newAnswer ? ', new answer: ' + e.newAnswer : '') + ')');
+  });
+  if(report.incomplete.length){
+    L.push('');
+    L.push('Not yet marked (' + report.incomplete.length + '): ' +
+      report.incomplete.map(function(e){ return e.question; }).join('; '));
+  }
+  L.push('');
+  L.push('Note: exact Princeton question IDs only. No Princeton question text is stored in the launch pad.');
+  return L.join('\n');
+}
+function djRvLoadRecords(studentId){
+  var records = {};
+  var jobs = DJ_REVIEW_BLOCKS.map(function(b){
+    if(typeof storageGet !== 'function') return Promise.resolve();
+    return Promise.resolve().then(function(){ return storageGet(djRvKey(b.id, studentId || 's3')); })
+      .then(function(saved){ records[b.id] = saved || { items: {} }; })
+      .catch(function(){ records[b.id] = { items: {} }; });
+  });
+  return Promise.all(jobs).then(function(){ return records; });
+}
+function openDjReviewReport(studentId){
+  studentId = studentId || 's3';
+  djRvLoadRecords(studentId).then(function(records){
+    var report = djRvBuildReport(records);
+    if(typeof storageSet === 'function'){ try { storageSet(djRvReportKey(studentId), report); } catch(e){} }
+    var overlay = document.getElementById('djReviewOverlay');
+    if(!overlay){
+      overlay = document.createElement('div');
+      overlay.className = 'modal-overlay';
+      overlay.id = 'djReviewOverlay';
+      overlay.innerHTML = '<div class="modal" style="max-width:720px;"><div id="dj-rv-body"></div></div>';
+      document.body.appendChild(overlay);
+    }
+    var body = overlay.querySelector('#dj-rv-body');
+    var blockRows = report.blocks.map(function(b){
+      return '<tr><td style="padding:6px;border-bottom:1px solid var(--line-light);">' + djRvEsc(b.title) +
+        '<br><span style="color:var(--ink-soft);font-size:12px;">' + b.capSeconds + ' sec cap</span></td>' +
+        '<td style="padding:6px;border-bottom:1px solid var(--line-light);">' + b.right + '</td>' +
+        '<td style="padding:6px;border-bottom:1px solid var(--line-light);">' + b.wrong + '</td>' +
+        '<td style="padding:6px;border-bottom:1px solid var(--line-light);">' + b.done + '/' + b.total + '</td>' +
+        '<td style="padding:6px;border-bottom:1px solid var(--line-light);">' + b.accuracy + '</td></tr>';
+    }).join('');
+    var skillRows = Object.keys(report.skills).sort().map(function(k){
+      var v = report.skills[k];
+      return '<li>' + djRvEsc(k) + ': ' + v.right + ' right, ' + v.wrong + ' wrong of ' + v.total + ', accuracy ' + v.accuracy + '</li>';
+    }).join('');
+    var wrongRows = report.stillWrong.length ? report.stillWrong.map(function(e){
+      return '<li><strong>' + djRvEsc(e.question) + '</strong> (' + djRvEsc(e.skill) + ', ' + e.capSeconds +
+        ' sec cap, tag: ' + djRvEsc(e.tag) + (e.newAnswer ? ', new answer: ' + djRvEsc(e.newAnswer) : '') + ')</li>';
+    }).join('') : '<li>None marked wrong.</li>';
+    body.innerHTML = '<div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;">'
+      + '<div><div class="word-badge">End-of-review report &middot; ' + DJ_REVIEW_DATE + '</div>'
+      + '<h3 style="margin:8px 0 2px;">DJ Review Day Report</h3>'
+      + '<div style="font-size:14px;">' + report.totals.right + ' right, ' + report.totals.wrong + ' wrong, '
+      + report.totals.done + ' checked off of ' + report.totals.total + ', accuracy ' + report.totals.accuracy
+      + ' on marked questions, ' + report.totals.unmarked + ' unmarked.</div></div>'
+      + '<button type="button" class="btn btn-ghost" data-dj-rv-close="1">Close</button></div>'
+      + '<h4 style="margin:16px 0 6px;">By block</h4>'
+      + '<table style="width:100%;border-collapse:collapse;font-size:13.5px;"><thead><tr>'
+      + '<th style="text-align:left;padding:6px;">Block</th><th style="text-align:left;padding:6px;">Right</th>'
+      + '<th style="text-align:left;padding:6px;">Wrong</th><th style="text-align:left;padding:6px;">Done</th>'
+      + '<th style="text-align:left;padding:6px;">Accuracy</th></tr></thead><tbody>' + blockRows + '</tbody></table>'
+      + '<h4 style="margin:16px 0 6px;">By skill</h4><ul style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.55;">' + skillRows + '</ul>'
+      + '<h4 style="margin:16px 0 6px;">Error tags</h4><p style="font-size:13.5px;margin:0;">'
+      + DJ_RV_TAGS.concat(['untagged']).map(function(t){ return t + ' ' + report.tags[t]; }).join(' &middot; ') + '</p>'
+      + '<h4 style="margin:16px 0 6px;">Still wrong, redo next (' + report.stillWrong.length + ')</h4>'
+      + '<ul style="margin:0;padding-left:20px;font-size:13.5px;line-height:1.55;">' + wrongRows + '</ul>'
+      + (report.incomplete.length ? '<p style="font-size:13px;margin:10px 0 0;">Not yet marked: ' + report.incomplete.length + ' questions.</p>' : '')
+      + '<h4 style="margin:16px 0 6px;">Copyable parent summary</h4>'
+      + '<textarea id="dj-rv-report-text" readonly rows="14" style="width:100%;box-sizing:border-box;padding:10px;border:1.5px solid var(--line-light);border-radius:8px;font-size:13px;line-height:1.5;">'
+      + djRvEsc(report.text) + '</textarea>'
+      + '<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">'
+      + '<button type="button" class="btn btn-primary" data-dj-rv-copy="1">Copy report</button>'
+      + '<button type="button" class="btn btn-ghost" data-dj-rv-print="1">Print report</button>'
+      + '<span id="dj-rv-copy-status" style="font-size:13px;font-weight:700;"></span></div>'
+      + '<p style="font-size:12.5px;color:var(--ink-soft);margin:10px 0 0;">Report saved with review results. Exact Princeton question IDs only, no Princeton question text stored.</p>';
+    overlay.classList.add('open');
+    body.querySelector('[data-dj-rv-close]').addEventListener('click', function(){ overlay.classList.remove('open'); });
+    body.querySelector('[data-dj-rv-copy]').addEventListener('click', function(){
+      var ta = body.querySelector('#dj-rv-report-text');
+      var status = body.querySelector('#dj-rv-copy-status');
+      ta.select();
+      function done(){ status.textContent = 'Copied.'; }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(ta.value).then(done).catch(function(){
+          try { document.execCommand('copy'); done(); } catch(e){ status.textContent = 'Select the text and copy manually.'; }
+        });
+      } else {
+        try { document.execCommand('copy'); done(); } catch(e){ status.textContent = 'Select the text and copy manually.'; }
+      }
+    });
+    body.querySelector('[data-dj-rv-print]').addEventListener('click', function(){
+      var w = window.open('', '_blank');
+      if(!w){ window.print(); return; }
+      w.document.write('<html><head><title>DJ Review Day Report ' + DJ_REVIEW_DATE + '</title></head><body><pre style="font-family:monospace;white-space:pre-wrap;font-size:13px;line-height:1.5;">' +
+        djRvEsc(report.text) + '</pre></body></html>');
+      w.document.close(); w.focus(); w.print();
+    });
+  });
+}
+
 function djReviewDayCardHTML(studentId, dateStr){
   if(studentId !== 's3' || dateStr !== DJ_REVIEW_DATE) return '';
   var core = DJ_REVIEW_BLOCKS.slice(0, 6);
@@ -107,7 +282,9 @@ function djReviewDayCardHTML(studentId, dateStr){
     + '<strong>Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo it cold.</strong> '
     + 'Type your new answer in the launch pad box for that question, <strong>then uncover</strong>, mark Right or Wrong here, tag the error type if you missed, and check it off. '
     + 'Work blocks in order. Break 5 minutes after Block 3 and after Block 5.</p>'
-    + rows + '</div>';
+    + rows
+    + '<div style="margin-top:12px;"><button type="button" class="btn btn-primary" data-dj-rv-report="' + djRvEscAttr(studentId) + '">Generate end-of-review report</button>'
+    + '<div style="font-size:13px;color:var(--ink-soft);margin-top:6px;">Use at the end, or any time. Summary by block and skill, error tags, still-wrong question list, copyable and printable for a parent.</div></div></div>';
 }
 
 function openDjReviewBlock(blockId, studentId){
@@ -177,6 +354,7 @@ function openDjReviewBlock(blockId, studentId){
       + '<p style="font-size:13.5px;line-height:1.5;margin:8px 0 0;"><strong>Warning:</strong> Princeton shows the correct answer (green), your old answer (red), and the explanation immediately when a question opens. There is no hide or redo mode, and hovering a question number shows the answer letters, so do not hover. '
       + 'Before opening each question, cover the answer labels and explanation area with paper or your hand, or have a parent cover them. Redo cold, type your new answer here, then uncover and mark Right or Wrong.</p>'
       + '<div style="margin-top:12px;"><a class="btn btn-primary" href="' + djRvEscAttr(block.report) + '" target="_blank" rel="noopener" style="display:inline-block;">' + djRvEsc(block.reportLabel) + '</a></div>'
+      + '<div style="margin-top:10px;"><button type="button" class="btn btn-ghost" data-dj-rv-report="' + djRvEscAttr(studentId || 's3') + '">Generate end-of-review report</button></div>'
       + rows;
     drawProgress();
     body.querySelector('[data-dj-rv-close]').addEventListener('click', function(){ overlay.classList.remove('open'); });
@@ -236,6 +414,8 @@ if(typeof document !== 'undefined' && typeof window !== 'undefined' && !window._
   window.__djRvWired = true;
   document.addEventListener('click', function(e){
     var b = (e.target && e.target.closest) ? e.target.closest('[data-dj-rv-open]') : null;
-    if(b) openDjReviewBlock(b.getAttribute('data-dj-rv-open'), b.getAttribute('data-dj-rv-student'));
+    if(b){ openDjReviewBlock(b.getAttribute('data-dj-rv-open'), b.getAttribute('data-dj-rv-student')); return; }
+    var rb = (e.target && e.target.closest) ? e.target.closest('[data-dj-rv-report]') : null;
+    if(rb) openDjReviewReport(rb.getAttribute('data-dj-rv-report'));
   });
 }
