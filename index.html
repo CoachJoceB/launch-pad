@@ -425,6 +425,7 @@ Resources:`;for(let t of c){if(!t||typeof t!=`string`)throw Error(`@supabase/aut
 <script src="sat-phase1-week1.js"></script>
 <script src="dj-review-day.js"></script>
 <script src="dj-hixardt-mission.js"></script>
+<script src="dj-parallel.js"></script>
 <script src="denison-data.js"></script>
 <script src="denison-snippet.js"></script>
 <script src="mm_devotional_52.js"></script>
@@ -3211,6 +3212,7 @@ function testingDayHTML(dateObj){
       + (!t.princetonKind && t.link ? '<div style="margin-top:8px;"><a href="' + escAttr(t.link) + '" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">' + esc(t.linkLabel) + '</a></div>' : '')
       + '</div>'
       + ((typeof djReviewDayCardHTML === 'function') ? djReviewDayCardHTML(s.id, ds) : '')
+      + ((typeof djParallelCardHTML === 'function') ? djParallelCardHTML(s.id, ds) : '')
       + ((typeof djHxCardHTML === 'function') ? djHxCardHTML(s.id, ds) : '');
   }).join('');
   return '<div class="weekend-card" style="max-width:800px;margin:0 auto;">'
@@ -14490,7 +14492,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261216a';
+const APP_VERSION = '20261216b';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
