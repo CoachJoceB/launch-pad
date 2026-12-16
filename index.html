@@ -3211,7 +3211,6 @@ function testingDayHTML(dateObj){
       + (t.princetonKind ? '<div style="margin-top:8px;"><button type="button" class="btn btn-primary" data-princeton="' + escAttr(t.princetonKind) + '" data-student="' + escAttr(s.id) + '" data-date="' + escAttr(ds) + '" style="padding:8px 16px;">' + esc(t.linkLabel) + '</button></div>' : '')
       + (!t.princetonKind && t.link ? '<div style="margin-top:8px;"><a href="' + escAttr(t.link) + '" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">' + esc(t.linkLabel) + '</a></div>' : '')
       + '</div>'
-      + ((typeof djReviewDayCardHTML === 'function') ? djReviewDayCardHTML(s.id, ds) : '')
       + ((typeof djParallelCardHTML === 'function') ? djParallelCardHTML(s.id, ds) : '')
       + ((typeof djHxCardHTML === 'function') ? djHxCardHTML(s.id, ds) : '');
   }).join('');
@@ -14492,7 +14491,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261216b';
+const APP_VERSION = '20261216c';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
