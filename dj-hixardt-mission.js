@@ -1,7 +1,10 @@
-/* DJ Hixardt mission, Dec 16, 2026, Daniel (s3) only.
+/* DJ Hixardt mission, Dec 16-20, 2026, Daniel (s3) only. Extended Dec 18
+   (deadline day, holiday break) through the weekend so DJ keeps access;
+   storage key unchanged so autosaved research is preserved.
    Video briefing, guided research walkthrough, print and present to teacher.
    No em dashes in user-facing strings. */
-var DJ_HX_DATE = '2026-12-16';
+var DJ_HX_DATE_FROM = '2026-12-16';
+var DJ_HX_DATE_TO = '2026-12-20';
 var DJ_HX_VIDEO = 'dj-hixardt-mission.mp4';
 var DJ_HX_KEY = 'dj-hixardt-mission:2026-12-16:s3';
 var DJ_HX_STEPS = [
@@ -17,7 +20,7 @@ function djHxLoad(){ try{ return JSON.parse(localStorage.getItem(DJ_HX_KEY)||'{}
 function djHxSave(rec){ try{ localStorage.setItem(DJ_HX_KEY, JSON.stringify(rec)); }catch(e){} }
 function djHxDoneCount(rec){ return DJ_HX_STEPS.filter(function(st){ return rec[st.id] && rec[st.id].done; }).length; }
 function djHxCardHTML(studentId, dateStr){
-  if(studentId!=='s3' || dateStr!==DJ_HX_DATE) return '';
+  if(studentId!=='s3' || !dateStr || dateStr<DJ_HX_DATE_FROM || dateStr>DJ_HX_DATE_TO) return '';
   var rec = djHxLoad(); var done = djHxDoneCount(rec);
   var steps = DJ_HX_STEPS.map(function(st,i){
     var r = rec[st.id]||{};
