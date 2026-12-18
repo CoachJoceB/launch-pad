@@ -3223,11 +3223,16 @@ function testingDayHTML(dateObj){
 }
 function shiftBreakHTML(dateObj){
   const label = dateObj.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+  // DJ Hixardt mission (Daniel s3, Dec 16-20, 2026) stays reachable during
+  // the holiday break: deadline Fri Dec 18, access through Sun Dec 20.
+  const hx = (typeof djHxCardHTML === 'function' && visibleStudents().some(function(x){ return x.id === 's3'; }))
+    ? djHxCardHTML('s3', toDateStr(dateObj)) : '';
   return '<div class="weekend-card" style="max-width:800px;margin:0 auto;">'
     + '<h2>🎄 Holiday Break</h2>'
     + '<p style="margin-bottom:16px;">' + esc(label) + ' — No school today. Lessons resume Monday, January 4 (Week 9).</p>'
     + '<p style="font-size:13px;color:var(--ink-soft);">Enjoy the break! 🏀</p>'
-    + '</div>';
+    + '</div>'
+    + (hx ? '<div style="max-width:800px;margin:10px auto 0;text-align:left;">' + hx + '</div>' : '');
 }
 
 async function renderBoardInner(){
@@ -3278,7 +3283,7 @@ async function renderBoardInner(){
       return;
     }
     if(isTestingDay2026(nextMonday)){ board.innerHTML = testingDayHTML(nextMonday); wireTestingDayLaunch(board); return; }
-    if(isShiftBreakDay(nextMonday)){ board.innerHTML = shiftBreakHTML(nextMonday); return; }
+    if(isShiftBreakDay(nextMonday)){ board.innerHTML = shiftBreakHTML(isShiftBreakDay(today) ? today : nextMonday); try { if(typeof djHxWire === 'function') djHxWire(board); } catch(e) {} return; }
 
     let mondayPreview = '';
     if(mm52IsActive()){
@@ -3350,6 +3355,7 @@ async function renderBoardInner(){
   }
   if(isShiftBreakDay(state.schoolDate)){
     board.innerHTML = shiftBreakHTML(state.schoolDate);
+    try { if(typeof djHxWire === 'function') djHxWire(board); } catch(e) {}
     return;
   }
 
@@ -14491,7 +14497,7 @@ if(!SUPABASE_CONFIGURED){
    answers and checks autosave continuously, so after reload the student
    just reopens the worksheet. DEPLOY ORDER MATTERS: push index.html first,
    verify Pages rebuilt, THEN push version.json (see AGENTS.md). */
-const APP_VERSION = '20261216d';
+const APP_VERSION = '20261218a';
 let wsUpdatePromptShown = false;
 async function wsCheckAppVersion(){
   if(wsUpdatePromptShown) return;
